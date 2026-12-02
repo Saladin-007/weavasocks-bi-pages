@@ -564,41 +564,37 @@
             <!-- 8 site audit -->
       <section id="site-audit">
         <div class="sec-head">
-          <span class="no">08</span><h2>站内审查 — 2026-12-01 08:00–08:20（北京时间）</h2>
-          <p>站内审查 · 2026 年 12 月 1 日 08:00–08:20（北京时间）</p>
+          <span class="no">08</span><h2>站内审查 — 2026-12-02 08:00（北京时间）</h2>
+          <p>站内审查 · 2026 年 12 月 2 日 08:00（北京时间）</p>
         </div>
         <div class="audit-ok" role="note">
           <div class="badge" aria-hidden="true">✓</div>
           <div>
-            <h3>无重大 Bug：本轮 8 项测试全部通过</h3>
-            <p>结论先行：无重大 Bug。本轮在已上线的 CM COPY 主题上 8 项测试全部通过，档位切换、混色、数量框输入、取消 bundle、单色 8 双一次加购五条复测路径今日各 1 次均未复现翻倍；但“未复现”不等于“已根治”——翻倍是间歇性的（11-28 混色在旧在售主题复现、11-29 单色在含修复的 CM COPY 草稿预览上复现），本次是修复上线后首次在售主题实测通过，仍须继续轮换复测 + 盯真实订单。</p>
+            <h3>无重大 Bug</h3>
+            <p>结论先行：无重大 Bug。五条翻倍复测路径今日各 1 次均未复现翻倍，页面、价格库存、加购与结账均正常；但翻倍是间歇性的，“未复现”不等于“已根治”，仍须继续轮换复测 + 盯真实订单。</p>
           </div>
         </div>
         <div class="card" style="margin-top:12px">
-          <h3>后台核对（Shopify GraphQL，约 07:58）</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">在售主题已变，MAIN 现为 DEBUG 2026-11-15 - CM COPY（ID 161576714295），含混色翻倍幂等修复 + Cyber Week 切换，已上线；昨日在售主题 Weavasocks BF Copy - DEBUG 2026-11-15 已不是 MAIN。JL158 ACTIVE、总库存 17,862（昨日 17,864，−2），9 变体 6 色 $15.99、3 款 Slightly Thinner $13.99，全部有库存可售；JL157 5,956（持平）、JK128 5,979（持平）、JK129 5,969（持平），全部 ACTIVE 有库存。CYBER15 ACTIVE（11-29 13:00 至 12-05 12:59 北京）；EARLY15、BLKFDAY、BF20 均 ACTIVE 至 12-31 12:59，二次延期已在后台确认（昨日读数为 12-02）。</p>
+          <h3>本轮查了</h3>
+          <p style="margin:0;font-size:13.5px;line-height:1.65">首页、JL158 主推产品页、集合页能否正常打开；主推 4 款（JL158、JL157、JK128、JK129）价格与库存是否与 Shopify 后台一致；Bundle 8/18/30 双档是否出现、可选、加购是否成功；购物车与结账能否进入付款步骤；档位切换（18→30→8）、混色搭配（White 4 + Black 4）、数量框直接键入 8、取消 bundle（两部分）、单色 8 双一次加购五条翻倍复测路径；当天 Shopify 转化漏斗对照。</p>
         </div>
         <div class="card" style="margin-top:12px">
-          <h3>漏斗（ShopifyQL，北京时间日）</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">11-30 全日 2,677 会话、164 加购、176 到达结账、77 完成结账，转化率 2.88%；12-01 截至约 08:00：950 会话、72 加购、65 到达结账、26 完成结账，转化率 2.74%，无断崖。12-01 截至 07:58 共 31 单 $1,763.72（昨日同期 36 单 $1,967.08），全部已付款。最近 100 单无 $182.22 / $192.94 翻倍特征单。</p>
+          <h3>结果</h3>
+          <p style="margin:0;font-size:13.5px;line-height:1.65">首页、JL158 产品页、集合页均正常打开，无空白/404、无大面积破损图片；主推 4 款价格库存与后台一致、全部可售；五条复测路径今日各 1 次均未复现翻倍——抽屉、购物车整页、结账三处一致为 8 双、总价 $91.22，不是 16 双 / $182.22；结账后重读购物车、等 10 秒再读一次，仍为 8 双，无延迟翻倍；取消 bundle 后购物车原样，改原生选 Black 3 双加购无 bundle 标记；结账可达付款步（未下单、未输支付信息）。结账今日自动应用的是广告的 CYBER15（−$16.09），昨日“自动应用 EARLY15 而非 CYBER15”的问题已解决，两码同为 15%、金额相同。最近 100 单中无 $182.22 / $192.94 翻倍特征单。</p>
         </div>
         <div class="card" style="margin-top:12px">
-          <h3>浏览器实测（云浏览器）</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">云浏览器，guest 未登录，未下单、未输支付信息、未点 Pay now；结束时购物车已核实为空。首页 <span class="pass">PASS</span>（无空白/404，12 张图片正常；横幅已切 Cyber Week：“Cyber Week Warmth &amp; Ease”、倒计时到 12 月 5 日 12:59，公告栏“Cyber Week Live — Cyber Week Prices, Price Protected.”）；JL158 产品页 <span class="pass">PASS</span>（默认 White $15.99，9 色可选，档位 Single / 8 双 $104.88 / 18 双 $195.66 / 30 双 $258.90 在位可选）；集合页 <span class="pass">PASS</span>（376 products，昨日 373，32 页）。档位切换 18→30→8、一次加购：抽屉、/cart、结账三处均为 8 双 $91.22，未复现。混色 White 4 + Black 4、一次加购：三处均为 8 双 $91.22，未复现。数量框键入 8、一次加购：三处均为 8 双 $91.22，结账后重读 /cart、等 10 秒再读仍为 8 双，无延迟翻倍。取消 bundle 两部分均通过：取消后购物车原样（8 双 $91.22 不变）；取消后原生 Black 3 双加购为 3 双黑、无 bundle 标记（$41.61）。单色 8 双一次加购（昨日翻倍路径）：加购按钮未卡、抽屉立即弹出，三处均为 8 双 $91.22，未复现。</p>
+          <h3>漏斗</h3>
+          <p style="margin:0;font-size:13.5px;line-height:1.65">12-01 全日转化率 2.62%（2,405 会话 / 63 完成结账）；12-02 截至约 08:00 转化率 2.10%（903 会话 / 19 完成结账），加购环节弱于昨日同期（44 vs 72），但未见某一环节断崖式下跌，浏览器实测加购与 bundle 路径全部通畅，未发现站内原因，更像是流量/时段波动，继续观察。</p>
         </div>
         <div class="card" style="margin-top:12px">
-          <h3>码口径（延续昨日发现，非重大 Bug）</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">结账仍自动应用 EARLY15（−$16.09），不是页面广告的 CYBER15；手动输入 CYBER15 可用、同样 −$16.09，总价回到 $91.22，两码折扣完全相同、无顾客损失。</p>
+          <h3>小问题（非重大 Bug，不影响下单）</h3>
+          <p style="margin:0;font-size:13.5px;line-height:1.65">浏览器标题仍写 Black Friday；“Try Your Luck”刮刮卡弹窗无关闭控件、会挡住档位点击（重载可绕过）；抽屉总计不含运费险且读数不稳定、件数口径与购物车不一致；8 双赠品默认不选、须手动选。</p>
         </div>
-        <div class="card" style="margin-top:12px">
-          <h3>小问题（非重大 Bug）</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">浏览器标题标签仍写 “… — Black Friday”（残留）；产品页出现过一次 “Try Your Luck” 刮刮卡弹窗，无可见关闭控件（Esc 与点遮罩均关不掉），重载后消失；抽屉总计 $89.22 不含运费险 $2.35，/cart 与结账 $91.22 含运费险，件数口径抽屉 8、/cart 9；8 双赠品默认“No gift, thanks”，未以 $0 行出现。</p>
+        <div class="alert" style="margin-top:12px">
+          <h3>提醒</h3>
+          <p>翻倍是间歇性的，“未复现”不等于“已根治”，仍须继续轮换复测 + 盯真实订单。</p>
         </div>
-        <div class="card" style="margin-top:12px">
-          <h3>待跟进（非重大 Bug）</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">在售主题自动应用 EARLY15 而非已生效的 CYBER15，页面广告码 CYBER15 与实际自动应用的码不一致；浏览器标题仍写 Black Friday；刮刮卡弹窗无关闭控件；抽屉总计不含运费险、赠品默认不选。</p>
-        </div>
-        <p class="foot" style="font-size:12px;color:var(--ink3);margin-top:10px;line-height:1.6">审查时间：2026-12-01 08:00–08:20（北京时间）。</p>
+        <p class="foot" style="font-size:12px;color:var(--ink3);margin-top:10px;line-height:1.6">审查时间：2026-12-02 08:00（北京时间）。</p>
       </section>
 
       <!-- 9 actions -->
