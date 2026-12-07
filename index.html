@@ -148,7 +148,7 @@
       <a class="kpi teal" href="#sec-ship" aria-label="超 3 天未发货 0 单，点击定位到待发货区"><div class="num">0 <small>单</small></div><div class="label">超 3 天未发货</div><div class="desc">0 单超过 3 天未发货；最旧未发货为 #210607（2026-12-06 19:30 下单，不到 1 天）</div><span class="go">查看 ↓</span></a>
       <a class="kpi amber" href="#sec-preconfirm" aria-label="发货前需确认 52 单，点击定位到发货前需确认订单汇总区"><div class="num">52 <small>单</small></div><div class="label">发货前需确认</div><div class="desc">39 单已发货后补发确认等待回复，9 单已发货已确认（#29665、#29881、#210004、#210022、#210263、#210274、#210275、#210278、#210287），4 单未发货等待回复（#210638、#210646、#210657、#210667）</div><span class="go">查看 ↓</span></a>
       <a class="kpi teal" href="#sec-releasable" aria-label="已确认可放行发货 0 单，点击定位到已确认可放行发货订单区"><div class="num">0 <small>单</small></div><div class="label">已确认可放行发货</div><div class="desc">0 单已确认可放行；#210558、#210566、#210561、#210563、#210602 已于 2026-12-06 发货，已从本区拿掉</div><span class="go">查看 ↓</span></a>
-      <a class="kpi amber" href="#sec-pending" aria-label="待决定客诉 14 单，点击定位到待决定区"><div class="num">14 <small>单</small></div><div class="label">待决定客诉 · 未决定</div><div class="desc">14 单已发货、0 单未发货</div><span class="go">查看 ↓</span></a>
+      <a class="kpi amber" href="#sec-pending" aria-label="待决定客诉 15 单，点击定位到待决定区"><div class="num">15 <small>单</small></div><div class="label">待决定客诉 · 未决定</div><div class="desc">14 单已发货、1 单未发货</div><span class="go">查看 ↓</span></a>
       <a class="kpi" href="#sec-final" aria-label="最终决定区 55 单，点击定位到最终决定区"><div class="num">55 <small>单</small></div><div class="label">最终决定区</div><div class="desc">17 单退款已完成（含 #29760 $25.65、#210455 $10.06、#210021 $11.04、#28546 $50.40、#29960 $41.98，REFUND 交易 SUCCESS 已到账） + 1 单退款处理中（#26677 $50.40，已执行、在途） + 2 单不用理会已关闭 #22051、#29154 + 2 单补发待操作 #29348、#29047 + 7 单补发已发货 #28818 补发单 #29535、#27868 补发单 #29734、#28979 补发单 #29827、#29371 补发单 #29910、#29528 补发单 #29913、#29914 补发单 #210449、#29703 补发单 #210568 + 2 单补发已送达已结案 #29179 补发单 #29826、#29065 补发单 #29689 + 1 单顾客决定捐掉已结案 #29431 + 1 单换款已发货 #29951（36 双 Fine-Ribbed 已发、原 Quarter 行未发） + 1 单补发已发货 #29043 补发单 #29534 + 2 单不退换已结案 #28716、#29663 + 6 单处理完毕移入 #29112、#28715、#29256、#29629、#29799、#29324 + 4 单已送达已结案 #29329、#29572、#29459、#29933 + 1 单成分验证已回复、化学处理追问待回信 #210434 + 1 单安抚回信已发 #210161 + 1 单订单邮箱已更正 #210543 + 1 单补发已发货 #210000（补发单 #210567 已于 2026-12-06 发货） + 1 单按政策不退换回信已发 #29992 + 2 单 FREESOCKS 赠袜已回信说明 #210580、#210606 + 1 单免费补发换色款待顾客选色 #28685</div><span class="go">查看 ↓</span></a>
       <a class="kpi amber" href="#sec-track" aria-label="17TRACK 当日新增逐单警报 1 单，点击定位到 17TRACK 区"><div class="num">1 <small>单</small></div><div class="label">17TRACK 当日新增逐单警报</div><div class="desc">本日 2026-12-07 新增 1 单；最新逐单警报为 #210157（2026-12-07 09:28 收到，投递失败，Troy, NY 无人接应、已安排重派）</div><span class="go">查看 ↓</span></a>
       <a class="kpi red" href="#sec-timeout" aria-label="派送超时 10 单，点击定位到派送超时区"><div class="num">10 <small>单</small></div><div class="label">派送超时</div><div class="desc">已发货、超过 16 天未送达；#29190、#29206 已核实 2026-11-02 送达，不进区</div><span class="go">查看 ↓</span></a>
@@ -553,11 +553,12 @@
 
   <!-- 待决定 -->
   <section id="sec-pending" aria-labelledby="h-pending">
-    <div class="sec-head"><h2 id="h-pending">待决定 — 未决定</h2><span class="count">14 单 · 未决定</span><span class="hint">以下均为未决定，不能写成已决定取消 / 退款 / 换地址 / 补发</span></div>
+    <div class="sec-head"><h2 id="h-pending">待决定 — 未决定</h2><span class="count">15 单 · 未决定</span><span class="hint">以下均为未决定，不能写成已决定取消 / 退款 / 换地址 / 补发</span></div>
     <div class="notice" role="note" style="margin-top:0">
       <p><strong>本区口径：</strong>本区内容是尚未走完核实和决定流程的请求，只能标为<strong>未决定 / 待决定</strong>。已发货的退款 / 退货 / 换货 / 质量类，必须先沟通、定下决定后，才能移入最终决定区。新客 / 复购以 Shopify 顾客订单数为准。</p>
     </div>
 
+    <p class="legend"><strong>本日流转（2026-12-08 01:39 轮次）：</strong>#210669（$61.83，取消请求）顾客 2026-12-08 01:19 来信要求取消刚下的订单（下单仅 5 分钟后，尚未发货），已新增到待决定区未发货待决定，待用户定夺是否取消并退款。</p>
     <p class="legend"><strong>本日流转（2026-12-07 08:00 日更）：</strong>#210580、#210606 已于 2026-12-06 发货，仍待用户定夺是否免费补发赠袜；#29703 补发单 #210568 已于 2026-12-06 发货，已移入最终决定区；#210621（数量/价格疑问+派送要求）已记入待用户操作提醒区。</p>
     <p class="legend"><strong>本日流转（2026-12-07 08:39 轮次）：</strong>#29992（$189.41，18 双男款 Black）顾客 2026-12-07 08:28 来信要求退货（丈夫不喜欢），已新增到待决定区已发货待决定，待用户定夺。</p>
     <p class="legend"><strong>本日流转（2026-12-07 18:18 轮次）：</strong>#29992（$189.41，退货请求）用户定按政策婉拒，回信已发（已成功派送、无质量问题，不退换），已从待决定区移入最终决定区。</p>
@@ -684,9 +685,16 @@
       </div>
     </div>
 
-    <div class="fb-group-head"><h3>未发货待决定（0 单）</h3><span class="gcount">未决定 · 须先沟通再决定</span></div>
+    <div class="fb-group-head"><h3>未发货待决定（1 单）</h3><span class="gcount">未决定 · 须先沟通再决定</span></div>
     <div class="card">
-      <p class="legend" style="margin:0">本组暂无未决定订单（#210580、#210606 已移入已发货待决定组）。</p>
+      <div class="row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#210669</span><span class="amount">$61.83</span><span class="tag tag-amber">未决定 · 取消请求</span><span class="tag tag-teal">新客</span><span class="tag tag-gray">2026-12-07 · 未发货</span></div>
+          <div class="reason"><strong>情况：</strong>顾客 2026-12-08 01:19 来信要求取消刚下的订单（2026-12-07 17:14 UTC 下单，9 双：男款大码非束缚袜 Oatmeal 1、Charcoal 1，男款宽松 Heather Grey 2，女款宽松 Purple 2、Pink 2，另运费险 1；总额 $61.83，PAID / UNFULFILLED；新客，仅此 1 单）。下单仅 5 分钟后即要求取消，尚未发货；已发里无该单相关信件。</div>
+          <div class="meta">状态：未决定——取消请求待用户定夺；订单未发货，取消并退款是否可行待定；未决定前不向顾客承诺取消或退款。</div>
+        </div>
+        <div class="action"><b>下一步 · 待决定</b>待用户定夺是否取消并退款后回信。</div>
+      </div>
     </div>
 
     <p class="legend"><strong>本日流转（2026-12-06 08:00 日更）：</strong>#210021 收纳袋退款 $11.04 已执行（REFUND 交易 PENDING、在途）、确认回信已发，已从本区移入最终决定区；#210161 安抚回信已于 2026-12-05 14:38 发出，已从本区移入最终决定区；#210580 已由 05:09 轮次新增到本区（FREESOCKS 咨询，待用户定夺回信口径与是否免费补发）。</p>
@@ -1530,6 +1538,7 @@
       <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210455</span><span class="tag tag-green">已完成 · 不再提醒</span></div><div class="reason"><strong>事项：</strong>#210455 黑五 $10.06 部分退款已处理（REFUND 交易 PENDING、在途），已移入最终决定区；已完成 · 已拿掉提醒。</div></div><div class="action"><b>状态</b>到账后更新最终决定区本行；本行不再提醒。</div></div>
       <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#29967</span><span class="tag tag-red">待用户定夺 · 退货请求</span></div><div class="reason"><strong>事项：</strong>#29967 顾客要求退货（袜子不适合丈夫、想要 100% 棉）；是否退货、换款还是按政策婉拒未决定，待用户定夺；见待决定区。</div></div><div class="action"><b>待用户操作</b>定夺是否退货、换款还是按政策婉拒；完成前继续提醒。</div></div>
       <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#29307</span><span class="tag tag-red">待用户定夺 · 退货请求</span></div><div class="reason"><strong>事项：</strong>#29307 顾客要求退货（男袜偏小、称像童袜）；是否退货、换款还是按政策婉拒未决定，待用户定夺；见待决定区。</div></div><div class="action"><b>待用户操作</b>定夺是否退货、换款还是按政策婉拒；完成前继续提醒。</div></div>
+      <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210669</span><span class="tag tag-red">待决定 · 取消请求</span></div><div class="reason"><strong>事项：</strong>顾客 2026-12-08 01:19 来信要求取消刚下的订单 #210669（$61.83，9 双，PAID / UNFULFILLED，尚未发货），待用户定夺是否取消并退款；见待决定区。</div></div><div class="action"><b>待用户操作</b>定下决定后再回信并移入最终决定区；完成前继续提醒。</div></div>
       <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210021</span><span class="tag tag-green">已完成 · 不再提醒</span></div><div class="reason"><strong>事项：</strong>#210021 收纳袋退款 $11.04 已执行（Refund 1123032530999，2026-12-05，REFUND 交易 PENDING、在途；实付价 $11.04）；道歉+退款确认回信已发 2026-12-05；已移入最终决定区。</div></div><div class="action"><b>状态</b>状态：已完成，不再提醒。</div></div>
       <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#28685</span><span class="tag tag-red">待操作 · 顾客已选 3 双 Cream，待建补发单</span></div><div class="reason"><strong>事项：</strong>顾客 2026-12-07 23:43 已选 3 双 Cream（同款 Cream White），建 3 双换色款补发单（免费，$0），需用户确认后建单；原 3 双 Oatmeal Heather 留给顾客自用、无需退回；见最终决定区。</div></div><div class="action"><b>待用户操作</b>确认后建 3 双 Cream 补发单（$0）。</div></div>
       <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210427</span><span class="tag tag-green">已发货 · 不再提醒</span></div><div class="reason"><strong>事项：</strong>#210427（$140.47）：同色 30 双 Charcoal，Quick check 已于 2026-12-01 09:43 发出；顾客已于 2026-12-01 10:20 回复确认全 30 双同色 Charcoal（Looks good!）；该单已于 2026-12-01 16:17 发货（Shopify 2026-12-02 08:00 实查 FULFILLED），按规则从已确认可放行区拿掉，不再提醒。</div></div><div class="action"><b>状态</b>已发货，不再提醒。</div></div>
