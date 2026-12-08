@@ -588,14 +588,14 @@
             <!-- 8 site audit -->
       <section id="site-audit">
         <div class="sec-head">
-          <span class="no">08</span><h2>站内审查 — 2026-12-07 08:00（北京时间）</h2>
-          <p>站内审查 · 2026 年 12 月 7 日 08:00（北京时间）</p>
+          <span class="no">08</span><h2>站内审查 — 2026-12-08 08:00（北京时间）</h2>
+          <p>站内审查 · 2026 年 12 月 8 日 08:00（北京时间）</p>
         </div>
         <div class="audit-ok" role="note">
           <div class="badge" aria-hidden="true">✓</div>
           <div>
             <h3>无重大 Bug</h3>
-            <p>结论：无重大 Bug。本轮 9 项测试全部通过。</p>
+            <p>结论：无重大 Bug。本轮 9 项测试全部通过；这是圣诞主题上线后连续第三日实测通过（12-06、12-07、12-08），但“未复现”不等于“已根治”。</p>
           </div>
         </div>
         <div class="card" style="margin-top:12px">
@@ -603,32 +603,32 @@
           <ol style="margin:0;padding-left:20px;font-size:13.5px;line-height:1.65">
             <li>首页：正常打开，无空白/404；公告栏“Christmas Sale — 15% Off Everything, Price Protected.”，主图“The Gift They'll Actually Use / Christmas Sale · Up to 54% Off”，码 XMAS15；首页无 Black Friday 残留；图片 0 破损。</li>
             <li>JL158 产品页：默认 White $15.99；9 色均可点选（6 款经典色 $15.99、3 款 Slightly Thinner $13.99）；bundle 档位 Single $15.99 / 8 双 $104.88 / 18 双 $195.66 / 30 双 $258.90 在位可选。</li>
-            <li>集合页 /collections/all-products：377 products，与昨日持平。</li>
+            <li>集合页 /collections/all-products：382 products（昨日 377，+5，与 12-07 新增 5 款圣诞产品一致）。</li>
             <li>档位切换复测（18→30→8，只点一次加购）：抽屉、购物车整页、结账三处均为 8 双，XMAS15 后 $91.22，未复现翻倍。</li>
             <li>混色加购（8 双档 White 4 + Black 4）：三处均为 8 双，$91.22，未复现。</li>
             <li>数量框输入复测（White 框直接键入 8，只点一次加购）：三处均为 8 双 $91.22；结账后重读购物车、等 10 秒再读，仍为 8 双，无延迟翻倍。</li>
-            <li>取消 bundle 复测：(a) 8 双档加购后再回产品页点一次已选档位取消，购物车原样（8 双 bundle 行仍在，$91.22）；(b) 清车后点 8 双档再取消，改原生 Black、数量 3 加购，购物车为 3 双黑、无 bundle 标记，$41.61。两部分均通过。</li>
+            <li>取消 bundle 复测：(a) 8 双档加购后再回产品页点一次已选档位取消，购物车原样（8 双 bundle 行仍在，SUBTOTAL $107.31 未输码）；(b) 清车后点 8 双档再取消，改原生 Black、数量 3 加购，购物车为 3 双黑、无 bundle 标记，$48.95（XMAS15 后 $41.61）。两部分均通过。</li>
             <li>EARLY15 核对：结账页输入 EARLY15 生效 −$16.09，总额 $91.22，与 XMAS15 同为 15% off，后台均 ACTIVE。</li>
             <li>结账可达付款步：Pay now 可见（未填地址时 disabled），未输支付信息、未下单。</li>
           </ol>
         </div>
         <div class="card" style="margin-top:12px">
           <h3>后台核对（Shopify GraphQL 07:58）</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">在售主题仍为圣诞版 Merino Traceability Copy 2026-12-03；JL158/JL157/JK128/JK129 全部 ACTIVE、价格与昨日一致、全部有库存可售；XMAS15 ACTIVE 至 12-31，CYBER15 已过期（符合预期）；12-06 全日 43 单 $2,063.79；12-07 截至约 08:00 已 29 单 $1,719.53，高于昨日同期（24 单 $1,033.59）；最近 100 单无 $182.22 / $192.94 翻倍特征单。</p>
+          <p style="margin:0;font-size:13.5px;line-height:1.65">在售主题仍为圣诞版 Merino Traceability Copy 2026-12-03；JL158/JL157/JK128/JK129 全部 ACTIVE、价格与昨日一致、全部有库存可售（JL157 总库存 5,946，昨日 5,954）；XMAS15 ACTIVE 至 12-31，CYBER15 已过期（符合预期）；12-07 全日 51 单 $3,249.87；12-08 截至约 08:00 已 31 单 $1,736.36，略高于昨日同期（29 单 $1,719.53）；最近 100 单无 $182.22 / $192.94 翻倍特征单。</p>
         </div>
         <div class="card" style="margin-top:12px">
           <h3>漏斗（ShopifyQL，未过滤机器人）</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">12-06 全日 2,139 会话、119 加购、113 到达结账、42 完成结账，转化率 1.96%，较 12-05 的 1.14% 明显回升；12-07 截至约 08:00：909 会话、80 加购、78 到达结账、29 完成结账，转化率 3.19%，加购率 8.8%。无断崖式下跌。</p>
+          <p style="margin:0;font-size:13.5px;line-height:1.65">12-07 全日 2,119 会话、155 加购、165 到达结账、51 完成结账，转化率 2.41%，较 12-06 的 1.96% 继续回升；12-08 截至约 08:00：997 会话、75 加购、68 到达结账、31 完成结账，转化率 3.11%，加购率 7.5%。无断崖式下跌。</p>
         </div>
         <div class="card" style="margin-top:12px">
           <h3>提醒</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">翻倍是间歇性问题，“未复现”不等于“已根治”，仍须继续轮换复测 + 盯真实订单。</p>
+          <p style="margin:0;font-size:13.5px;line-height:1.65">翻倍是间歇性问题，“未复现”不等于“已根治”，仍须继续轮换复测 + 盯真实订单。本次是圣诞主题上线后连续第三日实测通过（12-06、12-07、12-08）。</p>
         </div>
         <div class="card" style="margin-top:12px">
           <h3>小问题（非重大 Bug）</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">8 双 bundle 实收比标价高 $0.08；折扣码框只在结账页；“Try Your Luck”刮刮卡弹窗本次已有可见 X 关闭控件（较昨日改进）；抽屉总计不含运费险、件数口径与购物车整页不一致；赠品默认不选；XMAS15 首次进购物车时已自动应用，去掉后不再自动补回。</p>
+          <p style="margin:0;font-size:13.5px;line-height:1.65">8 双 bundle 实收比标价高 $0.08；折扣码框只在结账页；抽屉总计对运费险口径不稳定、件数口径与购物车整页不一致；赠品默认不选；XMAS15 自动应用不稳定（本轮测试 4 自动应用、测试 5/6 未应用）；混色删行后剩余一色按原价重算；“Try Your Luck”刮刮卡弹窗已有可见 X 关闭控件。</p>
         </div>
-        <p class="foot" style="font-size:12px;color:var(--ink3);margin-top:10px;line-height:1.6">审查时间：2026-12-07 08:00（北京时间）。</p>
+        <p class="foot" style="font-size:12px;color:var(--ink3);margin-top:10px;line-height:1.6">审查时间：2026-12-08 08:00（北京时间）。</p>
       </section>
 
       <!-- 9 actions -->
