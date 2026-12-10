@@ -146,7 +146,8 @@
     <div class="kpi-grid">
       <a class="kpi" href="#sec-ship" aria-label="已付款未发货 33 单，点击定位到待发货区"><div class="num">33 <small>单</small></div><div class="label">已付款未发货</div><div class="desc">2026-12-09 下单 31 单 + #210667、#210743 · 总额 $1,619.47</div><span class="go">查看 ↓</span></a>
       <a class="kpi teal" href="#sec-ship" aria-label="超 3 天未发货 0 单，点击定位到待发货区"><div class="num">0 <small>单</small></div><div class="label">超 3 天未发货</div><div class="desc">0 单超过 3 天未发货；最旧未发货为 #210667（2026-12-08 00:18 下单）</div><span class="go">查看 ↓</span></a>
-      <a class="kpi amber" href="#sec-preconfirm" aria-label="发货前需确认 59 单，点击定位到发货前需确认订单汇总区"><div class="num">59 <small>单</small></div><div class="label">发货前需确认</div><div class="desc">45 单已发货后补发确认等待回复，9 单已发货已确认（#29665、#29881、#210004、#210022、#210263、#210274、#210275、#210278、#210287），5 单未发货等待回复（#210667、#210743、#210760、#210779、#210803）</div><span class="go">查看 ↓</span></a>
+      <a class="kpi amber" href="#sec-today-confirm" aria-label="当日发货前需确认 0 单，点击定位到当日发货前需确认区"><div class="num">0 <small>单</small></div><div class="label">当日发货前需确认</div><div class="desc">本日窗口 2026-12-10 18:00 至 2026-12-11 18:00（中国时间）内未发货待确认 0 单；只放未发货单，仓库先看本区</div><span class="go">查看 ↓</span></a>
+      <a class="kpi" href="#sec-preconfirm" aria-label="历史发货前需确认 15 单，点击定位到历史发货前需确认区"><div class="num">15 <small>单</small></div><div class="label">历史发货前需确认</div><div class="desc">2 单已发货后补发确认等待回复（#210814、#210826），9 单已发货已确认（#29665、#29881、#210004、#210022、#210263、#210274、#210275、#210278、#210287），4 单未发货等待回复（#210743、#210760、#210779、#210803）</div><span class="go">查看 ↓</span></a>
       <a class="kpi teal" href="#sec-releasable" aria-label="已确认可放行发货 1 单，点击定位到已确认可放行发货订单区"><div class="num">1 <small>单</small></div><div class="label">已确认可放行发货</div><div class="desc">1 单已确认可放行（#210800）；#210750 已于 2026-12-09 11:29 发货，已从本区拿掉；#210703、#210719、#210728 已发货，已从本区拿掉；#210688 已于 2026-12-08 09:08 发货，已从本区拿掉；#210558、#210566、#210561、#210563、#210602 已于 2026-12-06 发货，已从本区拿掉</div><span class="go">查看 ↓</span></a>
       <a class="kpi amber" href="#sec-pending" aria-label="待决定客诉 24 单，点击定位到待决定区"><div class="num">24 <small>单</small></div><div class="label">待决定客诉 · 未决定</div><div class="desc">24 单已发货、0 单未发货</div><span class="go">查看 ↓</span></a>
       <a class="kpi" href="#sec-final" aria-label="最终决定区 58 单，点击定位到最终决定区"><div class="num">58 <small>单</small></div><div class="label">最终决定区</div><div class="desc">17 单退款已完成（含 #29760 $25.65、#210455 $10.06、#210021 $11.04、#28546 $50.40、#29960 $41.98，REFUND 交易 SUCCESS 已到账） + 1 单退款处理中（#26677 $50.40，已执行、在途） + 2 单不用理会已关闭 #22051、#29154 + 2 单补发待操作 #29348、#29047 + 7 单补发已发货 #28818 补发单 #29535、#27868 补发单 #29734、#28979 补发单 #29827、#29371 补发单 #29910、#29528 补发单 #29913、#29914 补发单 #210449、#29703 补发单 #210568 + 2 单补发已送达已结案 #29179 补发单 #29826、#29065 补发单 #29689 + 1 单顾客决定捐掉已结案 #29431 + 1 单换款已发货 #29951（36 双 Fine-Ribbed 已发、原 Quarter 行未发） + 1 单补发已发货 #29043 补发单 #29534 + 2 单不退换已结案 #28716、#29663 + 6 单处理完毕移入 #29112、#28715、#29256、#29629、#29799、#29324 + 4 单已送达已结案 #29329、#29572、#29459、#29933 + 1 单成分验证已回复、化学处理追问待回信 #210434 + 1 单安抚回信已发 #210161 + 1 单订单邮箱已更正 #210543 + 1 单补发已发货 #210000（补发单 #210567 已于 2026-12-06 发货） + 1 单按政策不退换回信已发 #29992 + 3 单 FREESOCKS 赠袜已回信说明 #210580、#210606、#210711 + 1 单免费补发换色款补发单 #210781 已建、待发货 #28685 + 1 单免费补发精选包补发单 #210785 已建、待发货 #27977</div><span class="go">查看 ↓</span></a>
@@ -158,66 +159,24 @@
     <p class="legend">口径：待决定区只放尚未走完核实与决定流程的事项，明确标为“未决定”，不能当作已决定取消 / 退款 / 换地址 / 补发；17TRACK 报错本身只是警报，不是最终决定。</p>
   </section>
 
-  <!-- 发货前需确认订单汇总 -->
-  <section id="sec-preconfirm" aria-labelledby="h-preconfirm">
-    <div class="sec-head"><h2 id="h-preconfirm">发货前需确认订单汇总</h2><span class="count">59 单</span><span class="hint">45 单已发货后补发确认等待回复，9 单已发货已确认，5 单未发货等待回复</span></div>
+  <!-- 当日发货前需确认 -->
+  <section id="sec-today-confirm" aria-labelledby="h-today-confirm">
+    <div class="sec-head"><h2 id="h-today-confirm">当日发货前需确认</h2><span class="count">0 单</span><span class="hint">本日窗口 2026-12-10 18:00 至 2026-12-11 18:00（中国时间）· 只放未发货单 · 仓库先看本区</span></div>
+    <p class="legend"><strong>给仓库看的：</strong>本区订单暂缓发货，等确认后再放行。一日为中国时间 18:00 至次日 18:00，以 Quick check 发出时间（取消确认、其他发货前问题以相关来信/事项时间为准）定窗口；超出窗口的订单移到历史发货前需确认区。本区只放颜色确认、取消确认、其他发货前须处理的问题，不放一般客诉；每行写清暂缓原因和在等什么。</p>
     <div class="card">
       <div class="row">
         <div class="row-main">
-          <div class="order-line"><span class="order-no">#29823</span><span class="amount">$227.81</span><span class="tag tag-gray">2026-11-14 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复</span></div>
-          <div class="reason"><strong>情况：</strong>同色 11 双 Black（另 5 双 Charcoal、3 双 Midnight Blue，Men's Big &amp; Tall 10% Mulberry Silk Quarter Socks，XL / Fits US Men's 10–13），达同色 8 双及以上确认门槛；总额 $227.81，2026-11-14 新单；复购客（2 单）；Quick check 已于 2026-11-14 12:11 发出（初版格式有误，已于 12:11 重发修正版，已在已发邮件中核对分段无误），等待顾客回复确认。</div>
-          <div class="meta">状态：已发货（FULFILLED），2026-11-14 21:38 已发货；Quick check 已于 2026-11-14 12:11 发出，仍等待顾客回复颜色确认，不列入已确认可放行区；其退款 $72.96 已于 2026-11-14 执行完成，见最终决定区。</div>
+          <div class="reason">本区目前 0 单。本日窗口刚于 2026-12-10 18:00 开始，窗口内暂无新的待确认订单；今晨发出的 4 单未发货待确认（#210743、#210760、#210779、#210803，Quick check 分别于 2026-12-09 02:41、08:40、15:10、2026-12-10 05:11 发出）按窗口规则在历史区，仍未发货、仍等顾客回复确认，仓库仍暂缓发货。</div>
         </div>
-        <div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-14 12:11 发出，等待顾客回复颜色确认；该单已发货，不列入已确认可放行区；退款 $72.96 已于 2026-11-14 执行完成，见最终决定区。</div>
       </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29610</span><span class="amount">$85.28</span><span class="tag tag-gray">2026-11-06 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 8 双 Cloud White</span></div>
-          <div class="reason"><strong>情况：</strong>同色 8 双 Cloud White（Women's 98% Cotton 11" Calf-Length Relaxed Fit Socks 8 双 Cloud White），达同色 8 双及以上确认门槛；Shopify 实查该单已 FULFILLED，但发货前未收到顾客回复确认，Quick check 已于 2026-11-09 发出，等待顾客回复确认。顾客已于 2026-11-20 18:57 来信要求退货标签，见待决定区。</div>
-          <div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已于 2026-11-09 发出，等待顾客回复确认，不列入已确认可放行区。</div>
-        </div>
-        <div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-09 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区；顾客另要求退货标签，见待决定区。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29616</span><span class="amount">$85.28</span><span class="tag tag-gray">2026-11-07 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 8 双 Jet Black</span></div>
-          <div class="reason"><strong>情况：</strong>同色 8 双 Jet Black（Men's Ultra-Luxury Mulberry Silk &amp; Modal Crew Socks 8 双 Jet Black），达同色 8 双及以上确认门槛；Shopify 实查该单已 FULFILLED，但发货前未收到顾客回复确认，Quick check 已于 2026-11-09 发出，等待顾客回复确认。</div>
-          <div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已于 2026-11-09 发出，等待顾客回复确认，不列入已确认可放行区。</div>
-        </div>
-        <div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-09 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29624</span><span class="amount">$65.60</span><span class="tag tag-gray">2026-11-07 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 8 双 Black</span></div>
-          <div class="reason"><strong>情况：</strong>同色 8 双 Black，Women's 98% Cotton Classic Roll Top Slouch Socks 8 双 Black，达同色 8 双及以上确认门槛；Shopify 实查该单已 FULFILLED，但发货前未收到顾客回复确认，Quick check 已于 2026-11-09 发出，等待顾客回复确认。</div>
-          <div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已于 2026-11-09 发出，等待顾客回复确认，不列入已确认可放行区。</div>
-        </div>
-        <div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-09 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29657</span><span class="amount">$65.60</span><span class="tag tag-gray">2026-11-08 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 8 双 Onyx Black</span></div>
-          <div class="reason"><strong>情况：</strong>同色 8 双 Onyx Black（Women's 99% Supima Cotton Ultra-Soft Mesh Crew Socks 8 双 Onyx Black），达同色 8 双及以上确认门槛；Quick check 已于 2026-11-09 发出；2026-11-11 夜已发货（FULFILLED），发货前未收到顾客回复确认。</div>
-          <div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已发出，等待顾客回复确认，不列入已确认可放行区。</div>
-        </div>
-        <div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-09 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29661</span><span class="amount">$87.03</span><span class="tag tag-gray">2026-11-08 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 8 双 Pearl Ivory</span></div>
-          <div class="reason"><strong>情况：</strong>同色 8 双 Pearl Ivory（Women's 99% Supima Cotton Breathable Mesh Low Cut Socks 8 双 Pearl Ivory），达同色 8 双及以上确认门槛；Quick check 已于 2026-11-09 发出；2026-11-11 夜已发货（FULFILLED），发货前未收到顾客回复确认。</div>
-          <div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已发出，等待顾客回复确认，不列入已确认可放行区。</div>
-        </div>
-        <div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-09 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29664</span><span class="amount">$52.48</span><span class="tag tag-gray">2026-11-08 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 8 双 Heather Grey</span></div>
-          <div class="reason"><strong>情况：</strong>同色 8 双 Heather Grey（Men's 92% Cotton Ultra-Soft Heathered No-Show Socks 8 双 Heather Grey），达同色 8 双及以上确认门槛；Quick check 已于 2026-11-09 发出；2026-11-11 夜已发货（FULFILLED），发货前未收到顾客回复确认。</div>
-          <div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已发出，等待顾客回复确认，不列入已确认可放行区。</div>
-        </div>
-        <div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-09 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div>
-      </div>
+    </div>
+    <p class="legend"><strong>本日流转（2026-12-10 18:30 轮次）：</strong>新建本区；窗口为 2026-12-10 18:00 至 2026-12-11 18:00（中国时间），窗口内暂无待确认订单，本区 0 单。</p>
+  </section>
+
+  <!-- 历史发货前需确认 -->
+  <section id="sec-preconfirm" aria-labelledby="h-preconfirm">
+    <div class="sec-head"><h2 id="h-preconfirm">历史发货前需确认</h2><span class="count">15 单</span><span class="hint">2 单已发货后补发确认等待回复，9 单已发货已确认，4 单未发货等待回复</span></div>
+    <div class="card">
       <div class="row">
         <div class="row-main">
           <div class="order-line"><span class="order-no">#29665</span><span class="amount">$89.98</span><span class="tag tag-gray">2026-11-08 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 10 双 White</span></div>
@@ -228,129 +187,20 @@
       </div>
       <div class="row">
         <div class="row-main">
-          <div class="order-line"><span class="order-no">#29677</span><span class="amount">$122.40</span><span class="tag tag-gray">2026-11-08 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 12 双 Blush Pink</span></div>
-          <div class="reason"><strong>情况：</strong>同色 12 双 Blush Pink（另 6 双 Latte，Women's 98% Cotton Heel Tab Low-Cut Socks），达同色 8 双及以上确认门槛；该单在 Quick check 发出前已发货（FULFILLED），Quick check 已于 2026-11-09 发出 — 已发货后补发确认、发货前未确认，等待顾客回复确认。</div>
-          <div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已于 2026-11-09 发出，等待顾客回复确认，不列入已确认可放行区。</div>
-        </div>
-        <div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-09 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29678</span><span class="amount">$72.16</span><span class="tag tag-gray">2026-11-08 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 8 双 Black</span></div>
-          <div class="reason"><strong>情况：</strong>同色 8 双 Black（Men's Big &amp; Tall 98% Cotton Non-Binding Socks 8 双 Black），达同色 8 双及以上确认门槛；Quick check 已于 2026-11-09 发出；2026-11-11 夜已发货（FULFILLED），发货前未收到顾客回复确认。</div>
-          <div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已发出，等待顾客回复确认，不列入已确认可放行区。</div>
-        </div>
-        <div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-09 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div>
-      </div>
-
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29692</span><span class="amount">$122.40</span><span class="tag tag-gray">2026-11-09 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 18 双 White</span></div>
-          <div class="reason"><strong>情况：</strong>同色 18 双 White（Men's 98% Cotton High-Density Ribbed Crew Socks 18 双 White），达同色 8 双及以上确认门槛；Quick check 已于 2026-11-09 17:40 发出；新客（仅 1 单）；2026-11-11 夜已发货（FULFILLED），发货前未收到顾客回复确认。</div>
-          <div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已发出，等待顾客回复确认，不列入已确认可放行区。</div>
-        </div>
-        <div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-09 17:40 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29698</span><span class="amount">$87.03</span><span class="tag tag-gray">2026-11-09 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 8 双 Charcoal</span></div>
-          <div class="reason"><strong>情况：</strong>同色 8 双 Charcoal（Men's 98% Cotton 5" Color-Block Full Terry Crew Socks 8 双 Charcoal），达同色 8 双及以上确认门槛；Quick check 已于 2026-11-10 08:08 发出；复购客（3 单）；2026-11-12 夜已发货（FULFILLED），发货前未收到顾客回复确认。</div>
-          <div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已发出，等待顾客回复确认，不列入已确认可放行区。</div>
-        </div>
-        <div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-10 08:08 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29713</span><span class="amount">$53.63</span><span class="tag tag-gray">2026-11-09 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 8 双 White</span></div>
-          <div class="reason"><strong>情况：</strong>同色 8 双 White（Men's 98% Cotton Breathable Mesh Ankle Socks 8 双 White），达同色 8 双及以上确认门槛；Quick check 已于 2026-11-10 08:08 发出；新客（仅 1 单）；2026-11-12 夜已发货（FULFILLED），发货前未收到顾客回复确认。</div>
-          <div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已发出，等待顾客回复确认，不列入已确认可放行区。</div>
-        </div>
-        <div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-10 08:08 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29735</span><span class="amount">$56.70</span><span class="tag tag-gray">2026-11-10 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 12 双 Blue</span></div>
-          <div class="reason"><strong>情况：</strong>同色 12 双 Blue（Kid's Organic Soft-Touch 97% Cotton Crew Socks 4-Pack 3 包 Blue Pack，2 × L、1 × XL），达同色 8 双及以上确认门槛；Quick check 已于 2026-11-10 18:41 发出；新客（仅 1 单）；2026-11-11 夜已发货（FULFILLED），发货前未收到顾客回复确认。</div>
-          <div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已发出，等待顾客回复确认，不列入已确认可放行区。</div>
-        </div>
-        <div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-10 18:41 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29755</span><span class="amount">$72.16</span><span class="tag tag-gray">2026-11-11 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 8 双 White</span></div>
-          <div class="reason"><strong>情况：</strong>同色 8 双 White（Women's 92% Cotton Terry Cushion Low Cut Socks 8 双 White，US Women's 5–9），达同色 8 双及以上确认门槛；Quick check 已于 2026-11-11 09:44 发出；2026-11-13 夜已发货（FULFILLED），发货前未收到顾客回复确认。</div>
-          <div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已发出，等待顾客回复确认，不列入已确认可放行区。</div>
-        </div>
-        <div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-11 09:44 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29765</span><span class="amount">$125.05</span><span class="tag tag-gray">2026-11-11 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 18 双 White</span></div>
-          <div class="reason"><strong>情况：</strong>同色 18 双 White（Women's 98% Cotton Heel Tab Low-Cut Socks 18 双 White，US Women's 5–9），达同色 8 双及以上确认门槛；总额 $125.05（含运费险 $2.65），2026-11-11 新单；Quick check 已于 2026-11-11 14:40 发出；2026-11-13 夜已发货（FULFILLED），发货前未收到顾客回复确认。</div>
-          <div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已发出，等待顾客回复确认，不列入已确认可放行区。</div>
-        </div>
-        <div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-11 14:40 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29769</span><span class="amount">$58.50</span><span class="tag tag-gray">2026-11-11 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 8 双 All White</span></div>
-          <div class="reason"><strong>情况：</strong>同色 8 双 All White（Kids' Soft Macaron 97% Long-Staple Cotton 4-Pack 2 包 All White，M + XL，共 8 双），达同色 8 双及以上确认门槛；Quick check 已于 2026-11-12 00:15 发出；2026-11-12 夜已发货（FULFILLED），发货前未收到顾客回复确认。</div>
-          <div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已发出，等待顾客回复确认，不列入已确认可放行区。</div>
-        </div>
-        <div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-12 00:15 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29770</span><span class="amount">$104.96</span><span class="tag tag-gray">2026-11-11 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 8 双 Black</span></div>
-          <div class="reason"><strong>情况：</strong>同色 8 双 Black（Men's TENCEL™ &amp; Merino Wool Blend 5.5" Classic Crew Socks 8 双 Black，US Men's 7–11），达同色 8 双及以上确认门槛；Quick check 已于 2026-11-12 00:14 发出；2026-11-13 夜已发货（FULFILLED），发货前未收到顾客回复确认。</div>
-          <div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已发出，等待顾客回复确认，不列入已确认可放行区。</div>
-        </div>
-        <div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-12 00:14 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
           <div class="order-line"><span class="order-no">#29881</span><span class="amount">$58.44</span><span class="tag tag-gray">2026-11-16 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 8 双 Black</span></div>
           <div class="reason"><strong>情况：</strong>同色 8 双 Black（Women's 98% Cotton Heel Tab Low-Cut Socks 8 双 Black，US Women's 5–9），达同色 8 双及以上确认门槛；Quick check 已于 2026-11-16 13:13 发出；该单已于 2026-11-17 发货（FULFILLED），发货前未收到顾客回复确认；顾客已于 2026-11-18 05:29 回复 Looks good，确认全要 Black。顾客另来信称不想为毛巾付费，见待决定区。</div>
           <div class="meta">状态：已发货（FULFILLED），发货前未确认；顾客已于 2026-11-18 05:29 回复确认全要 Black，不列入已确认可放行区。</div>
         </div>
         <div class="action"><b>下一步 · 已发货后补发确认</b>顾客已于 2026-11-18 05:29 回复确认（Looks good）；该单已发货，不列入已确认可放行区，无需进一步操作；毛巾收费问题见待决定区。</div>
       </div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#29955</span><span class="amount">$67.05</span><span class="tag tag-gray">2026-11-19 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 8 双 Oatmeal Heather</span></div><div class="reason"><strong>情况：</strong>同色 8 双 Oatmeal Heather（Women's 98% Cotton Relaxed-Fit Heather Crew Socks，US Women's 5–9），达同色 8 双及以上确认门槛；总额 $67.05，2026-11-19 新单；Quick check 已于 2026-11-19 11:11 发出，等待顾客回复确认。该单已于 2026-11-21 13:20 发货（FULFILLED），发货前未收到顾客回复确认。</div><div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已于 2026-11-19 11:11 发出，等待顾客回复确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-19 11:11 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#29992</span><span class="amount">$189.41</span><span class="tag tag-gray">2026-11-21 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复</span></div><div class="reason"><strong>情况：</strong>同色 18 双 Black（Men's 98% Cotton Mid-Calf Dress &amp; Casual Crew Socks，US Men's 7–11），另同色 10 双 Black 与 8 双 White（Women's 98% Cotton Heel Tab Low-Cut Socks，US Women's 5–9），均达同色 8 双及以上确认门槛；总额 $189.41，2026-11-21 新单；Quick check 已于 2026-11-21 03:12 发出，等待顾客回复确认。该单已于 2026-11-21 13:20 发货（FULFILLED），发货前未收到顾客回复确认。</div><div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已于 2026-11-21 03:12 发出，等待顾客回复确认，不列入已确认可放行区。2026-12-07 顾客来信要求退回其中 18 双男款，已移入待决定区待用户定夺；Quick check 颜色确认仍待顾客回复。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-21 03:12 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
       <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210004</span><span class="amount">$67.05</span><span class="tag tag-gray">2026-11-21 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 8 双 Black</span></div><div class="reason"><strong>情况：</strong>同色 8 双 Black（Women's 98% Cotton Classic Roll Top Slouch Crew Socks，US Women's 5–9），达同色 8 双及以上确认门槛；总额 $67.05，2026-11-21 新单；该单在 Quick check 发出前已发货（FULFILLED），Quick check 已于 2026-11-21 09:42 发出 — 已发货后补发确认、发货前未确认；顾客已于 2026-11-22 03:18 回复 Looks good，确认 8 双 Black 无误。</div><div class="meta">状态：已发货（FULFILLED），发货前未确认；顾客已于 2026-11-22 03:18 回复确认 8 双 Black 无误，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>顾客已于 2026-11-22 03:18 回复确认（Looks good）；该单已发货，不列入已确认可放行区，无需进一步操作。</div></div>
       <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210022</span><span class="amount">$62.05</span><span class="tag tag-gray">2026-11-22 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 8 双 Black</span></div><div class="reason"><strong>情况：</strong>同色 8 双 Black（Women's 95% Cotton 8.5" Vintage-Inspired Heather Crew Socks，US Women's 5–8.5），达同色 8 双及以上确认门槛；总额 $62.05，2026-11-22 新单；另附赠品 1 件 "The Sock Guardian" Mesh Laundry Wash Bag；Quick check 已于 2026-11-22 03:42 发出，发出时订单尚未发货；订单已于 2026-11-24 09:09 发货（FULFILLED），发货前未收到顾客回复确认 — 已发货后补发确认、发货前未确认；顾客已于 2026-11-24 12:23 回复确认全要 Black，订单 8 双全是 Black，与确认一致。</div><div class="meta">状态：已发货（FULFILLED），发货前未确认；顾客已于 2026-11-24 12:23 回复确认全 8 双 Black 无误，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>顾客已于 2026-11-24 12:23 回复确认（全要 Black）；该单已发货，不列入已确认可放行区，无需进一步操作。</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210007</span><span class="amount">$53.51</span><span class="tag tag-gray">2026-11-21 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复</span></div><div class="reason"><strong>情况：</strong>同色 8 双 White（Men's 60% Bamboo Fiber Anti-Odor Crew Socks，US Men's 7–10.5），另 1 双 White（Women's 92% Cotton Terry Cushion Low Cut Socks，US Women's 5–9）与 1 赠品洗袋，达同色 8 双及以上确认门槛；总额 $53.51，2026-11-21 新单；Quick check 已于 2026-11-21 11:41 发出，发货前未收到顾客回复；该单已于 2026-11-21 13:20 发货（4PX），至今无回复。</div><div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已于 2026-11-21 11:41 发出，至今无回复，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-21 11:41 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210019</span><span class="amount">$73.98</span><span class="tag tag-gray">2026-11-22 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复</span></div><div class="reason"><strong>情况：</strong>同色 8 双 Black（Men's 99% Supima® Cotton Breathable Mesh Low Cut Socks 8 双 Black，US Men's 7–10.5），达同色 8 双及以上确认门槛；总额 $73.98，2026-11-22 新单；Quick check 已于 2026-11-22 02:11 发出（已在已发邮件中核对分段无误），发货前未收到顾客回复；该单已于 2026-11-24 09:09 发货（4PX），至今无回复。</div><div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已于 2026-11-22 02:11 发出，至今无回复，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-22 02:11 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210115</span><span class="amount">$57.00</span><span class="tag tag-gray">2026-11-25 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 8 双 White</span></div><div class="reason"><strong>情况：</strong>同色 8 双 White（Women's 98% Cotton Heel Tab Low-Cut Socks 8 双 White，US Women's 5–9），达同色 8 双及以上确认门槛；总额 $57.00，2026-11-25 新单；Quick check 已于 2026-11-25 10:41 发出；该单已于 2026-11-27 发货（FULFILLED），发货前未收到顾客回复确认。</div><div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已于 2026-11-25 10:41 发出，等待顾客回复确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-25 10:41 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210197</span><span class="amount">$57.00</span><span class="tag tag-gray">2026-11-28 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 8 双 Midnight Blue</span></div><div class="reason"><strong>情况：</strong>同色 8 双 Midnight Blue（Men's 98% Cotton Everyday Low-Cut Ankle Socks 8 双 Midnight Blue，US Men's 7–10.5），达同色 8 双及以上确认门槛；总额 $57.00，2026-11-28 新单；另附运费险；Quick check 已于 2026-11-28 02:42 发出；该单已于 2026-11-28 发货（FULFILLED），发货前未收到顾客回复确认。</div><div class="meta">状态：已发货（FULFILLED），发货前未确认；Quick check 已于 2026-11-28 02:42 发出，等待顾客回复确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-11-28 02:42 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
       <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210263</span><span class="amount">$165.24</span><span class="tag tag-gray">2026-11-29 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 同色 18 双 Stone + 18 双 White</span></div><div class="reason"><strong>情况：</strong>同色 18 双 Stone（Men's Big & Tall 98% Cotton Quarter Socks 18 双 Stone，XL，Fits US Men's 10–13）与同色 18 双 White（Women's 98% Cotton High-Density Ribbed Crew Socks 18 双 White，US Women's 5–9），均达同色 8 双及以上确认门槛；另附赠品 1 件 Weava Socks Travel Organizer Bag（Dusty Pink）；总额 $165.24，2026-11-29 新单；新客（仅 1 单）；Quick check 已于 2026-11-29 01:13 发出；订单已于 2026-11-29 13:46 发货（FULFILLED），发货前未收到顾客回复确认——已发货后补发确认、发货前未确认；顾客已于 2026-11-29 22:58 回复 Looks good，确认 18 双 Stone + 18 双 White 无误。</div><div class="meta">状态：已发货（FULFILLED），发货前未确认；顾客已于 2026-11-29 22:58 回复确认 18 双 Stone + 18 双 White 无误，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>顾客已于 2026-11-29 22:58 回复确认（Looks good）；该单已发货，不列入已确认可放行区，无需进一步操作。</div></div>
-            <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210193</span><span class="amount">$100.04</span><span class="tag tag-gray">2026-11-28 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复 · 同色 18 双 Black</span></div><div class="reason"><strong>情况：</strong>同色 18 双 Black（Men's 98% Cotton High-Density Ribbed Crew Socks 18 双 Black，US Men's 7–11），达同色 8 双及以上确认门槛；总额 $100.04，2026-11-28 新单；另附赠品 1 件 100% Cotton Oversized Ribbed Towel（20" x 40"，Forest Pine）与运费险；Quick check 已于 2026-11-28 01:50 发出，等待顾客回复确认。</div><div class="meta">状态：已发货（FULFILLED，Shopify 2026-11-30 08:00 实查）；Quick check 已于 2026-11-28 01:50 发出，仍等待顾客回复确认 — 已发货后补发确认、发货前未确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已发出，等待顾客回复确认；该单已发货，不列入已确认可放行区</div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210251</span><span class="amount">$71.84</span><span class="tag tag-gray">2026-11-28 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 待回信解释后再确认 · 同色 12 双 Blue</span></div><div class="reason"><strong>情况：</strong>同色 12 双 Blue（Baby &amp; Toddler Minimalist Ribbed Critter Face Crew Socks 4-Pack 3 包，Blue，L，1-3T Toddler | Shoe Size: 4-7T），另 1 包 Baby &amp; Toddler Shark &amp; Submarine Crew Socks 4-Pack（Variety 4-Pack）+ 1 包 Baby &amp; Toddler Vibrant Solid-Color Crew Socks 4-Pack（Vibrant Candy）+ 运费险；达同色 8 双及以上确认门槛；总额 $71.84，2026-11-28 新单；复购客（2 单，累计 $151.24）；Quick check 已于 2026-11-28 13:43 发出。顾客已于 2026-11-29 00:03 回信，她原以为是 multicolor blue pack（多色蓝包），问“如果全要蓝色，会是哪种蓝？”；她尚未确认，仍需等她确认后才能放行。</div><div class="meta">状态：已发货（FULFILLED，Shopify 2026-11-30 08:00 实查）；Quick check 已于 2026-11-28 13:43 发出，仍等待顾客回复确认 — 已发货后补发确认、发货前未确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 先回信说明</b>须先回信说明“全要 Blue”即 12 双均为 Critter Face 4-Pack 的 Blue 款，等她确认全要 Blue 还是混色后再放行；该单已发货，不列入已确认可放行区</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210256</span><span class="amount">$186.97</span><span class="tag tag-gray">2026-11-28 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复 · 同色 30 双 White</span></div><div class="reason"><strong>情况：</strong>同色 30 双 White（Men's 98% Cotton Everyday Low-Cut Ankle Socks 30 双 White，US Men's 7–10.5），另 4 双 Women's 92% Cotton Terry-Cushion Ribbed Quarter Ankle Socks（Denim Blue，US Women's 5–9）+ 4 双同款（Emerald Green，US Women's 5–9）+ 1 件 100% Cotton Embroidered Bear Face &amp; Hand Towel（Gift，Oatmeal Milk）+ 运费险；达同色 8 双及以上确认门槛；总额 $186.97，2026-11-28 新单；新客（仅 1 单）；Quick check 已于 2026-11-28 20:41 发出，等待顾客回复确认。</div><div class="meta">状态：已发货（FULFILLED，Shopify 2026-11-30 08:00 实查）；Quick check 已于 2026-11-28 20:41 发出，仍等待顾客回复确认 — 已发货后补发确认、发货前未确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已发出，等待顾客回复确认；该单已发货，不列入已确认可放行区</div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210261</span><span class="amount">$72.49</span><span class="tag tag-gray">2026-11-29 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复 · 同色 8 双 White</span></div><div class="reason"><strong>情况：</strong>同色 8 双 White（Men's 92% Cotton Full Terry-Cushion Thermal Crew Socks 8 双 White，US Men's 7–10.5）；达同色 8 双及以上确认门槛；总额 $72.49，2026-11-29 新单；复购客（3 单）；Quick check 已于 2026-11-29 00:12 发出，等待顾客回复确认。</div><div class="meta">状态：已发货（FULFILLED，Shopify 2026-11-30 08:00 实查）；Quick check 已于 2026-11-29 00:12 发出，仍等待顾客回复确认 — 已发货后补发确认、发货前未确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已发出，等待顾客回复确认；该单已发货，不列入已确认可放行区</div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210278</span><span class="amount">$182.80</span><span class="tag tag-gray">2026-11-29 · 已发货（FULFILLED，Shopify 2026-11-30 08:00 实查）</span><span class="tag tag-green">已确认 · 已移入已确认可放行区 · 同色 18 双 White</span></div><div class="reason"><strong>情况：</strong>同色 18 双 White（Men's 99% SUPIMA Cotton 6-Inch Ribbed Crew Socks 共 30 双：White 18 双、Charcoal 4 双、Sliver Ash 4 双、Black 4 双，US Men's 7–10.5），达同色 8 双及以上确认门槛；另附赠品 1 件旅行收纳包（Dusty Pink）与运费险；总额 $182.80，2026-11-29 新单（2026-11-29 05:27 下单），PAID / UNFULFILLED；Quick check 已于 2026-11-29 05:42 发出；顾客已于 2026-11-29 08:50 回复确认（Looks good, please proceed），确认 18 双全要 White（18 双 White 为确认项，其余颜色按原单），已移入已确认可放行区。</div><div class="meta">状态：已发货（FULFILLED）；顾客已于 2026-11-29 08:50 回复确认，该单已发货，已从已确认可放行区拿掉。</div></div><div class="action"><b>下一步 · 已确认</b>顾客已确认；该单已发货，已从已确认可放行区拿掉，无需进一步操作。</div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210281</span><span class="amount">$98.99</span><span class="tag tag-gray">2026-11-29 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复 · 同色 8 双 Oatmeal Heather</span></div><div class="reason"><strong>情况：</strong>同色 8 双 Oatmeal Heather（Women's 98% Cotton 5.5" Color-Block Full Terry Crew Socks 8 双 Oatmeal Heather，US Women's 5–8.5），另 1 包 Kids' 97% Cotton Solid Ribbed Non-Binding Crew Socks (4-Pack)（All White / XL）；达同色 8 双及以上确认门槛；总额 $98.99，2026-11-29 新单；Quick check 已于 2026-11-29 06:42 发出，等待顾客回复确认。</div><div class="meta">状态：已发货（FULFILLED，Shopify 2026-11-30 08:00 实查）；Quick check 已于 2026-11-29 06:42 发出，仍等待顾客回复确认 — 已发货后补发确认、发货前未确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已发出，等待顾客回复确认；该单已发货，不列入已确认可放行区</div>
+            <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210278</span><span class="amount">$182.80</span><span class="tag tag-gray">2026-11-29 · 已发货（FULFILLED，Shopify 2026-11-30 08:00 实查）</span><span class="tag tag-green">已确认 · 已移入已确认可放行区 · 同色 18 双 White</span></div><div class="reason"><strong>情况：</strong>同色 18 双 White（Men's 99% SUPIMA Cotton 6-Inch Ribbed Crew Socks 共 30 双：White 18 双、Charcoal 4 双、Sliver Ash 4 双、Black 4 双，US Men's 7–10.5），达同色 8 双及以上确认门槛；另附赠品 1 件旅行收纳包（Dusty Pink）与运费险；总额 $182.80，2026-11-29 新单（2026-11-29 05:27 下单），PAID / UNFULFILLED；Quick check 已于 2026-11-29 05:42 发出；顾客已于 2026-11-29 08:50 回复确认（Looks good, please proceed），确认 18 双全要 White（18 双 White 为确认项，其余颜色按原单），已移入已确认可放行区。</div><div class="meta">状态：已发货（FULFILLED）；顾客已于 2026-11-29 08:50 回复确认，该单已发货，已从已确认可放行区拿掉。</div></div><div class="action"><b>下一步 · 已确认</b>顾客已确认；该单已发货，已从已确认可放行区拿掉，无需进一步操作。</div>
       <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210287</span><span class="amount">$73.98</span><span class="tag tag-gray">2026-11-29 · 已发货（FULFILLED，Shopify 2026-11-30 08:00 实查）</span><span class="tag tag-green">已确认 · 已移入已确认可放行区 · 同色 8 双 White</span></div><div class="reason"><strong>情况：</strong>同色 8 双 White（Men's 5.5" Full-Terry Quarter Crew Socks 8 双 White，US Men's 7–10.5），达同色 8 双及以上确认门槛；总额 $73.98，2026-11-29 07:42 下单的新单；新客；Quick check 已于 2026-11-29 08:04:56 由本次日更发出；顾客已于 2026-11-29 08:31 回复确认（Looks good!），确认 8 双 White 无误，已移入已确认可放行区。</div><div class="meta">状态：已发货（FULFILLED）；顾客已于 2026-11-29 08:31 回复确认，该单已发货，已从已确认可放行区拿掉。</div></div><div class="action"><b>下一步 · 已确认</b>顾客已确认；该单已发货，已从已确认可放行区拿掉，无需进一步操作。</div>
       <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210274</span><span class="amount">$53.63</span><span class="tag tag-gray">2026-11-29 · 已发货（FULFILLED，Shopify 2026-11-30 08:00 实查）</span><span class="tag tag-green">已确认 · 已移入已确认可放行区 · 同色 8 双 Blush Pink</span></div><div class="reason"><strong>情况：</strong>同色 8 双 Blush Pink（Women's 6.5-Inch Anti-Pilling Cotton-Blend Smooth Crew Socks 8 双 Blush Pink，US Women's 5–8.5），另附赠品 1 件 "The Sock Guardian" Mesh Laundry Wash Bag；达同色 8 双及以上确认门槛；总额 $53.63，2026-11-29 新单（2026-11-29 04:27 下单）；Quick check 已于 2026-11-29 04:43 发出；顾客已于 2026-11-29 04:56 回复确认（Looks good），确认 8 双 Blush Pink 无误，已移入已确认可放行区。</div><div class="meta">状态：已发货（FULFILLED）；顾客已于 2026-11-29 04:56 回复确认，该单已发货，已从已确认可放行区拿掉。</div></div><div class="action"><b>下一步 · 已确认</b>顾客已确认；该单已发货，已从已确认可放行区拿掉，无需进一步操作。</div>
       <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210275</span><span class="amount">$67.05</span><span class="tag tag-gray">2026-11-29 · 已发货（FULFILLED，Shopify 2026-11-30 08:00 实查）</span><span class="tag tag-green">已确认 · 已移入已确认可放行区 · 同色 8 双 Onyx Black</span></div><div class="reason"><strong>情况：</strong>同色 8 双 Onyx Black（Women's 99% Supima Cotton Ultra-Soft Mesh Crew Socks 8 双 Onyx Black，US Women's 5–8.5），另附赠品 1 件 "The Sock Guardian" Mesh Laundry Wash Bag；达同色 8 双及以上确认门槛；总额 $67.05，2026-11-29 新单（2026-11-29 04:31 下单）；Quick check 已于 2026-11-29 04:42 发出；顾客已于 2026-11-29 04:56 回复确认（Looks Good! Thanks for checking!），确认 8 双 Onyx Black 无误，已移入已确认可放行区。</div><div class="meta">状态：已发货（FULFILLED）；顾客已于 2026-11-29 04:56 回复确认，该单已发货，已从已确认可放行区拿掉。</div></div><div class="action"><b>下一步 · 已确认</b>顾客已确认；该单已发货，已从已确认可放行区拿掉，无需进一步操作。</div>
       
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210238</span><span class="amount">$80.47</span><span class="tag tag-gray">2026-11-28 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复 · 同色 8 双 Black</span></div><div class="reason"><strong>情况：</strong>同色 8 双 Black（Men's 99% Cotton Mesh-Ventilated Athletic Crew Socks 8 双 Black，US Men's 7–11），另 1 件 "The Sock Guardian" Mesh Laundry Wash Bag（Gift）+ 运费险；达同色 8 双及以上确认门槛；总额 $80.47，2026-11-28 新单；新客（1 单）；Quick check 已于 2026-11-28 09:12 发出，等待顾客回复确认。该单已于 2026-12-01 09:11 发货（FULFILLED），发货前未收到顾客回复确认。</div><div class="meta">状态：已发货（FULFILLED），2026-12-01 09:11 已发货；Quick check 已于 2026-11-28 09:12 发出，仍等待顾客回复确认 — 已发货后补发确认、发货前未确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已发出，等待顾客回复确认；该单已发货，不列入已确认可放行区</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210321</span><span class="amount">$86.60</span><span class="tag tag-gray">2026-11-30 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复 · 单款单色 8 双 Black</span></div><div class="reason"><strong>情况：</strong>8 双 Men's 95% Mercerized Cotton 3-Inch Quarter Ankle Socks（Black，US Men's 7-11）+ 4 双 Men's 99% Supima Cotton Silk-Touch Quarter Socks（Black，US Men's 7-10.5），共 12 双全黑；其中单款单色 8 双达同色 8 双及以上确认门槛；总额 $86.60，2026-11-30 01:07 下单，PAID / UNFULFILLED；Quick check 已于 2026-11-30 01:15 发出，等待顾客回复确认。该单已于 2026-12-01 16:15 发货（FULFILLED），发货前未收到顾客回复确认。</div><div class="meta">状态：已发货（FULFILLED），2026-12-01 16:15 已发货；Quick check 已于 2026-11-30 01:15 发出，仍等待顾客回复确认 — 已发货后补发确认、发货前未确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已发出，等待顾客回复确认；该单已发货，不列入已确认可放行区</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210338</span><span class="amount">$57.00</span><span class="tag tag-gray">2026-11-30 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复 · 同色 8 双 Black</span></div><div class="reason"><strong>情况：</strong>同色 8 双 Black（Men's 98% Cotton 3" Ribbed Ankle Socks 8 双 Black，US Men's 7-11），达同色 8 双及以上确认门槛；总额 $57.00，2026-11-30 03:48 下单，PAID / UNFULFILLED；复购客（2 单）；Quick check 已于 2026-11-30 04:12 发出，等待顾客回复确认。该单已于 2026-12-01 16:15 发货（FULFILLED），发货前未收到顾客回复确认。</div><div class="meta">状态：已发货（FULFILLED），2026-12-01 16:15 已发货；Quick check 已于 2026-11-30 04:12 发出，仍等待顾客回复确认 — 已发货后补发确认、发货前未确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已发出，等待顾客回复确认；该单已发货，不列入已确认可放行区</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210360</span><span class="amount">$75.55</span><span class="tag tag-gray">2026-11-30 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复 · 同色 9 双 White</span></div><div class="reason"><strong>情况：</strong>同色 9 双 White（Women's 98% Cotton 5" Fine-Knit Quarter Crew Socks 9 双 White，US Women's 5–9；另附赠 100% Cotton Embroidered Bear Face &amp; Hand Towel 1 条 Dusty Rose），达同色 8 双及以上确认门槛；总额 $75.55，2026-11-30 11:08 下单，PAID / UNFULFILLED；新客（1 单）；Quick check 已于 2026-11-30 11:11 发出，等待顾客回复确认。该单已于 2026-12-01 16:15 发货（FULFILLED），发货前未收到顾客回复确认。</div><div class="meta">状态：已发货（FULFILLED），2026-12-01 16:15 已发货；Quick check 已于 2026-11-30 11:11 发出，仍等待顾客回复确认 — 已发货后补发确认、发货前未确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已发出，等待顾客回复确认；该单已发货，不列入已确认可放行区</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210443</span><span class="amount">$135.26</span><span class="tag tag-gray">2026-12-01 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复 · 同色 8 双 Black</span></div><div class="reason"><strong>情况：</strong>男款 98% 棉 5.5 英寸全毛圈短袜（Men's 98% Cotton 5.5-Inch Full-Terry Quarter Crew Socks，US Men's 7–10.5）共 18 双——Black 8 双、Heather Grey 4 双、White 4 双、Graphite Slate 2 双，另附赠品 100% 棉超大罗纹毛巾（Forest Pine）；其中 Black 单款单色 8 双，达同色 8 双及以上确认门槛；总额 $135.26，2026-12-01 12:24 下单，PAID / UNFULFILLED；Quick check 已于 2026-12-01 12:41 发出，等待顾客回复确认。该单已于 2026-12-01 16:18 发货（FULFILLED），发货前未收到顾客回复确认。</div><div class="meta">状态：已发货（FULFILLED），2026-12-01 16:18 已发货；Quick check 已于 2026-12-01 12:41 发出，仍等待顾客回复确认 — 已发货后补发确认、发货前未确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已发出，等待顾客回复确认；该单已发货，不列入已确认可放行区</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210488</span><span class="amount">$65.60</span><span class="tag tag-gray">2026-12-02 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复 · 同色 8 双 Oatmeal</span></div><div class="reason"><strong>情况：</strong>同色 8 双 Oatmeal（Women's 99% Cotton Ultra-Thin Non-Binding Summer Socks 8 双 Oatmeal，US Women's 5–8.5），达同色 8 双及以上确认门槛；总额 $65.60，2026-12-02 23:51 下单，PAID / FULFILLED，2026-12-06 已发货；Quick check 已于 2026-12-03 00:11 发出，等待顾客回复确认全要 Oatmeal 还是混色后才能放行。</div><div class="meta">状态：已发货（FULFILLED），2026-12-06 已发货；Quick check 已发出，仍等待顾客回复颜色确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-12-03 00:11 发出，等待顾客回复确认；该单已于 2026-12-06 发货，不列入已确认可放行区。</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210507</span><span class="amount">$55.76</span><span class="tag tag-gray">2026-12-03 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复 · 同色 8 双 Charcoal</span></div><div class="reason"><strong>情况：</strong>同色 8 双 Charcoal（Men's 98% Cotton Non-Binding Relaxed Fit Socks 8 双 Charcoal，US Men's 7–11），达同色 8 双及以上确认门槛；总额 $55.76，2026-12-03 11:53 下单，PAID / FULFILLED，2026-12-06 已发货；Quick check 已于 2026-12-03 12:11 发出，等待顾客回复确认全要 Charcoal 还是混色后才能放行。</div><div class="meta">状态：已发货（FULFILLED），2026-12-06 已发货；Quick check 已发出，仍等待顾客回复颜色确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-12-03 12:11 发出，等待顾客回复确认；该单已于 2026-12-06 发货，不列入已确认可放行区。</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210516</span><span class="amount">$68.40</span><span class="tag tag-gray">2026-12-04 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复 · 同色 8 双 White</span></div><div class="reason"><strong>情况：</strong>同色 8 双 White（Men's 99% Cotton Mesh-Ventilated Athletic Crew Socks 8 双 White，US Men's 7–11），达同色 8 双及以上确认门槛；总额 $68.40，2026-12-04 00:39 下单，PAID / FULFILLED，2026-12-06 已发货；Quick check 已于 2026-12-04 00:41 发出，等待顾客回复确认全要 White 还是混色后才能放行。</div><div class="meta">状态：已发货（FULFILLED），2026-12-06 已发货；Quick check 已发出，仍等待顾客回复颜色确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-12-04 00:41 发出，等待顾客回复确认；该单已于 2026-12-06 发货，不列入已确认可放行区。</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210578</span><span class="amount">$92.25</span><span class="tag tag-gray">2026-12-06 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复 · 同色 10 双 Black</span></div><div class="reason"><strong>情况：</strong>同色 10 双 Black（Women's 92% Cotton Terry-Cushion Ribbed Quarter Ankle Socks 10 双 Black / US Women's 5–9，另 1 x "The Sock Guardian" Mesh Laundry Wash Bag（赠品）、1 x Weava's Shipping Protection），达同色 8 双及以上确认门槛；总额 $92.25，2026-12-06 新单；新客（仅 1 单）；订单已于 2026-12-06 发货（PAID / FULFILLED）；Quick check 已于 2026-12-06 03:41 发出，等待顾客回复确认。</div><div class="meta">状态：已发货（FULFILLED），2026-12-06 已发货；Quick check 已发出，仍等待顾客回复颜色确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-12-06 03:41 发出，等待顾客回复确认；该单已于 2026-12-06 发货，不列入已确认可放行区。</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210603</span><span class="amount">$73.61</span><span class="tag tag-gray">2026-12-06 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复 · 同色 8 双 Black</span></div><div class="reason"><strong>情况：</strong>同色 8 双 Black（Men's Big &amp; Tall 98% Cotton Non-Binding Socks 8 双 Black / XL (Fits US Men's 10–13)，另 1 x Weava's Shipping Protection），达同色 8 双及以上确认门槛；总额 $73.61，2026-12-06 10:17 下单，PAID / FULFILLED，2026-12-06 已发货；Quick check 已于 2026-12-06 10:42 发出，等待顾客回复确认全要 Black 还是混色后才能放行。</div><div class="meta">状态：已发货（FULFILLED），2026-12-06 已发货；Quick check 已发出，仍等待顾客回复颜色确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-12-06 10:42 发出，等待顾客回复确认；该单已于 2026-12-06 发货，不列入已确认可放行区。</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210646</span><span class="amount">$122.68</span><span class="tag tag-gray">2026-12-07 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复</span></div><div class="reason"><strong>情况：</strong>Quick check 已于 2026-12-07 10:41 发出，等待顾客回复确认。</div><div class="meta">状态：已发货（FULFILLED），2026-12-07 17:01 已发货；Quick check 已于 2026-12-07 10:41 发出，仍等待顾客回复确认——已发货后补发确认、发货前未确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-12-07 10:41 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210638</span><span class="amount">$179.01</span><span class="tag tag-gray">2026-12-07 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复 · 同色 15 双 Midnight Blue + 15 双 Charcoal</span></div><div class="reason"><strong>情况：</strong>同色 15 双 Midnight Blue + 15 双 Charcoal（Men's 99% SUPIMA® Cotton 6" Fine-Knit Dress Socks），均达同色 8 双及以上确认门槛；总额 $179.01；已于 2026-12-08 09:07–09:08 发货（FULFILLED）；Quick check 已于 2026-12-07 05:42 发出，仍等待顾客回复确认。</div><div class="meta">状态：已发货（FULFILLED），2026-12-08 09:07–09:08 发货；Quick check 已于 2026-12-07 05:42 发出，仍等待顾客回复确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-12-07 05:42 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
-            <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210499</span><span class="amount">$106.30</span><span class="tag tag-gray">2026-12-03 · 已发货（FULFILLED，09:10 发货）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复 · 同色 8 双 White</span></div><div class="reason"><strong>情况：</strong>同色 8 双 White（Women's 98% Cotton 5.5-Inch Ribbed Quarter Crew Socks 共 18 双——White 8 双、Oatmeal 2 双、Whi 3 双、Black 3 双、Beige 2 双，US Women's 5–9，另附运费险 1 份），其中 White 单款单色 8 双，达同色 8 双及以上确认门槛；总额 $106.30，2026-12-03 07:42 下单，PAID / UNFULFILLED；新客（1 单）；Quick check 已于 2026-12-03 08:08 发出，等待顾客回复确认。该单已于 2026-12-03 09:10 发货（FULFILLED），发货前未收到顾客回复确认 — 已发货后补发确认、发货前未确认。</div><div class="meta">状态：已发货（FULFILLED），2026-12-03 09:10 已发货；Quick check 已于 2026-12-03 08:08 发出，仍等待顾客回复确认 — 已发货后补发确认、发货前未确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已发出，等待顾客回复确认；该单已发货，不列入已确认可放行区</div></div>
-      <div class="action"><b>下一步 · 未发货等待回复</b>Quick check 已于 2026-12-07 10:41 发出，等待顾客回复确认；该单未发货，不列入已确认可放行区。</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210657</span><span class="amount">$72.49</span><span class="tag tag-gray">2026-12-07 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复 · 同色 8 双 Heather Denim Blue</span></div><div class="reason"><strong>情况：</strong>同色 8 双 Heather Denim Blue（Men's 98% Cotton 7.5" Non-Binding Full-Terry Crew Socks 8 双 Heather Denim Blue，US Men's 7–10.5），另附赠品 1 条 100% Cotton Embroidered Bear Face &amp; Hand Towel（Oatmeal Milk），达同色 8 双及以上确认门槛；总额 $72.49，2026-12-07 16:58 下单；已于 2026-12-08 09:07–09:08 发货（FULFILLED）；Quick check 已于 2026-12-07 17:11 发出，仍等待顾客回复确认。</div><div class="meta">状态：已发货（FULFILLED），2026-12-08 09:07–09:08 发货；Quick check 已于 2026-12-07 17:11 发出，仍等待顾客回复确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-12-07 17:11 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210667</span><span class="amount">$57.00</span><span class="tag tag-gray">2026-12-07 · 未发货（UNFULFILLED）</span><span class="tag tag-amber">未发货等待回复 · 同色 8 双 White</span></div><div class="reason"><strong>情况：</strong>同色 8 双 White（Men's Classic 98% Cotton 5" Quarter Crew Socks 8 双 White，US Men's 7–10.5），另附赠品 1 条毛巾（Oatmeal Milk）与运费险，达同色 8 双及以上确认门槛；总额 $57.00，2026-12-07 下单，PAID / UNFULFILLED；Quick check 已于 2026-12-08 00:41 发出，等待顾客回复确认。</div><div class="meta">状态：未发货（UNFULFILLED）；Quick check 已于 2026-12-08 00:41 发出，等待顾客回复确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 未发货等待回复</b>Quick check 已于 2026-12-08 00:41 发出，等待顾客回复确认；该单未发货，不列入已确认可放行区。</div></div>
-      <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210682</span><span class="amount">$168.77</span><span class="tag tag-gray">2026-12-08 · 已发货（FULFILLED）</span><span class="tag tag-amber">已发货后补发确认 · 等待顾客回复 · 同色 28 双 White</span></div><div class="reason"><strong>情况：</strong>同色 28 双 White（Men's 99% Cotton Mesh-Ventilated Athletic Crew Socks 28 双 White，US Men's 7–11），另 1 双同款 Heather Grey、1 双同款 Black、赠品收纳包 1 个（Dusty Pink）与运费险，达同色 8 双及以上确认门槛；总额 $168.77，2026-12-08 下单；已于 2026-12-08 09:07–09:08 发货（FULFILLED）；Quick check 已于 2026-12-08 05:11 发出，仍等待顾客回复确认。</div><div class="meta">状态：已发货（FULFILLED），2026-12-08 09:07–09:08 发货；Quick check 已于 2026-12-08 05:11 发出，仍等待顾客回复确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 已发货后补发确认</b>Quick check 已于 2026-12-08 05:11 发出，等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
       <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210743</span><span class="amount">$67.05</span><span class="tag tag-gray">2026-12-09 · 未发货（UNFULFILLED）</span><span class="tag tag-amber">未发货等待回复 · 同色 8 双 Oatmeal</span></div><div class="reason"><strong>情况：</strong>同色 8 双 Oatmeal（Men's 98% Cotton 3" Ribbed Ankle Socks 8 双 Oatmeal，US Men's 7–11），另附运费险，达同色 8 双及以上确认门槛；总额 $67.05，2026-12-09 02:39 下单，PAID / UNFULFILLED；Quick check 已于 2026-12-09 02:41 发出，等待顾客回复确认。</div><div class="meta">状态：未发货（UNFULFILLED）；Quick check 已于 2026-12-09 02:41 发出，等待顾客回复确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 未发货等待回复</b>Quick check 已于 2026-12-09 02:41 发出，等待顾客回复确认；该单未发货，不列入已确认可放行区。</div></div>
       <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210760</span><span class="amount">$73.61</span><span class="tag tag-gray">2026-12-09 · 未发货（UNFULFILLED）</span><span class="tag tag-amber">未发货等待回复 · 同色 8 双 White</span></div><div class="reason"><strong>情况：</strong>同色 8 双 White（Women's 92% Cotton Terry-Cushion Ribbed Quarter Ankle Socks 8 双 White，US Women's 5–9），另附赠品 1 件 "The Sock Guardian" Mesh Laundry Wash Bag，达同色 8 双及以上确认门槛；总额 $73.61，2026-12-09 08:20 下单，PAID / UNFULFILLED；新客（仅 1 单）；Quick check 已于 2026-12-09 08:40 发出，等待顾客回复确认全要 White 还是混色。</div><div class="meta">状态：未发货（UNFULFILLED）；Quick check 已于 2026-12-09 08:40 发出，等待顾客回复确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 未发货等待回复</b>Quick check 已于 2026-12-09 08:40 发出，等待顾客回复确认；该单未发货，不列入已确认可放行区。</div></div>
       <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210779</span><span class="amount">$87.03</span><span class="tag tag-gray">2026-12-09 · 未发货（UNFULFILLED）</span><span class="tag tag-amber">未发货 · 已发送 · 等待顾客回复 · 同色 8 双 Black</span></div><div class="reason"><strong>情况：</strong>单款单色 8 双 Black（Men's 98% Cotton 5.5" Full-Terry Quarter Crew Socks 8 双 Black，US Men's 7–10.5），另 1 条 100% Cotton Embroidered Bear Face &amp; Hand Towel（Gift）— Oatmeal Milk，达同色 8 双及以上确认门槛；总额 $87.03，2026-12-09 15:00 下单，PAID / UNFULFILLED；复购客（2 单）；Quick check 已于 2026-12-09 15:10 发出（已在已发邮件中核对分段无误），等待顾客回复确认。</div><div class="meta">状态：未发货（UNFULFILLED）；Quick check 已于 2026-12-09 15:10 发出，等待顾客回复确认，不列入已确认可放行区。</div></div><div class="action"><b>下一步 · 未发货等待回复</b>等顾客回复确认颜色后再放行发货，没回复不能放行；该单未发货，不列入已确认可放行区。</div></div>
@@ -364,6 +214,7 @@
         <p class="legend"><strong>本日流转（2026-12-10 09:09 轮次）：</strong>#210814 已于 2026-12-10 09:10 发货（FULFILLED），发货前未收到顾客回复确认；Quick check 已于 2026-12-10 08:42 发出，继续等待顾客回复。</p>
         <p class="legend"><strong>本日流转（2026-12-10 13:09 轮次）：</strong>#210826（$103.53，同色 8 双 Black）为新增的同色 8 双及以上订单，Quick check 已于 2026-12-10 13:11 发出，已新增到本区“未发货等待回复”，等待顾客回复确认后才能放行发货，尚未放行。</p>
         <p class="legend"><strong>本日流转（2026-12-10 16:09 轮次）：</strong>#210826 已于 2026-12-10 发货（FULFILLED），发货前未收到顾客回复确认，已从“未发货等待回复”移入“已发货后补发确认等待回复”，继续等待顾客回复确认；本区分组为 45 单已发货后补发确认等待回复、9 单已发货已确认、6 单未发货等待回复，等待顾客回复确认总数仍为 51 单。</p>
+        <p class="legend"><strong>本日流转（2026-12-10 18:30 轮次）：</strong>本区改名历史发货前需确认；执行 Quick check 48 小时结案规则（发出后 48 小时无回复即结案、直接拿掉）：44 单已拿掉（43 单已发货后补发确认等待回复 + 1 单未发货等待回复 #210667，Quick check 发出时间均为 2026-12-08 05:11 或更早，最新为 #210682 于 2026-12-08 05:11 发出）；保留 15 单：2 单已发货后补发确认等待回复（#210814、#210826）、9 单已发货已确认、4 单未发货等待回复（#210743、#210760、#210779、#210803）。</p>
         <p class="legend"><strong>本日流转（2026-12-10 16:39 轮次）：</strong>#210800 顾客已于 2026-12-10 16:23 回复确认全要 Black（All 8 in black），已从本区移入已确认可放行区；本区分组为 45 单已发货后补发确认等待回复、9 单已发货已确认、5 单未发货等待回复，等待顾客回复确认总数为 50 单。</p>
         <p class="legend"><strong>本日流转（2026-12-09 08:00 日更）：</strong>#210638、#210657、#210682 已于 2026-12-08 09:07–09:08 发货，从“未发货等待回复”移入“已发货后补发确认等待回复”，仍等待顾客回复确认；本区分组为 43 单已发货后补发确认等待回复、9 单已发货已确认、3 单未发货等待回复（#210667、#210743、#210750），总数仍为 55 单；本次日更扫描新增 Quick check 0 封（36 单已逐单核对行项目，达标的 6 单 #210667、#210703、#210719、#210728、#210743、#210750 的 Quick check 均已发出，无新达标单）。</p>
 <p class="legend"><strong>本日流转（2026-12-09 08:39 轮次）：</strong>#210760（$73.61，同色 8 双 White）为新增的同色 8 双及以上订单，Quick check 已于 2026-12-09 08:40 发出，已新增到本区“未发货等待回复”，等待顾客回复确认后才能放行。</p>
@@ -588,6 +439,348 @@
     <p class="legend"><strong>本日流转（2026-12-05 08:00）：</strong>本次日更新增 Quick check 1 封（#210561，2026-12-05 08:12 发出，已在已发里核对分段）；30 分钟盯梢轮次发 1 封（#210558，2026-12-05 07:12 发出，已在已发里核对分段）；#210510 已发货，从可放行区拿掉。</p>
     <p class="legend"><strong>本日流转（2026-12-06 08:00 日更）：</strong>本次日更同色核查新单 #210562–#210595，仅 #210578 达 8 双门槛（Quick check 已于 2026-12-06 03:41 由盯梢轮次发出）；本次日更新增 Quick check 0 封；#210561、#210563 顾客已确认，已移入已确认可放行区。</p>
   </section>
+
+  <!-- 17TRACK -->
+  <section id="sec-track" aria-labelledby="h-track">
+    <div class="sec-head"><h2 id="h-track">17TRACK 逐单警报（当日新增）</h2><span class="count">本日新增 0 单</span><span class="hint">只计逐单警报，不使用聚合总数</span></div>
+    <p class="legend" style="margin:0 0 10px"><strong>注：</strong>本日 2026-12-10 新增 0 单；最新逐单警报为 #210157（2026-12-09 17:48 收到，投递失败重复警报）；本窗口（2026-12-09 08:00 至 2026-12-10 08:00）逐单警报 2 批，均为已在板订单的重复警报（#210132 2026-12-09 11:45 第五批、#210157 2026-12-09 17:48 第二批），不新增订单。17TRACK 聚合预警按规则不计入逐单警报、不使用聚合总数。</p>
+    <div class="card">
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#210254</span><span class="amount">$38.94</span><span class="tag tag-red">投递失败</span><span class="tag tag-teal">新客</span><span class="tag tag-gray">2026-11-28 下单 · 2026-11-29 发货 · 4PX 承运</span><span class="tag tag-gray">PAID / FULFILLED</span></div>
+          <div class="reason"><strong>情况：</strong>商品为 2 双 Men's 98% Cotton Non-Binding Relaxed Fit Socks（Heather Grey，US Men's 7–11）+ 1 双同款 Midnight Blue + 运费险；发货 2026-11-29，运输 11 天；最新轨迹 2026/12/08 10:03:27 Burlington, NJ 08016 包裹已退回 GOFO 仓库“Package Returned to GOFO Facility”，此前 2026/12/07 14:07:40 Glen Mills, PA 19342 投递失败“Delivery Exception, Incorrect/Insufficient Address”；17TRACK 逐单警报升级：2026-12-09 06:42 收到新警报（06:42:23 与 06:42:24 两封相同邮件，同一包裹，按 1 单计），此前 2026-12-08 06:30 已收到投递失败警报；新客（仅 1 单）。本区不写完整物流单号。</div>
+          <div class="meta">状态：投递失败，已退回 GOFO 仓库。</div>
+        </div>
+        <div class="action"><b>下一步</b>已转入下方 4PX 跟进区，向 4PX 跟进地址问题与重派/退回方案；警报本身不是决定，仍待用户定夺。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#210157</span><span class="amount">$73.61</span><span class="tag tag-red">投递失败</span><span class="tag tag-teal">老客</span><span class="tag tag-gray">2026-11-26 下单 · 2026-11-27 发货 · 4PX 承运</span><span class="tag tag-gray">PAID / FULFILLED</span></div>
+          <div class="reason"><strong>情况：</strong>商品为 8 双 Women's 92% Cotton Terry-Cushion Ribbed Quarter Ankle Socks（White，US Women's 5–9）+ 运费险；发货 2026-11-27，运输 14 天；最新轨迹 2026-12-08 10:53:16 Linden, NJ 07036 Processing at Designated Facility；此前 2026-12-06 18:43:25 Troy, NY 12180 投递失败‘Attempted Delivery: No access’，重派已定于 2026-12-09，结果待向 4PX 确认（见 4PX 区）；17TRACK 逐单警报于 2026-12-07 09:28 首次收到，2026-12-09 17:48 收到第二批重复警报（两封相同邮件，按 1 单计）；老客（该邮箱共 3 单）。本区不写完整物流单号。</div>
+          <div class="meta">状态：投递失败（无人接应），已安排重派。</div>
+        </div>
+        <div class="action"><b>下一步</b>已转入下方 4PX 跟进区，向 4PX 跟进重派安排与包裹现状；警报本身不是决定，仍待用户定夺。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#210132</span><span class="amount">$245.01</span><span class="tag tag-red">投递失败</span><span class="tag tag-teal">新客</span><span class="tag tag-gray">2026-11-25 下单 · 2026-11-26 发货 · 4PX 承运</span><span class="tag tag-gray">PAID / FULFILLED</span></div>
+          <div class="reason"><strong>情况：</strong>商品为 4 双 Men's 96% Merino Wool Heavyweight Smooth-Knit Crew Socks（Camel 2、Navy 2，US Men's 7–10.5）+ 运费险；发货 2026-11-26，运输 15 天；最新轨迹 2026-12-03 17:29:44 Chicago, IL 60606 投递失败“Delivery Exception, Business Closed”，此前 2026-12-03 07:55:22 已出库派送（Out for Delivery）；最新轨迹 2026-12-04 06:17:12 Franklin Park, IL 包裹已退回 GOFO 设施；2026-12-05 12:01:51 Franklin Park, IL 包裹再次显示已退回 GOFO 设施；2026-12-07 09:23:20 Franklin Park, IL 已出库重派（Out for Delivery）；最新轨迹 2026-12-07 20:05:41 Chicago, IL 60606 投递失败“Delivery Exception, Business Closed”——按顾客确认的办公时间（工作日 9–17 点）重派仍失败；2026-12-08 06:25 包裹已退回 GOFO 设施（Franklin Park）；GOFO 2026-12-09 09:58 回复正在安排重派；顾客 2026-12-09 22:39 回信称办公室当时开着、承运商“关门”说法不实，已提供家庭地址要求改送家里（地址不公开）；要向 4PX 问见 4PX 区（按新地址重派并确认排期）。17TRACK 逐单警报于 2026-12-04 13:24、2026-12-05 01:28、2026-12-06 13:41 与 2026-12-08 11:36 四批收到（每批两封相同邮件，同一包裹，按 1 单计）；新客（仅 1 单）。本区不写完整物流单号。</div>
+          <div class="meta">状态：投递失败，重派再次失败——2026-12-07 按顾客确认的办公时间（工作日 9–17 点）重派，当晚 20:05 仍因 Business Closed 投递失败；包裹是否再次退回 GOFO 设施尚无新轨迹确认。重派已申请——2026-12-05 18:03 已向 GOFO 发再派送请求并同步通知顾客，GOFO 18:12 回复将在 24 小时内核实并更新派送信息。顾客 2026-12-06 00:10 回信：请直接重派到办公室，工作日 9–17 点有人、无需签收、放前门。</div>
+        </div>
+        <div class="action"><b>下一步</b>已转入下方 4PX 跟进区；顾客已于 2026-12-05 18:03 收到我方更新通知（已告知 GOFO 单号、请其直接联系 GOFO 约再派送），我方同日 18:03 已向 GOFO 发再派送请求；GOFO 18:12 回复 24 小时内核实更新；2026-12-07 按顾客确认时间重派仍失败。警报本身不是决定，后续以 GOFO 的再次重派结果为准，仍待用户定夺。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#29752</span><span class="amount">$144.81</span><span class="tag tag-red">已送达</span><span class="tag tag-teal">新客</span><span class="tag tag-gray">2026-11-10 下单 · 2026-11-11 发货 · 4PX 承运</span><span class="tag tag-gray">PAID / FULFILLED</span></div>
+          <div class="reason"><strong>情况：</strong>商品为 12 双男袜各 1 双（41% 美利奴细罗纹刷毛中筒 Taupe、Anti-Pilling 羊毛混纺保暖中筒 Heather Grey、Dual-Knit 棉面美利奴里衬保暖中筒 Charcoal Heather、92% 棉防起球毛圈垫中筒 Black／Mocha／White 各 1、95% 棉毛圈垫罗纹运动中筒 Navy Blue／White／Olive Green 各 1、93% 美利奴厚重毛圈垫 Oatmeal、98% 棉 5.5″ 全毛圈中筒 Midnight Blue、99% 棉过膝毛圈管袜 Camel）+ 运费险；发货 2026-11-11，运输 22 天；2026-11-25 16:14:54 包裹到达 Eagle, CO 81631 邮局、可取件（Available for Pickup）；最新轨迹 2026-11-30 提醒安排重新投递（Reminder to Schedule Redelivery）；2026-11-30 17:10 包裹已在 Eagle, CO 81631 邮局被取走（Individual Picked Up at Post Office），已送达（17TRACK 2026-12-02 核实）；17TRACK 逐单警报于 2026-12-01 07:39 收到（同一警报收到两封相同邮件，按 1 单计）；新客（仅 1 单）。本区不写完整物流单号。</div>
+          <div class="meta">状态：已送达，包裹已于 2026-11-30 在 Eagle, CO 81631 邮局被取走。</div>
+        </div>
+        <div class="action"><b>下一步</b>已送达，无需再向 4PX 跟进；收件箱与已发均无该单顾客来信，不再提醒。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#29761</span><span class="amount">$37.83</span><span class="tag tag-red">投递失败</span><span class="tag tag-teal">新客</span><span class="tag tag-gray">2026-11-11 下单 · 2026-11-11 发货 · 4PX 承运</span><span class="tag tag-gray">PAID / FULFILLED</span></div>
+          <div class="reason"><strong>情况：</strong>2x “Titan Mesh” Big &amp; Tall Men's Ankle Socks（Charcoal 1、Black 1，XL）+ 1x “Artisan Series” Women's 3D Jacquard No-Show Socks 5-Pack（Variety 5-Pack）；发货 2026-11-11，运输 13 天；最新轨迹 2026-11-22 11:07:40 Modesto, CA 95350 投递失败“Delivery Exception, Business Closed”；17TRACK 逐单警报于 2026-11-23 10:33 收到；新客（仅 1 单）。本区不写完整物流单号。</div>
+          <div class="meta">状态：投递失败，商家关门（Business Closed），等重派或退回安排。</div>
+        </div>
+        <div class="action"><b>下一步</b>已转入下方 4PX 跟进区，向 4PX 跟进重派安排与后续处理；警报本身不是决定，退回后重派还是退款须先与顾客沟通、待用户定夺。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#29756</span><span class="amount">$34.59</span><span class="tag tag-red">已送达</span><span class="tag tag-teal">新客</span><span class="tag tag-gray">2026-11-11 下单 · 2026-11-11 发货 · 4PX 承运</span><span class="tag tag-gray">PAID / FULFILLED</span></div>
+          <div class="reason"><strong>情况：</strong>1x Kid's Organic Soft-Touch 97% Cotton Crew Socks 4-Pack（Pastel Pack / M）；发货 2026-11-11，运输 14 天；2026-11-22 11:30:03 Cleveland, 37311 投递失败“Customer refused to accept the package delivery. Package will be returned to sender unless otherwise instructed.”；2026-11-24 07:23:03 RINGGOLD, 30736 重新出库派送；最新轨迹 2026-11-24 10:34:23 US, Cleveland, 37311 Delivered；17TRACK 逐单警报于 2026-11-23 04:26 首次收到，2026-11-25 05:25 再次收到；新客（仅 1 单）。本区不写完整物流单号。</div>
+          <div class="meta">状态：承运商记录 2026-11-24 10:34 Delivered（11-24 07:23 RINGGOLD 重新出库派送后签收）；顾客已于 2026-12-04 留下五星好评，确认已收到。注意：17TRACK 2026-12-04 复核仍显示 Alert / Package Exception（退回警告，源自 11-22 拒收记录），该警告疑为未清除的旧标记，与签收扫描及五星评价不一致；已留待跟进单核实，暂不向 4PX 跟进。</div>
+        </div>
+        <div class="action"><b>下一步</b>已确认收到，无需再向 4PX 跟进；已从下方 4PX 跟进区拿掉。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#29670</span><span class="amount">$48.70</span><span class="tag tag-red">投递失败</span><span class="tag tag-teal">新客</span><span class="tag tag-gray">2026-11-09 下单 · 2026-11-09 发货 · 4PX 承运</span><span class="tag tag-gray">PAID / FULFILLED</span></div>
+          <div class="reason"><strong>情况：</strong>2026-11-20 07:53 Saugerties, NY 已出库派送（Out for Delivery），随后投递失败；最新轨迹 2026-11-20 08:12 Saugerties, NY“Held at Post Office, At Customer Request”（应顾客要求暂存邮局）；17TRACK 逐单警报于 2026-11-20 22:13 收到（同一警报收到两封相同邮件，按 1 单计）。本区不写完整物流单号。包裹未丢失，等顾客去邮局取件或重新安排派送。</div>
+          <div class="meta">状态：投递失败，包裹暂存邮局（应顾客要求），等顾客取件或重派。</div>
+        </div>
+        <div class="action"><b>下一步</b>包裹应顾客要求暂存邮局，无需联系承运商；等顾客取件或来信再跟进。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#29564</span><span class="amount">$103.73</span><span class="tag tag-red">投递失败</span><span class="tag tag-teal">新客</span><span class="tag tag-gray">2026-11-04 下单 · 2026-11-04 发货 · 4PX 承运</span><span class="tag tag-gray">PAID / FULFILLED</span></div>
+          <div class="reason"><strong>情况：</strong>2026-11-12 07:57 Minneapolis, MN 55405 已出库派送（Out for Delivery），随后投递失败；17TRACK 逐单警报于 2026-11-13 20:37 收到（同一警报收到两封相同邮件，按 1 单计）；2026-11-14 17TRACK 核实最新轨迹：2026-11-12 21:11 Minneapolis 尝试派送未成；尾程承运商为 Speedx。2026-11-16 晚 17TRACK 复查确认包裹已于 2026-11-14 10:17 送达（Minneapolis，放前门）；11-15 当天无任何轨迹记录，原定重派未发生。</div>
+          <div class="meta">状态：已送达（2026-11-14 10:17，放前门），已结案。</div>
+        </div>
+        <div class="action"><b>下一步</b>已结案，无需进一步操作；无需再联系 Speedx。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#29556</span><span class="amount">$80.36</span><span class="tag tag-red">已送达（承运商记录）</span><span class="tag tag-teal">新客</span><span class="tag tag-gray">2026-11-03 下单 · 2026-11-04 发货 · 4PX 承运</span><span class="tag tag-gray">PAID / FULFILLED</span></div>
+          <div class="reason"><strong>情况：</strong>2026-11-11 05:53 Wildomar, CA 92595 投递失败“Attempted Delivery: No access. The package is undeliverable and schedule to redeliver”；17TRACK 逐单警报于 2026-11-12 02:04 收到；已转入下方 4PX 跟进区。本区不写完整物流单号。承运商记录显示包裹已于 2026-11-11 16:06 送达收件人前门（Speedx），并非仍在等重派；2026-11-12 已发更正邮件并附签收照片，等顾客确认是否找到包裹。</div>
+          <div class="meta">状态：承运商记录已送达，等顾客确认是否找到包裹。</div>
+        </div>
+        <div class="action"><b>下一步</b>已转入下方 4PX 跟进区，向 4PX 跟进重新派送安排。</div>
+      </div>
+      <div class="row"><div class="row-main"><div class="reason">本日 2026-12-05 新增 1 单；最新逐单警报为 #210132（2026-12-05 01:28 收到，投递失败，包裹已退回 GOFO 设施）；#29752 包裹已于 2026-11-30 17:10 在 Eagle, CO 81631 邮局被取走、已送达（17TRACK 2026-12-02 核实）。17TRACK 聚合预警（2026-12-03 17:06）按规则不计入逐单警报、不使用聚合总数。</div></div></div>
+    </div>
+        <p class="legend"><strong>本日流转（2026-12-09 08:00 日更）：</strong>本日（2026-12-09）新增 1 单 #210254（06:42 两封相同邮件按 1 单计：2026-11-29 发货，在途 10 天；最新轨迹 2026/12/08 10:03:27 Burlington, NJ 08016 退回 GOFO 设施；此前 2026/12/07 14:07:40 Glen Mills, PA 19342 投递异常、地址不正确/不完整）；本窗口新增 2 单（#210132 2026-12-08 11:36、#210254）。#210132 为第四批警报，重派又失败，在途 13 天。</p>
+<p class="legend"><strong>本日流转（2026-12-08 11:39 轮次）：</strong>#210132 第四批 17TRACK 投递失败逐单警报（2026-12-08 11:36 收到，两封相同邮件，按 1 单计）：2026-12-07 09:23 出库重派，当晚 20:05 Chicago 再次 Business Closed 投递失败；运输 13 天；本日新增逐单警报 1→2 单。</p>
+    <p class="legend">本日 2026-12-05 新增 1 单；最新逐单警报为 #210132（2026-12-05 01:28 收到，投递失败，包裹已退回 GOFO 设施）；#29752 包裹已于 2026-11-30 17:10 在 Eagle, CO 81631 邮局被取走、已送达（17TRACK 2026-12-02 核实）。17TRACK 聚合预警（2026-12-03 17:06）按规则不计入逐单警报、不使用聚合总数。</p>
+  <p class="legend"><strong>本日流转（2026-12-10 08:00 日更）：</strong>本日新增 0 单；#210132、#210157 各 1 批重复警报，天数已更新；其余不变。</p>
+</section>
+
+  <!-- 派送超时 -->
+  <section id="sec-timeout" aria-labelledby="h-timeout">
+    <div class="sec-head"><h2 id="h-timeout">派送超时</h2><span class="count">10 单</span><span class="hint">已发货、超过 16 天未送达 · YunExpress 只进本区、不进 4PX 区</span></div>
+    <div class="card">
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#28576</span><span class="tag tag-red">超时 · 已退款</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-09-30</span></div>
+          <div class="reason"><strong>情况：</strong>最后扫描 2026-10-07，停滞 64 天。已退款。</div>
+        </div>
+        <div class="action"><b>状态</b>退款已定；包裹下落仍向 4PX 跟进。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#27749</span><span class="tag tag-red">超时 · 退回 / 弃件</span><span class="tag tag-gray">YunExpress</span><span class="tag tag-gray">发货 2026-08-31</span></div>
+          <div class="reason"><strong>情况：</strong>最后扫描 2026-10-15（退回 / 弃件轨迹），停滞 56 天。</div>
+        </div>
+        <div class="action"><b>状态</b>承运商 YunExpress，只进本区，不进 4PX 区。</div>
+      </div>
+      <div class="row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#28675</span><span class="tag tag-amber">超时</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-04</span></div>
+          <div class="reason"><strong>情况：</strong>最后扫描 2026-10-17，停滞 54 天。</div>
+        </div>
+        <div class="action"><b>状态</b>待 4PX 跟进，见下方。</div>
+      </div>
+      <div class="row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#28705</span><span class="tag tag-amber">超时</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-05</span></div>
+          <div class="reason"><strong>情况：</strong>最后扫描 2026-10-16，停滞 55 天。</div>
+        </div>
+        <div class="action"><b>状态</b>待 4PX 跟进，见下方。</div>
+      </div>
+      <div class="row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#28838</span><span class="tag tag-amber">超时</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-11</span></div>
+          <div class="reason"><strong>情况：</strong>最后扫描 2026-10-23，停滞 48 天。</div>
+        </div>
+        <div class="action"><b>状态</b>待 4PX 跟进，见下方。</div>
+      </div>
+      <div class="row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#28939</span><span class="tag tag-amber">超时 · 在途延迟</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-14</span></div>
+          <div class="reason"><strong>情况：</strong>最后扫描 2026-11-01（在途延迟），停滞 39 天，派送已 57 天。</div>
+        </div>
+        <div class="action"><b>状态</b>待 4PX 跟进，见下方。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#27868</span><span class="tag tag-red">超时 · 退回 / 弃件</span><span class="tag tag-gray">YunExpress</span><span class="tag tag-gray">发货 2026-09-02</span></div>
+          <div class="reason"><strong>情况：</strong>最后扫描 2026-10-26（退回 / 弃件轨迹），停滞 45 天。2026-11-08 经 YunExpress 官网核实状态为 Returned，尾程单号不在本区显示（Gofo 承运）。最终决定为免费补发，补发单 #29734 已发货。补发单 #29734 最新轨迹 2026-11-23 08:00 Hicksville 已出库派送（Out for Delivery），在途有进展、未送达。</div>
+        </div>
+        <div class="action"><b>状态</b>承运商 YunExpress，只进本区，不进 4PX 区。最终决定为免费补发，补发单 #29734 已发货，见最终决定区。</div>
+      </div>
+      <div class="row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#29098</span><span class="tag tag-amber">超时 · 投递失败</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-19</span></div>
+          <div class="reason"><strong>情况：</strong>最后扫描 2026-11-01 Greenville 投递失败，停滞 39 天，派送 52 天。</div>
+        </div>
+        <div class="action"><b>状态</b>待 4PX 跟进，见下方。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#28436</span><span class="tag tag-red">超时 · 投递失败</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-09-27</span></div>
+          <div class="reason"><strong>情况：</strong>最后扫描 2026-11-02 Vernon, CA 在途转下一设施，停滞 38 天，派送 74 天，投递失败；已退款（Shopify 2026-11-07 核实 REFUNDED）。</div>
+        </div>
+        <div class="action"><b>状态</b>待 4PX 跟进，见下方。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#28546</span><span class="amount">$50.40</span><span class="tag tag-red">超时 · 在途 72 天未送达</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">下单 2026-09-29 · 已发货（FULFILLED）</span></div>
+          <div class="reason"><strong>情况：</strong>下单 2026-09-29，已发货（FULFILLED），在途 72 天未送达；顾客 2026-11-14 来信称未收到（首购）；2026-11-14 17TRACK 核实：尾程 Speedx，2026-10-09 21:28 Fayetteville, AR 72701 已出库派送，2026-10-10 23:59 Delay in transit，之后无进展；安抚回信已发，已给顾客尾程单号。用户 2026-12-05 决定全额退款 $50.40 已执行，REFUND 交易 SUCCESS、已到账（2026-12-07 核实），致歉信已发 2026-12-05 17:50。全额退款 $50.40 的 REFUND 交易已变为 SUCCESS、已到账（2026-12-07 核实）。</div>
+        </div>
+        <div class="action"><b>状态</b>待 4PX 跟进，见下方。</div>
+      </div>
+    </div>
+        <p class="legend"><strong>本日流转（2026-12-09 08:00 日更）：</strong>仍为 10 单，天数各加 1 天：#28576 停滞 63 天、#27749 55 天、#28675 53 天、#28705 54 天、#28838 47 天、#28939 停滞 38 天/派送 56 天、#27868 停滞 44 天、#29098 停滞 38 天/派送 51 天、#28436 停滞 37 天/派送 73 天、#28546 在途 72 天；#210032 已于 2026-12-07 送达，不进本区，见待决定区。</p>
+<p class="legend">#29190、#29206 经 17TRACK 官网实查已于 2026-11-02 送达（#29190 送达 Menomonee Falls, WI；#29206 送达 Springfield, IL），不进本区。#29752 经 17TRACK 官网实查已于 2026-11-30 送达（Eagle, CO 81631 邮局取走），不进本区。#210032 已于 2026-12-07 送达（17TRACK 官网 2026-12-09 08:07 实查），不进本区，见待决定区。</p>
+<p class="legend"><strong>本日流转（2026-12-09 18:09 轮次）：</strong>#210157 第二批 17TRACK 投递失败逐单警报（2026-12-09 17:48 收到，两封相同邮件，按 1 单计）：最新轨迹 2026-12-08 10:53 Linden, NJ 处理中，重派已定于 2026-12-09；运输 13 天；不新增待办。</p>
+  <p class="legend"><strong>本日流转（2026-12-10 08:00 日更）：</strong>仍为 10 单，天数各加 1 天；#210032 已送达，不进区。</p>
+</section>
+
+  <!-- 4PX -->
+  <section id="sec-4px" aria-labelledby="h-4px">
+    <div class="sec-head"><h2 id="h-4px">需要向 4PX 物流跟进的订单</h2><span class="count">15 单</span><span class="hint">完整头程单号点击即可复制 · 点击后短暂显示“已复制”、不跳转</span></div>
+    <div class="notice" role="note" style="margin-top:0">
+      <p><strong>跟进口径：</strong>只要物流有问题 — 卡住超时、投递失败、地址问题、时效问题、退回等 — 都列入本区向 4PX 问情况。尾程未核实的单不编造，尾程写“尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补”。非 4PX 的 YunExpress 订单只进超时区、不进本区。</p>
+    </div>
+    <div class="card">
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#210254</span><span class="amount">$38.94</span><span class="tag tag-red">投递失败，已退回 GOFO 仓库</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">下单 2026-11-28 · 发货 2026-11-29</span></div>
+          <div class="reason"><strong>情况：</strong>商品为 2 双 Men's 98% Cotton Non-Binding Relaxed Fit Socks（Heather Grey，US Men's 7–11）+ 1 双同款 Midnight Blue + 运费险；发货 2026-11-29，运输 11 天；最新轨迹 2026/12/08 10:03:27 Burlington, NJ 08016 包裹已退回 GOFO 仓库“Package Returned to GOFO Facility”，此前 2026/12/07 14:07:40 Glen Mills, PA 19342 投递失败“Delivery Exception, Incorrect/Insufficient Address”；17TRACK 逐单警报升级：2026-12-09 06:42 收到新警报，此前 2026-12-08 06:30 已收到投递失败警报；新客（仅 1 单）。</div>
+          <div class="track-lines">
+            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003456758584CN" aria-label="复制头程单号 4PX3003456758584CN">4PX3003456758584CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
+            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
+          </div>
+        </div>
+        <div class="action"><b>要向 4PX 问</b>包裹已退回 GOFO 仓库，问退回后的处理：能否按更正后地址重新派送、若无法重派则退回/索赔方案，以及包裹在 GOFO 的现状。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#210157</span><span class="amount">$73.61</span><span class="tag tag-red">投递失败</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">下单 2026-11-26 · 发货 2026-11-27</span></div>
+          <div class="reason"><strong>情况：</strong>商品为 8 双 Women's 92% Cotton Terry-Cushion Ribbed Quarter Ankle Socks（White，US Women's 5–9）+ 运费险；发货 2026-11-27，运输 14 天；最新轨迹 2026-12-08 10:53:16 Linden, NJ 处理中，重派已定于 2026-12-09；17TRACK 逐单警报于 2026-12-07 09:28 收到；老客（该邮箱共 3 单）。</div>
+          <div class="track-lines">
+            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003445813249CN" aria-label="复制头程单号 4PX3003445813249CN">4PX3003445813249CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
+            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
+          </div>
+        </div>
+        <div class="action"><b>要向 4PX 问</b>确认 2026-12-09 重派结果与包裹现状。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#210132</span><span class="amount">$245.01</span><span class="tag tag-red">投递失败</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">下单 2026-11-25 · 发货 2026-11-26</span></div>
+          <div class="reason"><strong>情况：</strong>商品为 4 双 Men's 96% Merino Wool Heavyweight Smooth-Knit Crew Socks（Camel 2、Navy 2，US Men's 7–10.5）+ 运费险；发货 2026-11-26，运输 15 天；最新轨迹 2026-12-03 17:29:44 Chicago, IL 60606 投递失败“Delivery Exception, Business Closed”，此前 2026-12-03 07:55:22 已出库派送（Out for Delivery）；最新轨迹 2026-12-04 06:17:12 Franklin Park, IL 包裹已退回 GOFO 设施；2026-12-05 12:01:51 Franklin Park, IL 包裹再次显示已退回 GOFO 设施；2026-12-07 09:23:20 Franklin Park, IL 已出库重派（Out for Delivery）；2026-12-07 20:05:41 Chicago, IL 60606 投递失败“Delivery Exception, Business Closed”——按顾客确认的办公时间（工作日 9–17 点）重派仍失败；2026-12-08 06:25:48 Franklin Park, IL 包裹已退回 GOFO 设施；17TRACK 逐单警报于 2026-12-04 13:24、2026-12-05 01:28、2026-12-06 13:41、2026-12-08 11:36 与 2026-12-09 11:45 五批收到（每批两封相同邮件，同一包裹，按 1 单计）；新客（仅 1 单）。2026-12-05 18:03 已向 GOFO 发再派送请求（要求工作日 9–17 点派送），并同日通知顾客直接联系 GOFO 约再派送；GOFO 18:12 回复已收到信息，将尽快人工核实、24 小时内更新派送信息并同步结果。顾客 2026-12-06 00:10 回信：请直接重派到办公室，工作日 9–17 点有人、无需签收、放前门即可。GOFO 2026-12-09 09:58 回复 Emma 12-08 的追问：正在安排重派。顾客 2026-12-09 22:39 回信：称办公室当时是开着的、承运商所谓‘关门’不实；已提供家庭地址、请改送到家里（家庭地址不写上公开页）。</div>
+          <div class="track-lines">
+            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003440354426CN" aria-label="复制头程单号 4PX3003440354426CN">4PX3003440354426CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
+            <div class="track-line"><span class="track-label">尾程（GOFO）：</span><button type="button" class="track-copy" data-copy="GFUS01085999683201" aria-label="复制尾程单号 GFUS01085999683201">GFUS01085999683201</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
+          </div>
+        </div>
+        <div class="action"><b>要向 4PX 问</b>GOFO 2026-12-09 09:58 已确认正在安排重派——请按顾客新提供的家庭地址重派，确认重派是否已排定及预计送达日期；若重派再次失败，问包裹现状与退回仓库/索赔方案。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#29761</span><span class="amount">$37.83</span><span class="tag tag-red">投递失败</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-11-11</span></div>
+          <div class="reason"><strong>情况：</strong>商品为 2x “Titan Mesh” Big &amp; Tall Men's Ankle Socks（Charcoal 1、Black 1，XL）+ 1x “Artisan Series” Women's 3D Jacquard No-Show Socks 5-Pack（Variety 5-Pack）；发货 2026-11-11，运输 29 天；最新轨迹 2026-11-22 11:07:40 Modesto, CA 95350 投递失败“Delivery Exception, Business Closed”，此前 2026-11-21 20:40:50 已出库派送（Out for Delivery）。</div>
+          <div class="track-lines">
+            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003375515985CN" aria-label="复制头程单号 4PX3003375515985CN">4PX3003375515985CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
+            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
+          </div>
+        </div>
+        <div class="action"><b>要向 4PX 问</b>Business Closed 投递失败的具体原因、是否可重新安排派送、包裹现状。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#29556</span><span class="amount">$80.36</span><span class="tag tag-red">已送达（承运商记录）</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-11-04</span></div>
+          <div class="reason"><strong>情况：</strong>商品为 Women's 95% Cotton Ultra-Soft Heathered No-Show Socks（Espresso 2、Peach Whisper 1、Black 4、Lemon Sorbet 1）+ Baby &amp; Toddler 棉船袜 Pink 2 + 赠品毛巾 1；发货 2026-11-04，运输 36 天；2026-11-11 05:53 Wildomar, CA 92595 投递失败“Attempted Delivery: No access. The package is undeliverable and schedule to redeliver”；17TRACK 逐单警报 2026-11-12 02:04 收到；新客（仅 1 单）。承运商记录显示包裹已于 2026-11-11 16:06 送达收件人前门（Speedx），并非仍在等重派；2026-11-12 已发更正邮件并附签收照片，等顾客确认是否找到包裹。</div>
+          <div class="track-lines">
+            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003346322123CN" aria-label="复制头程单号 4PX3003346322123CN">4PX3003346322123CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
+            <div class="track-line"><span class="track-label">尾程（Speedx）：</span><button type="button" class="track-copy" data-copy="SPXONT003022611040026716" aria-label="复制尾程单号 SPXONT003022611040026716">SPXONT003022611040026716</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
+          </div>
+        </div>
+        <div class="action"><b>要向 4PX 问</b>无需再问重派，等顾客确认是否找到包裹。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#28436</span><span class="amount">$48.58</span><span class="tag tag-red">投递失败</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-09-27</span></div>
+          <div class="reason"><strong>情况：</strong>商品 Kid's Organic Soft-Touch 97% Cotton Crew Socks 4-Pack ×2（$27.99 ×2，共 $55.98）。发货 2026-09-27，运输 74 天未送达；17TRACK 2026-11-05 21:18 警报投递失败；最新轨迹 2026/11/02、10/31、10/29 均为 Vernon, CA 在途转下一设施。退款已完成（Shopify 2026-11-07 核实 REFUNDED）。</div>
+          <div class="reason"><strong>补充：</strong>本单同时列入上方派送超时区（发货 2026-09-27，派送 72 天）。</div>
+          <div class="track-lines">
+            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003200526414CN" aria-label="复制头程单号 4PX3003200526414CN">4PX3003200526414CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
+            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
+          </div>
+        </div>
+        <div class="action"><b>要向 4PX 问</b>投递失败的具体原因、包裹现状、是否可重新投递。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#29393</span><span class="tag tag-red">可能异常（退回客户 / 无可用渠道）</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-29</span></div>
+          <div class="track-lines">
+            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003321642680CN" aria-label="复制头程单号 4PX3003321642680CN">4PX3003321642680CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
+            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
+          </div>
+        </div>
+        <div class="action"><b>要向 4PX 问</b>退回客户的原因、无可用渠道的具体含义、包裹现状、是否可重新投递。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#29322</span><span class="tag tag-red">投递失败（地址错误 Wrong Address）</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-26</span></div>
+          <div class="track-lines">
+            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003307393896CN" aria-label="复制头程单号 4PX3003307393896CN">4PX3003307393896CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
+            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
+          </div>
+        </div>
+        <div class="action"><b>要向 4PX 问</b>地址错误的具体原因、包裹退回仓库后的现状、是否可凭更正地址重新投递。</div>
+      </div>
+      <div class="row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#29098</span><span class="tag tag-amber">投递失败（门禁无法进入）</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-19</span></div>
+          <div class="reason"><strong>补充：</strong>本单同时列入上方派送超时区（发货 2026-10-19，最后扫描 2026-11-01 Greenville 投递失败，派送 52 天）。</div>
+          <div class="track-lines">
+            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003277945255CN" aria-label="复制头程单号 4PX3003277945255CN">4PX3003277945255CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
+            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
+          </div>
+        </div>
+        <div class="action"><b>要向 4PX 问</b>门禁失败后包裹现状、是否可再投递或需顾客自提。</div>
+      </div>
+      <div class="row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#28838</span><span class="tag tag-amber">地址无法定位</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-11</span></div>
+          <div class="track-lines">
+            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003249390366CN" aria-label="复制头程单号 4PX3003249390366CN">4PX3003249390366CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
+            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
+          </div>
+        </div>
+        <div class="action"><b>要向 4PX 问</b>地址无法定位的具体原因、包裹现状。</div>
+      </div>
+      <div class="row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#28705</span><span class="tag tag-amber">无门禁 / 无法进入</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-05</span></div>
+          <div class="track-lines">
+            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003226342197CN" aria-label="复制头程单号 4PX3003226342197CN">4PX3003226342197CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
+            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
+          </div>
+        </div>
+        <div class="action"><b>要向 4PX 问</b>包裹现状、是否可再投递。</div>
+      </div>
+      <div class="row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#28675</span><span class="tag tag-amber">无门禁后转指定设施</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-04</span></div>
+          <div class="track-lines">
+            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003222757261CN" aria-label="复制头程单号 4PX3003222757261CN">4PX3003222757261CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
+            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
+          </div>
+        </div>
+        <div class="action"><b>要向 4PX 问</b>指定设施位置与取件 / 再投递办法。</div>
+      </div>
+      <div class="row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#28939</span><span class="tag tag-amber">在途延迟</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-14</span></div>
+          <div class="track-lines">
+            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003260489599CN" aria-label="复制头程单号 4PX3003260489599CN">4PX3003260489599CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
+            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
+          </div>
+        </div>
+        <div class="action"><b>要向 4PX 问</b>10-23 后无更新的原因、包裹当前位置与预计送达。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#28576</span><span class="tag tag-red">10-07 后无动静 · 已退款</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-09-30</span></div>
+          <div class="track-lines">
+            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003211989703CN" aria-label="复制头程单号 4PX3003211989703CN">4PX3003211989703CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
+            <div class="track-line"><span class="track-label">尾程：</span><button type="button" class="track-copy" data-copy="GFUS01075909705603" aria-label="复制尾程单号 GFUS01075909705603">GFUS01075909705603</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
+          </div>
+        </div>
+        <div class="action"><b>要向 4PX 问</b>包裹下落、是否已遗失或退回。</div>
+      </div>
+      <div class="row alert-row">
+        <div class="row-main">
+          <div class="order-line"><span class="order-no">#28546</span><span class="amount">$50.40</span><span class="tag tag-red">超时 · 在途 72 天未送达</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-09-29</span></div>
+          <div class="reason"><strong>情况：</strong>发货 2026-09-29，在途 72 天未送达；顾客 2026-11-14 来信称未收到。2026-11-14 17TRACK 核实：尾程 Speedx，2026-10-09 21:28 Fayetteville, AR 已出库派送，2026-10-10 23:59 Delay in transit，之后无进展；安抚回信已发。全额退款 $50.40 已执行，REFUND 交易 SUCCESS、已到账（2026-12-07 核实），致歉信已发 2026-12-05 17:50。</div>
+          <div class="reason"><strong>补充：</strong>本单同时列入上方派送超时区（下单 2026-09-29，已发货 FULFILLED，在途 72 天未送达）。</div>
+          <div class="track-lines">
+            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003211162274CN" aria-label="复制头程单号 4PX3003211162274CN">4PX3003211162274CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
+            <div class="track-line"><span class="track-label">尾程（Speedx）：</span><button type="button" class="track-copy" data-copy="SPXXNA003022609300027082" aria-label="复制尾程单号 SPXXNA003022609300027082">SPXXNA003022609300027082</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
+          </div>
+        </div>
+        <div class="action"><b>要向 4PX 问</b>包裹当前位置与状态；是否丢失；能否索赔或补发（已核实尾程 Speedx，顾客已回信安抚）。</div>
+      </div>
+    </div>
+        <p class="legend"><strong>本日流转（2026-12-09 08:00 日更）：</strong>仍为 15 单，天数更新：#210157 运输 12 天、#29761 运输 28 天、#29556 运输 35 天、#28436 运输 73 天/派送 71 天、#29098 派送 51 天、#28939 派送 56 天、#28546 在途 72 天、#210132 运输 13 天、#210254 运输 10 天，其余 6 单（#29393、#29322、#28838、#28705、#28675、#28576）天数各加 1 天；头程/尾程单号与点击复制按钮原样保留。</p>
+<p class="legend">本日流转（2026-12-09 10:09 轮次）：GOFO 09:58 回复 #210132：正在安排重派；‘要向 4PX 问’已更新为确认预计送达日期。</p>
+<p class="legend">本日流转（2026-12-09 12:09 轮次）：#210132 第五批 17TRACK 投递失败逐单警报（2026-12-09 11:45 收到，两封相同邮件，按 1 单计）：2026-12-08 06:25 包裹已退回 GOFO 设施；运输 14 天；GOFO 09:58 已确认正在安排重派，不新增待办。</p>
+<p class="legend">本日流转（2026-12-09 22:39 轮次）：#210132 顾客回信：办公室当时开着、承运商‘关门’说法不实；已提供家庭地址请改送家里（地址不公开）；‘要向 4PX 问’已更新为按新地址重派并确认排期。</p>
+<p class="legend">合计 15 单。#29190、#29206 已核实 2026-11-02 送达，已拿掉；#28715 已核实送达、已拿掉；#29564 已核实 2026-11-14 送达，已拿掉；#29572 已核实 2026-11-21 送达、顾客 2026-11-24 确认已收到，已拿掉；#29752 已核实 2026-11-30 送达（Eagle, CO 81631 邮局取走），已拿掉；#29756 顾客 2026-12-04 留下五星好评确认收到（承运商记录 2026-11-24 已送达），已拿掉；#29933 已核实 2026-12-04 送达（门廊签收）、顾客 2026-12-05 23:42 确认已收到，已拿掉。跟进结果回来并与顾客沟通定案前，不把物流问题直接写成新的退款 / 补发决定。</p>
+  <p class="legend"><strong>本日流转（2026-12-10 08:00 日更）：</strong>仍为 15 单，天数各加 1 天；头程/尾程单号与点击复制原样保留。</p>
+</section>
 
   <!-- 待决定 -->
   <section id="sec-pending" aria-labelledby="h-pending">
@@ -1234,348 +1427,6 @@
   <p class="legend"><strong>本日流转（2026-12-10 08:00 日更）：</strong>仍为 58 单（新增 #210711）；#210785、#210781 仍待发货；其余不变。</p>
 </section>
 
-  <!-- 17TRACK -->
-  <section id="sec-track" aria-labelledby="h-track">
-    <div class="sec-head"><h2 id="h-track">17TRACK 逐单警报（当日新增）</h2><span class="count">本日新增 0 单</span><span class="hint">只计逐单警报，不使用聚合总数</span></div>
-    <p class="legend" style="margin:0 0 10px"><strong>注：</strong>本日 2026-12-10 新增 0 单；最新逐单警报为 #210157（2026-12-09 17:48 收到，投递失败重复警报）；本窗口（2026-12-09 08:00 至 2026-12-10 08:00）逐单警报 2 批，均为已在板订单的重复警报（#210132 2026-12-09 11:45 第五批、#210157 2026-12-09 17:48 第二批），不新增订单。17TRACK 聚合预警按规则不计入逐单警报、不使用聚合总数。</p>
-    <div class="card">
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#210254</span><span class="amount">$38.94</span><span class="tag tag-red">投递失败</span><span class="tag tag-teal">新客</span><span class="tag tag-gray">2026-11-28 下单 · 2026-11-29 发货 · 4PX 承运</span><span class="tag tag-gray">PAID / FULFILLED</span></div>
-          <div class="reason"><strong>情况：</strong>商品为 2 双 Men's 98% Cotton Non-Binding Relaxed Fit Socks（Heather Grey，US Men's 7–11）+ 1 双同款 Midnight Blue + 运费险；发货 2026-11-29，运输 11 天；最新轨迹 2026/12/08 10:03:27 Burlington, NJ 08016 包裹已退回 GOFO 仓库“Package Returned to GOFO Facility”，此前 2026/12/07 14:07:40 Glen Mills, PA 19342 投递失败“Delivery Exception, Incorrect/Insufficient Address”；17TRACK 逐单警报升级：2026-12-09 06:42 收到新警报（06:42:23 与 06:42:24 两封相同邮件，同一包裹，按 1 单计），此前 2026-12-08 06:30 已收到投递失败警报；新客（仅 1 单）。本区不写完整物流单号。</div>
-          <div class="meta">状态：投递失败，已退回 GOFO 仓库。</div>
-        </div>
-        <div class="action"><b>下一步</b>已转入下方 4PX 跟进区，向 4PX 跟进地址问题与重派/退回方案；警报本身不是决定，仍待用户定夺。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#210157</span><span class="amount">$73.61</span><span class="tag tag-red">投递失败</span><span class="tag tag-teal">老客</span><span class="tag tag-gray">2026-11-26 下单 · 2026-11-27 发货 · 4PX 承运</span><span class="tag tag-gray">PAID / FULFILLED</span></div>
-          <div class="reason"><strong>情况：</strong>商品为 8 双 Women's 92% Cotton Terry-Cushion Ribbed Quarter Ankle Socks（White，US Women's 5–9）+ 运费险；发货 2026-11-27，运输 14 天；最新轨迹 2026-12-08 10:53:16 Linden, NJ 07036 Processing at Designated Facility；此前 2026-12-06 18:43:25 Troy, NY 12180 投递失败‘Attempted Delivery: No access’，重派已定于 2026-12-09，结果待向 4PX 确认（见 4PX 区）；17TRACK 逐单警报于 2026-12-07 09:28 首次收到，2026-12-09 17:48 收到第二批重复警报（两封相同邮件，按 1 单计）；老客（该邮箱共 3 单）。本区不写完整物流单号。</div>
-          <div class="meta">状态：投递失败（无人接应），已安排重派。</div>
-        </div>
-        <div class="action"><b>下一步</b>已转入下方 4PX 跟进区，向 4PX 跟进重派安排与包裹现状；警报本身不是决定，仍待用户定夺。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#210132</span><span class="amount">$245.01</span><span class="tag tag-red">投递失败</span><span class="tag tag-teal">新客</span><span class="tag tag-gray">2026-11-25 下单 · 2026-11-26 发货 · 4PX 承运</span><span class="tag tag-gray">PAID / FULFILLED</span></div>
-          <div class="reason"><strong>情况：</strong>商品为 4 双 Men's 96% Merino Wool Heavyweight Smooth-Knit Crew Socks（Camel 2、Navy 2，US Men's 7–10.5）+ 运费险；发货 2026-11-26，运输 15 天；最新轨迹 2026-12-03 17:29:44 Chicago, IL 60606 投递失败“Delivery Exception, Business Closed”，此前 2026-12-03 07:55:22 已出库派送（Out for Delivery）；最新轨迹 2026-12-04 06:17:12 Franklin Park, IL 包裹已退回 GOFO 设施；2026-12-05 12:01:51 Franklin Park, IL 包裹再次显示已退回 GOFO 设施；2026-12-07 09:23:20 Franklin Park, IL 已出库重派（Out for Delivery）；最新轨迹 2026-12-07 20:05:41 Chicago, IL 60606 投递失败“Delivery Exception, Business Closed”——按顾客确认的办公时间（工作日 9–17 点）重派仍失败；2026-12-08 06:25 包裹已退回 GOFO 设施（Franklin Park）；GOFO 2026-12-09 09:58 回复正在安排重派；顾客 2026-12-09 22:39 回信称办公室当时开着、承运商“关门”说法不实，已提供家庭地址要求改送家里（地址不公开）；要向 4PX 问见 4PX 区（按新地址重派并确认排期）。17TRACK 逐单警报于 2026-12-04 13:24、2026-12-05 01:28、2026-12-06 13:41 与 2026-12-08 11:36 四批收到（每批两封相同邮件，同一包裹，按 1 单计）；新客（仅 1 单）。本区不写完整物流单号。</div>
-          <div class="meta">状态：投递失败，重派再次失败——2026-12-07 按顾客确认的办公时间（工作日 9–17 点）重派，当晚 20:05 仍因 Business Closed 投递失败；包裹是否再次退回 GOFO 设施尚无新轨迹确认。重派已申请——2026-12-05 18:03 已向 GOFO 发再派送请求并同步通知顾客，GOFO 18:12 回复将在 24 小时内核实并更新派送信息。顾客 2026-12-06 00:10 回信：请直接重派到办公室，工作日 9–17 点有人、无需签收、放前门。</div>
-        </div>
-        <div class="action"><b>下一步</b>已转入下方 4PX 跟进区；顾客已于 2026-12-05 18:03 收到我方更新通知（已告知 GOFO 单号、请其直接联系 GOFO 约再派送），我方同日 18:03 已向 GOFO 发再派送请求；GOFO 18:12 回复 24 小时内核实更新；2026-12-07 按顾客确认时间重派仍失败。警报本身不是决定，后续以 GOFO 的再次重派结果为准，仍待用户定夺。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29752</span><span class="amount">$144.81</span><span class="tag tag-red">已送达</span><span class="tag tag-teal">新客</span><span class="tag tag-gray">2026-11-10 下单 · 2026-11-11 发货 · 4PX 承运</span><span class="tag tag-gray">PAID / FULFILLED</span></div>
-          <div class="reason"><strong>情况：</strong>商品为 12 双男袜各 1 双（41% 美利奴细罗纹刷毛中筒 Taupe、Anti-Pilling 羊毛混纺保暖中筒 Heather Grey、Dual-Knit 棉面美利奴里衬保暖中筒 Charcoal Heather、92% 棉防起球毛圈垫中筒 Black／Mocha／White 各 1、95% 棉毛圈垫罗纹运动中筒 Navy Blue／White／Olive Green 各 1、93% 美利奴厚重毛圈垫 Oatmeal、98% 棉 5.5″ 全毛圈中筒 Midnight Blue、99% 棉过膝毛圈管袜 Camel）+ 运费险；发货 2026-11-11，运输 22 天；2026-11-25 16:14:54 包裹到达 Eagle, CO 81631 邮局、可取件（Available for Pickup）；最新轨迹 2026-11-30 提醒安排重新投递（Reminder to Schedule Redelivery）；2026-11-30 17:10 包裹已在 Eagle, CO 81631 邮局被取走（Individual Picked Up at Post Office），已送达（17TRACK 2026-12-02 核实）；17TRACK 逐单警报于 2026-12-01 07:39 收到（同一警报收到两封相同邮件，按 1 单计）；新客（仅 1 单）。本区不写完整物流单号。</div>
-          <div class="meta">状态：已送达，包裹已于 2026-11-30 在 Eagle, CO 81631 邮局被取走。</div>
-        </div>
-        <div class="action"><b>下一步</b>已送达，无需再向 4PX 跟进；收件箱与已发均无该单顾客来信，不再提醒。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29761</span><span class="amount">$37.83</span><span class="tag tag-red">投递失败</span><span class="tag tag-teal">新客</span><span class="tag tag-gray">2026-11-11 下单 · 2026-11-11 发货 · 4PX 承运</span><span class="tag tag-gray">PAID / FULFILLED</span></div>
-          <div class="reason"><strong>情况：</strong>2x “Titan Mesh” Big &amp; Tall Men's Ankle Socks（Charcoal 1、Black 1，XL）+ 1x “Artisan Series” Women's 3D Jacquard No-Show Socks 5-Pack（Variety 5-Pack）；发货 2026-11-11，运输 13 天；最新轨迹 2026-11-22 11:07:40 Modesto, CA 95350 投递失败“Delivery Exception, Business Closed”；17TRACK 逐单警报于 2026-11-23 10:33 收到；新客（仅 1 单）。本区不写完整物流单号。</div>
-          <div class="meta">状态：投递失败，商家关门（Business Closed），等重派或退回安排。</div>
-        </div>
-        <div class="action"><b>下一步</b>已转入下方 4PX 跟进区，向 4PX 跟进重派安排与后续处理；警报本身不是决定，退回后重派还是退款须先与顾客沟通、待用户定夺。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29756</span><span class="amount">$34.59</span><span class="tag tag-red">已送达</span><span class="tag tag-teal">新客</span><span class="tag tag-gray">2026-11-11 下单 · 2026-11-11 发货 · 4PX 承运</span><span class="tag tag-gray">PAID / FULFILLED</span></div>
-          <div class="reason"><strong>情况：</strong>1x Kid's Organic Soft-Touch 97% Cotton Crew Socks 4-Pack（Pastel Pack / M）；发货 2026-11-11，运输 14 天；2026-11-22 11:30:03 Cleveland, 37311 投递失败“Customer refused to accept the package delivery. Package will be returned to sender unless otherwise instructed.”；2026-11-24 07:23:03 RINGGOLD, 30736 重新出库派送；最新轨迹 2026-11-24 10:34:23 US, Cleveland, 37311 Delivered；17TRACK 逐单警报于 2026-11-23 04:26 首次收到，2026-11-25 05:25 再次收到；新客（仅 1 单）。本区不写完整物流单号。</div>
-          <div class="meta">状态：承运商记录 2026-11-24 10:34 Delivered（11-24 07:23 RINGGOLD 重新出库派送后签收）；顾客已于 2026-12-04 留下五星好评，确认已收到。注意：17TRACK 2026-12-04 复核仍显示 Alert / Package Exception（退回警告，源自 11-22 拒收记录），该警告疑为未清除的旧标记，与签收扫描及五星评价不一致；已留待跟进单核实，暂不向 4PX 跟进。</div>
-        </div>
-        <div class="action"><b>下一步</b>已确认收到，无需再向 4PX 跟进；已从下方 4PX 跟进区拿掉。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29670</span><span class="amount">$48.70</span><span class="tag tag-red">投递失败</span><span class="tag tag-teal">新客</span><span class="tag tag-gray">2026-11-09 下单 · 2026-11-09 发货 · 4PX 承运</span><span class="tag tag-gray">PAID / FULFILLED</span></div>
-          <div class="reason"><strong>情况：</strong>2026-11-20 07:53 Saugerties, NY 已出库派送（Out for Delivery），随后投递失败；最新轨迹 2026-11-20 08:12 Saugerties, NY“Held at Post Office, At Customer Request”（应顾客要求暂存邮局）；17TRACK 逐单警报于 2026-11-20 22:13 收到（同一警报收到两封相同邮件，按 1 单计）。本区不写完整物流单号。包裹未丢失，等顾客去邮局取件或重新安排派送。</div>
-          <div class="meta">状态：投递失败，包裹暂存邮局（应顾客要求），等顾客取件或重派。</div>
-        </div>
-        <div class="action"><b>下一步</b>包裹应顾客要求暂存邮局，无需联系承运商；等顾客取件或来信再跟进。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29564</span><span class="amount">$103.73</span><span class="tag tag-red">投递失败</span><span class="tag tag-teal">新客</span><span class="tag tag-gray">2026-11-04 下单 · 2026-11-04 发货 · 4PX 承运</span><span class="tag tag-gray">PAID / FULFILLED</span></div>
-          <div class="reason"><strong>情况：</strong>2026-11-12 07:57 Minneapolis, MN 55405 已出库派送（Out for Delivery），随后投递失败；17TRACK 逐单警报于 2026-11-13 20:37 收到（同一警报收到两封相同邮件，按 1 单计）；2026-11-14 17TRACK 核实最新轨迹：2026-11-12 21:11 Minneapolis 尝试派送未成；尾程承运商为 Speedx。2026-11-16 晚 17TRACK 复查确认包裹已于 2026-11-14 10:17 送达（Minneapolis，放前门）；11-15 当天无任何轨迹记录，原定重派未发生。</div>
-          <div class="meta">状态：已送达（2026-11-14 10:17，放前门），已结案。</div>
-        </div>
-        <div class="action"><b>下一步</b>已结案，无需进一步操作；无需再联系 Speedx。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29556</span><span class="amount">$80.36</span><span class="tag tag-red">已送达（承运商记录）</span><span class="tag tag-teal">新客</span><span class="tag tag-gray">2026-11-03 下单 · 2026-11-04 发货 · 4PX 承运</span><span class="tag tag-gray">PAID / FULFILLED</span></div>
-          <div class="reason"><strong>情况：</strong>2026-11-11 05:53 Wildomar, CA 92595 投递失败“Attempted Delivery: No access. The package is undeliverable and schedule to redeliver”；17TRACK 逐单警报于 2026-11-12 02:04 收到；已转入下方 4PX 跟进区。本区不写完整物流单号。承运商记录显示包裹已于 2026-11-11 16:06 送达收件人前门（Speedx），并非仍在等重派；2026-11-12 已发更正邮件并附签收照片，等顾客确认是否找到包裹。</div>
-          <div class="meta">状态：承运商记录已送达，等顾客确认是否找到包裹。</div>
-        </div>
-        <div class="action"><b>下一步</b>已转入下方 4PX 跟进区，向 4PX 跟进重新派送安排。</div>
-      </div>
-      <div class="row"><div class="row-main"><div class="reason">本日 2026-12-05 新增 1 单；最新逐单警报为 #210132（2026-12-05 01:28 收到，投递失败，包裹已退回 GOFO 设施）；#29752 包裹已于 2026-11-30 17:10 在 Eagle, CO 81631 邮局被取走、已送达（17TRACK 2026-12-02 核实）。17TRACK 聚合预警（2026-12-03 17:06）按规则不计入逐单警报、不使用聚合总数。</div></div></div>
-    </div>
-        <p class="legend"><strong>本日流转（2026-12-09 08:00 日更）：</strong>本日（2026-12-09）新增 1 单 #210254（06:42 两封相同邮件按 1 单计：2026-11-29 发货，在途 10 天；最新轨迹 2026/12/08 10:03:27 Burlington, NJ 08016 退回 GOFO 设施；此前 2026/12/07 14:07:40 Glen Mills, PA 19342 投递异常、地址不正确/不完整）；本窗口新增 2 单（#210132 2026-12-08 11:36、#210254）。#210132 为第四批警报，重派又失败，在途 13 天。</p>
-<p class="legend"><strong>本日流转（2026-12-08 11:39 轮次）：</strong>#210132 第四批 17TRACK 投递失败逐单警报（2026-12-08 11:36 收到，两封相同邮件，按 1 单计）：2026-12-07 09:23 出库重派，当晚 20:05 Chicago 再次 Business Closed 投递失败；运输 13 天；本日新增逐单警报 1→2 单。</p>
-    <p class="legend">本日 2026-12-05 新增 1 单；最新逐单警报为 #210132（2026-12-05 01:28 收到，投递失败，包裹已退回 GOFO 设施）；#29752 包裹已于 2026-11-30 17:10 在 Eagle, CO 81631 邮局被取走、已送达（17TRACK 2026-12-02 核实）。17TRACK 聚合预警（2026-12-03 17:06）按规则不计入逐单警报、不使用聚合总数。</p>
-  <p class="legend"><strong>本日流转（2026-12-10 08:00 日更）：</strong>本日新增 0 单；#210132、#210157 各 1 批重复警报，天数已更新；其余不变。</p>
-</section>
-
-  <!-- 派送超时 -->
-  <section id="sec-timeout" aria-labelledby="h-timeout">
-    <div class="sec-head"><h2 id="h-timeout">派送超时</h2><span class="count">10 单</span><span class="hint">已发货、超过 16 天未送达 · YunExpress 只进本区、不进 4PX 区</span></div>
-    <div class="card">
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#28576</span><span class="tag tag-red">超时 · 已退款</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-09-30</span></div>
-          <div class="reason"><strong>情况：</strong>最后扫描 2026-10-07，停滞 64 天。已退款。</div>
-        </div>
-        <div class="action"><b>状态</b>退款已定；包裹下落仍向 4PX 跟进。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#27749</span><span class="tag tag-red">超时 · 退回 / 弃件</span><span class="tag tag-gray">YunExpress</span><span class="tag tag-gray">发货 2026-08-31</span></div>
-          <div class="reason"><strong>情况：</strong>最后扫描 2026-10-15（退回 / 弃件轨迹），停滞 56 天。</div>
-        </div>
-        <div class="action"><b>状态</b>承运商 YunExpress，只进本区，不进 4PX 区。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#28675</span><span class="tag tag-amber">超时</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-04</span></div>
-          <div class="reason"><strong>情况：</strong>最后扫描 2026-10-17，停滞 54 天。</div>
-        </div>
-        <div class="action"><b>状态</b>待 4PX 跟进，见下方。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#28705</span><span class="tag tag-amber">超时</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-05</span></div>
-          <div class="reason"><strong>情况：</strong>最后扫描 2026-10-16，停滞 55 天。</div>
-        </div>
-        <div class="action"><b>状态</b>待 4PX 跟进，见下方。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#28838</span><span class="tag tag-amber">超时</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-11</span></div>
-          <div class="reason"><strong>情况：</strong>最后扫描 2026-10-23，停滞 48 天。</div>
-        </div>
-        <div class="action"><b>状态</b>待 4PX 跟进，见下方。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#28939</span><span class="tag tag-amber">超时 · 在途延迟</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-14</span></div>
-          <div class="reason"><strong>情况：</strong>最后扫描 2026-11-01（在途延迟），停滞 39 天，派送已 57 天。</div>
-        </div>
-        <div class="action"><b>状态</b>待 4PX 跟进，见下方。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#27868</span><span class="tag tag-red">超时 · 退回 / 弃件</span><span class="tag tag-gray">YunExpress</span><span class="tag tag-gray">发货 2026-09-02</span></div>
-          <div class="reason"><strong>情况：</strong>最后扫描 2026-10-26（退回 / 弃件轨迹），停滞 45 天。2026-11-08 经 YunExpress 官网核实状态为 Returned，尾程单号不在本区显示（Gofo 承运）。最终决定为免费补发，补发单 #29734 已发货。补发单 #29734 最新轨迹 2026-11-23 08:00 Hicksville 已出库派送（Out for Delivery），在途有进展、未送达。</div>
-        </div>
-        <div class="action"><b>状态</b>承运商 YunExpress，只进本区，不进 4PX 区。最终决定为免费补发，补发单 #29734 已发货，见最终决定区。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29098</span><span class="tag tag-amber">超时 · 投递失败</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-19</span></div>
-          <div class="reason"><strong>情况：</strong>最后扫描 2026-11-01 Greenville 投递失败，停滞 39 天，派送 52 天。</div>
-        </div>
-        <div class="action"><b>状态</b>待 4PX 跟进，见下方。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#28436</span><span class="tag tag-red">超时 · 投递失败</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-09-27</span></div>
-          <div class="reason"><strong>情况：</strong>最后扫描 2026-11-02 Vernon, CA 在途转下一设施，停滞 38 天，派送 74 天，投递失败；已退款（Shopify 2026-11-07 核实 REFUNDED）。</div>
-        </div>
-        <div class="action"><b>状态</b>待 4PX 跟进，见下方。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#28546</span><span class="amount">$50.40</span><span class="tag tag-red">超时 · 在途 72 天未送达</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">下单 2026-09-29 · 已发货（FULFILLED）</span></div>
-          <div class="reason"><strong>情况：</strong>下单 2026-09-29，已发货（FULFILLED），在途 72 天未送达；顾客 2026-11-14 来信称未收到（首购）；2026-11-14 17TRACK 核实：尾程 Speedx，2026-10-09 21:28 Fayetteville, AR 72701 已出库派送，2026-10-10 23:59 Delay in transit，之后无进展；安抚回信已发，已给顾客尾程单号。用户 2026-12-05 决定全额退款 $50.40 已执行，REFUND 交易 SUCCESS、已到账（2026-12-07 核实），致歉信已发 2026-12-05 17:50。全额退款 $50.40 的 REFUND 交易已变为 SUCCESS、已到账（2026-12-07 核实）。</div>
-        </div>
-        <div class="action"><b>状态</b>待 4PX 跟进，见下方。</div>
-      </div>
-    </div>
-        <p class="legend"><strong>本日流转（2026-12-09 08:00 日更）：</strong>仍为 10 单，天数各加 1 天：#28576 停滞 63 天、#27749 55 天、#28675 53 天、#28705 54 天、#28838 47 天、#28939 停滞 38 天/派送 56 天、#27868 停滞 44 天、#29098 停滞 38 天/派送 51 天、#28436 停滞 37 天/派送 73 天、#28546 在途 72 天；#210032 已于 2026-12-07 送达，不进本区，见待决定区。</p>
-<p class="legend">#29190、#29206 经 17TRACK 官网实查已于 2026-11-02 送达（#29190 送达 Menomonee Falls, WI；#29206 送达 Springfield, IL），不进本区。#29752 经 17TRACK 官网实查已于 2026-11-30 送达（Eagle, CO 81631 邮局取走），不进本区。#210032 已于 2026-12-07 送达（17TRACK 官网 2026-12-09 08:07 实查），不进本区，见待决定区。</p>
-<p class="legend"><strong>本日流转（2026-12-09 18:09 轮次）：</strong>#210157 第二批 17TRACK 投递失败逐单警报（2026-12-09 17:48 收到，两封相同邮件，按 1 单计）：最新轨迹 2026-12-08 10:53 Linden, NJ 处理中，重派已定于 2026-12-09；运输 13 天；不新增待办。</p>
-  <p class="legend"><strong>本日流转（2026-12-10 08:00 日更）：</strong>仍为 10 单，天数各加 1 天；#210032 已送达，不进区。</p>
-</section>
-
-  <!-- 4PX -->
-  <section id="sec-4px" aria-labelledby="h-4px">
-    <div class="sec-head"><h2 id="h-4px">需要向 4PX 物流跟进的订单</h2><span class="count">15 单</span><span class="hint">完整头程单号点击即可复制 · 点击后短暂显示“已复制”、不跳转</span></div>
-    <div class="notice" role="note" style="margin-top:0">
-      <p><strong>跟进口径：</strong>只要物流有问题 — 卡住超时、投递失败、地址问题、时效问题、退回等 — 都列入本区向 4PX 问情况。尾程未核实的单不编造，尾程写“尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补”。非 4PX 的 YunExpress 订单只进超时区、不进本区。</p>
-    </div>
-    <div class="card">
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#210254</span><span class="amount">$38.94</span><span class="tag tag-red">投递失败，已退回 GOFO 仓库</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">下单 2026-11-28 · 发货 2026-11-29</span></div>
-          <div class="reason"><strong>情况：</strong>商品为 2 双 Men's 98% Cotton Non-Binding Relaxed Fit Socks（Heather Grey，US Men's 7–11）+ 1 双同款 Midnight Blue + 运费险；发货 2026-11-29，运输 11 天；最新轨迹 2026/12/08 10:03:27 Burlington, NJ 08016 包裹已退回 GOFO 仓库“Package Returned to GOFO Facility”，此前 2026/12/07 14:07:40 Glen Mills, PA 19342 投递失败“Delivery Exception, Incorrect/Insufficient Address”；17TRACK 逐单警报升级：2026-12-09 06:42 收到新警报，此前 2026-12-08 06:30 已收到投递失败警报；新客（仅 1 单）。</div>
-          <div class="track-lines">
-            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003456758584CN" aria-label="复制头程单号 4PX3003456758584CN">4PX3003456758584CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
-            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
-          </div>
-        </div>
-        <div class="action"><b>要向 4PX 问</b>包裹已退回 GOFO 仓库，问退回后的处理：能否按更正后地址重新派送、若无法重派则退回/索赔方案，以及包裹在 GOFO 的现状。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#210157</span><span class="amount">$73.61</span><span class="tag tag-red">投递失败</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">下单 2026-11-26 · 发货 2026-11-27</span></div>
-          <div class="reason"><strong>情况：</strong>商品为 8 双 Women's 92% Cotton Terry-Cushion Ribbed Quarter Ankle Socks（White，US Women's 5–9）+ 运费险；发货 2026-11-27，运输 14 天；最新轨迹 2026-12-08 10:53:16 Linden, NJ 处理中，重派已定于 2026-12-09；17TRACK 逐单警报于 2026-12-07 09:28 收到；老客（该邮箱共 3 单）。</div>
-          <div class="track-lines">
-            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003445813249CN" aria-label="复制头程单号 4PX3003445813249CN">4PX3003445813249CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
-            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
-          </div>
-        </div>
-        <div class="action"><b>要向 4PX 问</b>确认 2026-12-09 重派结果与包裹现状。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#210132</span><span class="amount">$245.01</span><span class="tag tag-red">投递失败</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">下单 2026-11-25 · 发货 2026-11-26</span></div>
-          <div class="reason"><strong>情况：</strong>商品为 4 双 Men's 96% Merino Wool Heavyweight Smooth-Knit Crew Socks（Camel 2、Navy 2，US Men's 7–10.5）+ 运费险；发货 2026-11-26，运输 15 天；最新轨迹 2026-12-03 17:29:44 Chicago, IL 60606 投递失败“Delivery Exception, Business Closed”，此前 2026-12-03 07:55:22 已出库派送（Out for Delivery）；最新轨迹 2026-12-04 06:17:12 Franklin Park, IL 包裹已退回 GOFO 设施；2026-12-05 12:01:51 Franklin Park, IL 包裹再次显示已退回 GOFO 设施；2026-12-07 09:23:20 Franklin Park, IL 已出库重派（Out for Delivery）；2026-12-07 20:05:41 Chicago, IL 60606 投递失败“Delivery Exception, Business Closed”——按顾客确认的办公时间（工作日 9–17 点）重派仍失败；2026-12-08 06:25:48 Franklin Park, IL 包裹已退回 GOFO 设施；17TRACK 逐单警报于 2026-12-04 13:24、2026-12-05 01:28、2026-12-06 13:41、2026-12-08 11:36 与 2026-12-09 11:45 五批收到（每批两封相同邮件，同一包裹，按 1 单计）；新客（仅 1 单）。2026-12-05 18:03 已向 GOFO 发再派送请求（要求工作日 9–17 点派送），并同日通知顾客直接联系 GOFO 约再派送；GOFO 18:12 回复已收到信息，将尽快人工核实、24 小时内更新派送信息并同步结果。顾客 2026-12-06 00:10 回信：请直接重派到办公室，工作日 9–17 点有人、无需签收、放前门即可。GOFO 2026-12-09 09:58 回复 Emma 12-08 的追问：正在安排重派。顾客 2026-12-09 22:39 回信：称办公室当时是开着的、承运商所谓‘关门’不实；已提供家庭地址、请改送到家里（家庭地址不写上公开页）。</div>
-          <div class="track-lines">
-            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003440354426CN" aria-label="复制头程单号 4PX3003440354426CN">4PX3003440354426CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
-            <div class="track-line"><span class="track-label">尾程（GOFO）：</span><button type="button" class="track-copy" data-copy="GFUS01085999683201" aria-label="复制尾程单号 GFUS01085999683201">GFUS01085999683201</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
-          </div>
-        </div>
-        <div class="action"><b>要向 4PX 问</b>GOFO 2026-12-09 09:58 已确认正在安排重派——请按顾客新提供的家庭地址重派，确认重派是否已排定及预计送达日期；若重派再次失败，问包裹现状与退回仓库/索赔方案。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29761</span><span class="amount">$37.83</span><span class="tag tag-red">投递失败</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-11-11</span></div>
-          <div class="reason"><strong>情况：</strong>商品为 2x “Titan Mesh” Big &amp; Tall Men's Ankle Socks（Charcoal 1、Black 1，XL）+ 1x “Artisan Series” Women's 3D Jacquard No-Show Socks 5-Pack（Variety 5-Pack）；发货 2026-11-11，运输 29 天；最新轨迹 2026-11-22 11:07:40 Modesto, CA 95350 投递失败“Delivery Exception, Business Closed”，此前 2026-11-21 20:40:50 已出库派送（Out for Delivery）。</div>
-          <div class="track-lines">
-            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003375515985CN" aria-label="复制头程单号 4PX3003375515985CN">4PX3003375515985CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
-            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
-          </div>
-        </div>
-        <div class="action"><b>要向 4PX 问</b>Business Closed 投递失败的具体原因、是否可重新安排派送、包裹现状。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29556</span><span class="amount">$80.36</span><span class="tag tag-red">已送达（承运商记录）</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-11-04</span></div>
-          <div class="reason"><strong>情况：</strong>商品为 Women's 95% Cotton Ultra-Soft Heathered No-Show Socks（Espresso 2、Peach Whisper 1、Black 4、Lemon Sorbet 1）+ Baby &amp; Toddler 棉船袜 Pink 2 + 赠品毛巾 1；发货 2026-11-04，运输 36 天；2026-11-11 05:53 Wildomar, CA 92595 投递失败“Attempted Delivery: No access. The package is undeliverable and schedule to redeliver”；17TRACK 逐单警报 2026-11-12 02:04 收到；新客（仅 1 单）。承运商记录显示包裹已于 2026-11-11 16:06 送达收件人前门（Speedx），并非仍在等重派；2026-11-12 已发更正邮件并附签收照片，等顾客确认是否找到包裹。</div>
-          <div class="track-lines">
-            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003346322123CN" aria-label="复制头程单号 4PX3003346322123CN">4PX3003346322123CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
-            <div class="track-line"><span class="track-label">尾程（Speedx）：</span><button type="button" class="track-copy" data-copy="SPXONT003022611040026716" aria-label="复制尾程单号 SPXONT003022611040026716">SPXONT003022611040026716</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
-          </div>
-        </div>
-        <div class="action"><b>要向 4PX 问</b>无需再问重派，等顾客确认是否找到包裹。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#28436</span><span class="amount">$48.58</span><span class="tag tag-red">投递失败</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-09-27</span></div>
-          <div class="reason"><strong>情况：</strong>商品 Kid's Organic Soft-Touch 97% Cotton Crew Socks 4-Pack ×2（$27.99 ×2，共 $55.98）。发货 2026-09-27，运输 74 天未送达；17TRACK 2026-11-05 21:18 警报投递失败；最新轨迹 2026/11/02、10/31、10/29 均为 Vernon, CA 在途转下一设施。退款已完成（Shopify 2026-11-07 核实 REFUNDED）。</div>
-          <div class="reason"><strong>补充：</strong>本单同时列入上方派送超时区（发货 2026-09-27，派送 72 天）。</div>
-          <div class="track-lines">
-            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003200526414CN" aria-label="复制头程单号 4PX3003200526414CN">4PX3003200526414CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
-            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
-          </div>
-        </div>
-        <div class="action"><b>要向 4PX 问</b>投递失败的具体原因、包裹现状、是否可重新投递。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29393</span><span class="tag tag-red">可能异常（退回客户 / 无可用渠道）</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-29</span></div>
-          <div class="track-lines">
-            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003321642680CN" aria-label="复制头程单号 4PX3003321642680CN">4PX3003321642680CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
-            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
-          </div>
-        </div>
-        <div class="action"><b>要向 4PX 问</b>退回客户的原因、无可用渠道的具体含义、包裹现状、是否可重新投递。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29322</span><span class="tag tag-red">投递失败（地址错误 Wrong Address）</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-26</span></div>
-          <div class="track-lines">
-            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003307393896CN" aria-label="复制头程单号 4PX3003307393896CN">4PX3003307393896CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
-            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
-          </div>
-        </div>
-        <div class="action"><b>要向 4PX 问</b>地址错误的具体原因、包裹退回仓库后的现状、是否可凭更正地址重新投递。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#29098</span><span class="tag tag-amber">投递失败（门禁无法进入）</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-19</span></div>
-          <div class="reason"><strong>补充：</strong>本单同时列入上方派送超时区（发货 2026-10-19，最后扫描 2026-11-01 Greenville 投递失败，派送 52 天）。</div>
-          <div class="track-lines">
-            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003277945255CN" aria-label="复制头程单号 4PX3003277945255CN">4PX3003277945255CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
-            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
-          </div>
-        </div>
-        <div class="action"><b>要向 4PX 问</b>门禁失败后包裹现状、是否可再投递或需顾客自提。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#28838</span><span class="tag tag-amber">地址无法定位</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-11</span></div>
-          <div class="track-lines">
-            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003249390366CN" aria-label="复制头程单号 4PX3003249390366CN">4PX3003249390366CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
-            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
-          </div>
-        </div>
-        <div class="action"><b>要向 4PX 问</b>地址无法定位的具体原因、包裹现状。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#28705</span><span class="tag tag-amber">无门禁 / 无法进入</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-05</span></div>
-          <div class="track-lines">
-            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003226342197CN" aria-label="复制头程单号 4PX3003226342197CN">4PX3003226342197CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
-            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
-          </div>
-        </div>
-        <div class="action"><b>要向 4PX 问</b>包裹现状、是否可再投递。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#28675</span><span class="tag tag-amber">无门禁后转指定设施</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-04</span></div>
-          <div class="track-lines">
-            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003222757261CN" aria-label="复制头程单号 4PX3003222757261CN">4PX3003222757261CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
-            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
-          </div>
-        </div>
-        <div class="action"><b>要向 4PX 问</b>指定设施位置与取件 / 再投递办法。</div>
-      </div>
-      <div class="row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#28939</span><span class="tag tag-amber">在途延迟</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-10-14</span></div>
-          <div class="track-lines">
-            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003260489599CN" aria-label="复制头程单号 4PX3003260489599CN">4PX3003260489599CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
-            <div class="track-line"><span class="track-label">尾程：</span><span class="track-pending">尾程单号未在 Shopify / 17TRACK 邮件中显示，需在 17TRACK / 4PX 详情页核对后补</span></div>
-          </div>
-        </div>
-        <div class="action"><b>要向 4PX 问</b>10-23 后无更新的原因、包裹当前位置与预计送达。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#28576</span><span class="tag tag-red">10-07 后无动静 · 已退款</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-09-30</span></div>
-          <div class="track-lines">
-            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003211989703CN" aria-label="复制头程单号 4PX3003211989703CN">4PX3003211989703CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
-            <div class="track-line"><span class="track-label">尾程：</span><button type="button" class="track-copy" data-copy="GFUS01075909705603" aria-label="复制尾程单号 GFUS01075909705603">GFUS01075909705603</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
-          </div>
-        </div>
-        <div class="action"><b>要向 4PX 问</b>包裹下落、是否已遗失或退回。</div>
-      </div>
-      <div class="row alert-row">
-        <div class="row-main">
-          <div class="order-line"><span class="order-no">#28546</span><span class="amount">$50.40</span><span class="tag tag-red">超时 · 在途 72 天未送达</span><span class="tag tag-gray">4PX</span><span class="tag tag-gray">发货 2026-09-29</span></div>
-          <div class="reason"><strong>情况：</strong>发货 2026-09-29，在途 72 天未送达；顾客 2026-11-14 来信称未收到。2026-11-14 17TRACK 核实：尾程 Speedx，2026-10-09 21:28 Fayetteville, AR 已出库派送，2026-10-10 23:59 Delay in transit，之后无进展；安抚回信已发。全额退款 $50.40 已执行，REFUND 交易 SUCCESS、已到账（2026-12-07 核实），致歉信已发 2026-12-05 17:50。</div>
-          <div class="reason"><strong>补充：</strong>本单同时列入上方派送超时区（下单 2026-09-29，已发货 FULFILLED，在途 72 天未送达）。</div>
-          <div class="track-lines">
-            <div class="track-line"><span class="track-label">头程（4PX）：</span><button type="button" class="track-copy" data-copy="4PX3003211162274CN" aria-label="复制头程单号 4PX3003211162274CN">4PX3003211162274CN</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
-            <div class="track-line"><span class="track-label">尾程（Speedx）：</span><button type="button" class="track-copy" data-copy="SPXXNA003022609300027082" aria-label="复制尾程单号 SPXXNA003022609300027082">SPXXNA003022609300027082</button><span class="track-copy-hint">点击复制</span><span class="copy-feedback" aria-live="polite">已复制</span></div>
-          </div>
-        </div>
-        <div class="action"><b>要向 4PX 问</b>包裹当前位置与状态；是否丢失；能否索赔或补发（已核实尾程 Speedx，顾客已回信安抚）。</div>
-      </div>
-    </div>
-        <p class="legend"><strong>本日流转（2026-12-09 08:00 日更）：</strong>仍为 15 单，天数更新：#210157 运输 12 天、#29761 运输 28 天、#29556 运输 35 天、#28436 运输 73 天/派送 71 天、#29098 派送 51 天、#28939 派送 56 天、#28546 在途 72 天、#210132 运输 13 天、#210254 运输 10 天，其余 6 单（#29393、#29322、#28838、#28705、#28675、#28576）天数各加 1 天；头程/尾程单号与点击复制按钮原样保留。</p>
-<p class="legend">本日流转（2026-12-09 10:09 轮次）：GOFO 09:58 回复 #210132：正在安排重派；‘要向 4PX 问’已更新为确认预计送达日期。</p>
-<p class="legend">本日流转（2026-12-09 12:09 轮次）：#210132 第五批 17TRACK 投递失败逐单警报（2026-12-09 11:45 收到，两封相同邮件，按 1 单计）：2026-12-08 06:25 包裹已退回 GOFO 设施；运输 14 天；GOFO 09:58 已确认正在安排重派，不新增待办。</p>
-<p class="legend">本日流转（2026-12-09 22:39 轮次）：#210132 顾客回信：办公室当时开着、承运商‘关门’说法不实；已提供家庭地址请改送家里（地址不公开）；‘要向 4PX 问’已更新为按新地址重派并确认排期。</p>
-<p class="legend">合计 15 单。#29190、#29206 已核实 2026-11-02 送达，已拿掉；#28715 已核实送达、已拿掉；#29564 已核实 2026-11-14 送达，已拿掉；#29572 已核实 2026-11-21 送达、顾客 2026-11-24 确认已收到，已拿掉；#29752 已核实 2026-11-30 送达（Eagle, CO 81631 邮局取走），已拿掉；#29756 顾客 2026-12-04 留下五星好评确认收到（承运商记录 2026-11-24 已送达），已拿掉；#29933 已核实 2026-12-04 送达（门廊签收）、顾客 2026-12-05 23:42 确认已收到，已拿掉。跟进结果回来并与顾客沟通定案前，不把物流问题直接写成新的退款 / 补发决定。</p>
-  <p class="legend"><strong>本日流转（2026-12-10 08:00 日更）：</strong>仍为 15 单，天数各加 1 天；头程/尾程单号与点击复制原样保留。</p>
-</section>
-
   <!-- Judge.me -->
   <section id="sec-judge" aria-labelledby="h-judge">
     <div class="sec-head"><h2 id="h-judge">Judge.me 五星好评 → Trustpilot 邀请</h2><span class="count">今日 · 12-10</span><span class="hint">数据截至 2026-12-10 08:00</span></div>
@@ -1662,23 +1513,12 @@
       </div>
       <div class="row alert-row">
         <div class="row-main">
-          <div class="order-line"><span class="order-no">#29657</span><span class="order-no">#29661</span><span class="order-no">#29664</span><span class="order-no">#29678</span><span class="order-no">#29692</span><span class="order-no">#29698</span><span class="order-no">#29713</span><span class="order-no">#29735</span><span class="order-no">#29755</span><span class="order-no">#29765</span><span class="order-no">#29677</span><span class="order-no">#29610</span><span class="order-no">#29616</span><span class="order-no">#29624</span><span class="order-no">#29769</span><span class="order-no">#29770</span><span class="order-no">#29823</span><span class="order-no">#29955</span><span class="order-no">#29992</span><span class="order-no">#210007</span><span class="order-no">#210019</span><span class="order-no">#210115</span><span class="order-no">#210197</span><span class="order-no">#210193</span><span class="order-no">#210251</span><span class="order-no">#210256</span><span class="order-no">#210261</span><span class="order-no">#210281</span><span class="order-no">#210238</span><span class="order-no">#210321</span><span class="order-no">#210338</span><span class="order-no">#210360</span><span class="order-no">#210443</span><span class="order-no">#210499</span><span class="order-no">#210488</span><span class="order-no">#210507</span><span class="order-no">#210516</span><span class="order-no">#210578</span><span class="order-no">#210603</span><span class="tag tag-red">已发送 · 等待顾客回复</span></div>
-          <div class="reason"><strong>事项：</strong>45 单已发货后补发确认等待顾客回复（#29610、#29616、#29624、#29677、#29657、#29661、#29664、#29678、#29692、#29735、#29698、#29713、#29769、#29755、#29765、#29770、#29823、#29955、#29992、#210007、#210019、#210115、#210197、#210193、#210251、#210256、#210261、#210281、#210238、#210321、#210338、#210360、#210443、#210499、#210488、#210507、#210516、#210578、#210603、#210646、#210638、#210657、#210682、#210814、#210826）。另 5 单未发货等待顾客回复（#210667、#210743、#210760、#210779、#210803）。Quick check 已发出（#29692 于 2026-11-09 17:40 发出；#29698、#29713 于 2026-11-10 08:08 发出；#29735 于 2026-11-10 18:41 发出；#29755 于 2026-11-11 09:44 发出；#29765 于 2026-11-11 14:40 发出；#29770 于 2026-11-12 00:14 发出；#29769 于 2026-11-12 00:15 发出；#29823 于 2026-11-14 12:11 发出；#29610、#29616、#29624、#29677、#29657、#29661、#29664、#29678 于 2026-11-09 发出；#29955 于 2026-11-19 11:11 发出；#29992 于 2026-11-21 03:12 发出；#210007 于 2026-11-21 11:41 发出；#210019 于 2026-11-22 02:11 发出；#210115 于 2026-11-25 10:41 发出；该单已于 2026-11-27 发货（FULFILLED），发货前未收到顾客回复确认；#210197 于 2026-11-28 02:42 发出；该单已于 2026-11-28 发货（FULFILLED），发货前未收到顾客回复确认；#210193 于 2026-11-28 01:50 发出；#210251 于 2026-11-28 13:43 发出；#210256 于 2026-11-28 20:41 发出；#210261 于 2026-11-29 00:12 发出；#210281 于 2026-11-29 06:42 发出）；#210238 于 2026-11-28 09:12 发出；该单已于 2026-12-01 09:11 发货（FULFILLED），发货前未收到顾客回复确认；#210321 于 2026-11-30 01:15 发出；该单已于 2026-12-01 16:15 发货（FULFILLED），发货前未收到顾客回复确认；#210338 于 2026-11-30 04:12 发出；该单已于 2026-12-01 16:15 发货（FULFILLED），发货前未收到顾客回复确认；#210360 于 2026-11-30 11:11 发出；该单已于 2026-12-01 16:15 发货（FULFILLED），发货前未收到顾客回复确认；#210443 于 2026-12-01 12:41 发出；#210499 于 2026-12-03 08:08 发出；该单已于 2026-12-01 16:18 发货（FULFILLED），发货前未收到顾客回复确认；#29665 已确认、#29767 与 #29792 已确认并发货，不再列入等待；#29843 已于 2026-11-15 15:57 回复确认全要白色，已移入已确认可放行区，不再列入等待；#29860 已于 2026-11-16 08:11 回复确认全要 Cream，已移入已确认可放行区，不再列入等待；#29873 已于 2026-11-16 09:49 回复确认无误（Those are correct），已移入已确认可放行区，不再列入等待；#29881 已于 2026-11-18 05:29 回复确认全要 Black（Looks good），该单已发货，不再列入等待；#29893 已于 2026-11-17 05:04 回复确认全要白色，已移入已确认可放行区，不再列入等待；#29925 已于 2026-11-18 03:17 回复确认全要 Cream（Looks good），已移入已确认可放行区，不再列入等待。#210022 已于 2026-11-24 12:23 回复确认全要 Black（该单已发货），不再列入等待；另 6 单未发货等待回复（#210638、#210657、#210667、#210682、#210743、#210750）；#210488、#210507、#210516、#210578、#210603 已于 2026-12-06 发货，现为已发货后补发确认等待回复；#210516 Quick check 已于 2026-12-04 00:41 发出，等待顾客回复确认；#210558 顾客已于 2026-12-05 09:34 回复确认全要 White（Looks good），已移入已确认可放行区，不再列入等待；#210561 顾客已于 2026-12-06 04:19 回复确认全要 Black（Looks good, thank you!），已移入已确认可放行区，不再列入等待；#210563 顾客已于 2026-12-06 04:36 回复确认（Looks good, please proceed），已移入已确认可放行区，不再列入等待；#210578 Quick check 已于 2026-12-06 03:41 发出，等待顾客回复确认；#210602 顾客已于 2026-12-06 15:51 回复确认全要 Black（Looks good），该单已发货（FULFILLED），不再列入等待；#210603 Quick check 已于 2026-12-06 10:42 发出，等待顾客回复确认；#210623 顾客已于 2026-12-07 03:21 回复确认全要 Ivory（Looks good, please proceed），该单已发货（FULFILLED），不再列入等待；#210626 顾客已于 2026-12-07 07:00 回复确认全要 Black（Looks good, thank you!），该单已发货（FULFILLED），不再列入等待；#210638 Quick check 已于 2026-12-07 05:42 发出，等待顾客回复确认；#210646 Quick check 已于 2026-12-07 10:41 发出，等待顾客回复确认；#210657 Quick check 已于 2026-12-07 17:11 发出，等待顾客回复确认；#210667 Quick check 已于 2026-12-08 00:41 发出，等待顾客回复确认；#210682 Quick check 已于 2026-12-08 05:11 发出，等待顾客回复确认；#210814 于 2026-12-10 08:42 发出；该单已于 2026-12-10 09:10 发货（FULFILLED），发货前未收到顾客回复确认；#210826 于 2026-12-10 13:11 发出；该单已于 2026-12-10 发货（FULFILLED），发货前未收到顾客回复确认；#210703 顾客已于 2026-12-08 13:05 回复确认全要 Black（Looks good），已移入已确认可放行区，不再列入等待；#210719 顾客已于 2026-12-08 12:57 回复确认全要 Black（Everything looks good!），已移入已确认可放行区，不再列入等待；#210688 顾客已于 2026-12-08 06:39 回复确认全要 Rust（Looks good），已移入已确认可放行区，不再列入等待；#210615 顾客已于 2026-12-07 00:43 回复确认全要 Black（Looks good），该单已发货（FULFILLED），不再列入等待；#210566 顾客已于 2026-12-05 15:57 回复确认无误（This order is correct），已移入已确认可放行区，不再列入等待；#210499 Quick check 已于 2026-12-03 08:08 发出，等待顾客回复确认；（该单已于 09:10 发货，现为已发货后补发确认等待回复）#210493 已于 2026-12-03 05:53 回复确认全要 Oatmeal（Looks good），已移入已确认可放行区，不再列入等待；</div>
+          <div class="order-line"><span class="order-no">#210814</span><span class="order-no">#210826</span><span class="tag tag-red">已发送 · 等待顾客回复</span></div>
+          <div class="reason"><strong>事项：</strong>6 单等待顾客回复确认（2 单已发货等待 + 4 单未发货等待）。2 单已发货后补发确认等待顾客回复（#210814 于 2026-12-10 08:42 发出，该单已于 2026-12-10 09:10 发货；#210826 于 2026-12-10 13:11 发出，该单已于 2026-12-10 发货）。另 4 单未发货等待顾客回复（#210743 于 2026-12-09 02:41 发出；#210760 于 2026-12-09 08:40 发出；#210779 于 2026-12-09 15:10 发出；#210803 于 2026-12-10 05:11 发出）。其余 44 单已按 Quick check 48 小时结案规则于 2026-12-10 18:30 从看板拿掉，不再提醒。</div>
         </div>
-        <div class="action"><b>待用户操作</b>等待 50 单顾客回复确认（45 单已发货等待 + 5 单未发货等待）。</div>
+        <div class="action"><b>待用户操作</b>等待 6 单顾客回复确认（2 单已发货等待 + 4 单未发货等待）。</div>
       </div>
       <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210779</span><span class="tag tag-red">未发货 · 已发送 · 等待顾客回复</span></div><div class="reason"><strong>事项：</strong>#210779（$87.03）：单款单色 8 双 Black（Men's 98% Cotton 5.5" Full-Terry Quarter Crew Socks，US Men's 7–10.5），另 1 条 100% Cotton Embroidered Bear Face &amp; Hand Towel（Gift）— Oatmeal Milk；Quick check 已于 2026-12-09 15:10 发出，等待顾客回复确认颜色；未发货（UNFULFILLED），不列入已确认可放行区</div></div><div class="action"><b>待用户操作</b>等待顾客回复确认颜色后再放行发货，没回复不能放行；该单未发货，不列入已确认可放行区。</div></div>
-      <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210115</span><span class="tag tag-red">已发货后补发确认 · 等待顾客回复</span></div><div class="reason"><strong>事项：</strong>#210115（$57.00）：同色 8 双 White（Women's 98% Cotton Heel Tab Low-Cut Socks，US Women's 5–9），Quick check 已于 2026-11-25 10:41 发出；该单已于 2026-11-27 发货（FULFILLED），发货前未收到顾客回复确认，等待顾客回复确认，不列入已确认可放行区</div></div><div class="action"><b>待用户操作</b>等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
-      <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210193</span><span class="tag tag-red">已发货后补发确认 · 等待顾客回复</span></div><div class="reason"><strong>事项：</strong>#210193（$100.04）：同色 18 双 Black（Men's 98% Cotton High-Density Ribbed Crew Socks，US Men's 7–11），Quick check 已于 2026-11-28 01:50 发出；该单已于 2026-11-29 至 2026-11-30 间发货（Shopify 2026-11-30 08:00 实查 FULFILLED），发货前未收到顾客回复确认，等待顾客回复确认，不列入已确认可放行区。</div></div><div class="action"><b>待用户操作</b>等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
-      <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210251</span><span class="tag tag-red">已发货后补发确认 · 待回信解释后再确认</span></div><div class="reason"><strong>事项：</strong>#210251（$71.84）：同色 12 双 Blue（Critter Face 4-Pack），Quick check 已于 2026-11-28 13:43 发出；顾客 2026-11-29 00:03 回信以为是多色蓝包、问“如果全要蓝色会是哪种蓝”，尚未确认；须先回信向顾客解释“全要蓝色”即 12 双均为 Critter Face 4-Pack Blue 款，等她确认后再放行；该单已于 2026-11-29 至 2026-11-30 间发货（Shopify 2026-11-30 08:00 实查 FULFILLED），发货前未收到顾客回复确认。</div></div><div class="action"><b>待用户操作</b>先回信解释 Blue 款再等顾客确认；该单已发货，不列入已确认可放行区。</div></div>
-      <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210197</span><span class="tag tag-red">已发货后补发确认 · 等待顾客回复</span></div><div class="reason"><strong>事项：</strong>#210197（$57.00）：同色 8 双 Midnight Blue（Men's 98% Cotton Everyday Low-Cut Ankle Socks，US Men's 7–10.5），Quick check 已于 2026-11-28 02:42 发出；该单已于 2026-11-28 发货（FULFILLED），发货前未收到顾客回复确认，等待顾客回复确认，不列入已确认可放行区</div></div><div class="action"><b>待用户操作</b>等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
-      <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210281</span><span class="tag tag-red">已发货后补发确认 · 等待顾客回复</span></div><div class="reason"><strong>事项：</strong>#210281（$98.99）：同色 8 双 Oatmeal Heather（Women's 98% Cotton 5.5" Color-Block Full Terry Crew Socks，US Women's 5–8.5），Quick check 已于 2026-11-29 06:42 发出；该单已于 2026-11-29 至 2026-11-30 间发货（Shopify 2026-11-30 08:00 实查 FULFILLED），发货前未收到顾客回复确认，等待顾客回复确认，不列入已确认可放行区。</div></div><div class="action"><b>待用户操作</b>等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
-      <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210321</span><span class="tag tag-red">已发货后补发确认 · 等待顾客回复</span></div><div class="reason"><strong>事项：</strong>#210321（$86.60）：8 双 Men's 95% Mercerized Cotton 3-Inch Quarter Ankle Socks（Black）+ 4 双 Men's 99% Supima Cotton Silk-Touch Quarter Socks（Black），共 12 双全黑，单款单色 8 双达确认门槛，Quick check 已于 2026-11-30 01:15 发出；该单已于 2026-12-01 16:15 发货（FULFILLED），发货前未收到顾客回复确认，等待顾客回复确认，不列入已确认可放行区。</div></div><div class="action"><b>待用户操作</b>等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
-      <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210338</span><span class="tag tag-red">已发货后补发确认 · 等待顾客回复</span></div><div class="reason"><strong>事项：</strong>#210338（$57.00）：同色 8 双 Black（Men's 98% Cotton 3" Ribbed Ankle Socks），Quick check 已于 2026-11-30 04:12 发出；该单已于 2026-12-01 16:15 发货（FULFILLED），发货前未收到顾客回复确认，等待顾客回复确认，不列入已确认可放行区。</div></div><div class="action"><b>待用户操作</b>等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
-      <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210443</span><span class="tag tag-red">已发货后补发确认 · 等待顾客回复</span></div><div class="reason"><strong>事项：</strong>#210443（$135.26）：男款 98% 棉 5.5 英寸全毛圈短袜共 18 双——Black 8 双、Heather Grey 4 双、White 4 双、Graphite Slate 2 双，另附赠品 100% 棉超大罗纹毛巾（Forest Pine）；其中 Black 单款单色 8 双达确认门槛，Quick check 已于 2026-12-01 12:41 发出；该单已于 2026-12-01 16:18 发货（FULFILLED），发货前未收到顾客回复确认，等待顾客回复确认，不列入已确认可放行区。</div></div><div class="action"><b>待用户操作</b>等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
-      <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210507</span><span class="tag tag-red">已发货后补发确认 · 等待顾客回复</span></div><div class="reason"><strong>事项：</strong>#210507（$55.76）：同色 8 双 Charcoal（Men's 98% Cotton Non-Binding Relaxed Fit Socks，US Men's 7–11），Quick check 已于 2026-12-03 12:11 发出；该单已于 2026-12-06 发货（FULFILLED），等待顾客回复确认全要 Charcoal 还是混色，不列入已确认可放行区。</div></div><div class="action"><b>待用户操作</b>等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
-      <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210578</span><span class="tag tag-red">已发货后补发确认 · 等待顾客回复</span></div><div class="reason"><strong>事项：</strong>#210578（$92.25）：同色 10 双 Black（Women's 92% Cotton Terry-Cushion Ribbed Quarter Ankle Socks，US Women's 5–9），Quick check 已于 2026-12-06 03:41 发出；该单已于 2026-12-06 发货（FULFILLED），等待顾客回复确认全要 Black 还是混色，不列入已确认可放行区。</div></div><div class="action"><b>待用户操作</b>等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
-      <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210603</span><span class="tag tag-red">已发货后补发确认 · 等待顾客回复</span></div><div class="reason"><strong>事项：</strong>#210603（$73.61）：同色 8 双 Black（Men's Big &amp; Tall 98% Cotton Non-Binding Socks，XL / Fits US Men's 10–13），Quick check 已于 2026-12-06 10:42 发出；该单已于 2026-12-06 发货（FULFILLED），等待顾客回复确认全要 Black 还是混色，不列入已确认可放行区。</div></div><div class="action"><b>待用户操作</b>等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
       <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210510</span><span class="tag tag-green">已发货 · 不再提醒</span></div><div class="reason"><strong>事项：</strong>#210510（$41.30）：同色 8 双 Blue Pack，Quick check 已于 2026-12-03 22:11 发出；顾客已于 2026-12-03 22:48 回复确认全要 Blue Pack；该单已于 2026-12-04 09:09 发货（FULFILLED），按规则从已确认可放行区拿掉，不再提醒。</div></div><div class="action"><b>状态</b>状态：已发货，不再提醒。</div></div>
       <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210455</span><span class="tag tag-green">已发货 · 不再提醒</span></div><div class="reason"><strong>事项：</strong>#210455（$67.05）：同色 8 双 Black，Quick check 已于 2026-12-02 00:12 发出；顾客已于 2026-12-02 03:10 回复确认 8 双全要 Black（Looks good）；该单已于 2026-12-02 12:14 发货（Shopify 2026-12-03 08:00 实查 FULFILLED，4PX3003475343754CN），按规则从已确认可放行区拿掉，不再提醒。黑五优惠补享问题仍待用户定夺，见下方 #210455 待用户定夺行。</div></div><div class="action"><b>状态</b>已发货，不再提醒。</div></div>
       <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210468</span><span class="tag tag-green">已发货 · 不再提醒</span></div><div class="reason"><strong>事项：</strong>#210468（$132.20）：女款 White 10 双 + 男款 White 8 双，Quick check 已于 2026-12-02 03:44 发出；顾客已于 2026-12-02 04:07 回复确认全要 White（Looks good）；该单已于 2026-12-02 12:15 发货（Shopify 2026-12-03 08:00 实查 FULFILLED，4PX3003475343846CN），按规则从已确认可放行区拿掉，不再提醒。</div></div><div class="action"><b>状态</b>已发货，不再提醒。</div></div>
@@ -1710,12 +1550,8 @@
         </div>
         <div class="action"><b>待用户操作</b>定夺是否发换款确认信、是否清理残留行；完成前继续提醒。</div>
       </div>
-      <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#29955</span><span class="tag tag-red">已发货后补发确认 · 等待顾客回复</span></div><div class="reason"><strong>事项：</strong>#29955（$67.05）：同色 8 双 Oatmeal Heather（Women's 98% Cotton Relaxed-Fit Heather Crew Socks，US Women's 5–9），Quick check 已于 2026-11-19 11:11 发出；该单已于 2026-11-21 13:20 发货（FULFILLED），发货前未收到顾客回复确认，等待顾客回复确认，不列入已确认可放行区</div></div><div class="action"><b>待用户操作</b>等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
       <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#29981</span><span class="tag tag-green">已发货 · 不再提醒</span></div><div class="reason"><strong>事项：</strong>#29981（$52.48）：同色 8 双 White（Men's 98% Cotton Everyday Low-Cut Ankle Socks，US Men's 7–10.5），Quick check 已于 2026-11-20 10:11 发出，顾客已于 2026-11-21 04:13 回复‘Looks good!’确认全要 White；该单已于 2026-11-21 14:16 发货（FULFILLED），按规则从已确认可放行区拿掉，不再提醒</div></div><div class="action"><b>状态</b>状态：已发货，不再提醒。</div></div>
-      <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#29992</span><span class="tag tag-red">已发货后补发确认 · 等待顾客回复</span></div><div class="reason"><strong>事项：</strong>#29992（$189.41）：同色 18 双 Black（Men's 98% Cotton Mid-Calf Dress &amp; Casual Crew Socks，US Men's 7–11），另同色 10 双 Black 与 8 双 White（Women's 98% Cotton Heel Tab Low-Cut Socks，US Women's 5–9），Quick check 已于 2026-11-21 03:12 发出；该单已于 2026-11-21 13:20 发货（FULFILLED），发货前未收到顾客回复确认，等待顾客回复确认，不列入已确认可放行区</div></div><div class="action"><b>待用户操作</b>等待顾客回复确认；该单已发货，不列入已确认可放行区。</div></div>
       <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210004</span><span class="tag tag-green">顾客已确认 · 已发货</span></div><div class="reason"><strong>事项：</strong>#210004（$67.05）：同色 8 双 Black（Women's 98% Cotton Classic Roll Top Slouch Crew Socks，US Women's 5–9），顾客已于 2026-11-22 03:18 回复 Looks good 确认全要 Black；订单已发货（发货前未确认），已发货后补发确认，无需进一步操作</div></div><div class="action"><b>状态</b>状态：已确认，不再提醒等待回复。</div></div>
-      <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210007</span><span class="tag tag-red">已发货 · 等待顾客回复</span></div><div class="reason"><strong>事项：</strong>#210007（$53.51）：同色 8 双 White（Men's 60% Bamboo Fiber Anti-Odor Crew Socks，US Men's 7–10.5），Quick check 已于 2026-11-21 11:41 发出；已发货（发货前未确认），仍等待顾客回复确认；完成前继续提醒</div></div><div class="action"><b>待用户操作</b>等待顾客回复确认；完成前继续提醒。</div></div>
-      <div class="row alert-row"><div class="row-main"><div class="order-line"><span class="order-no">#210019</span><span class="tag tag-red">已发货 · 等待顾客回复</span></div><div class="reason"><strong>事项：</strong>#210019（$73.98）：同色 8 双 Black（Men's 99% Supima® Cotton Breathable Mesh Low Cut Socks，US Men's 7–10.5），Quick check 已于 2026-11-22 02:11 发出；已发货（发货前未确认），仍等待顾客回复确认；完成前继续提醒</div></div><div class="action"><b>待用户操作</b>等待顾客回复确认；完成前继续提醒。</div></div>
       <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210064</span><span class="tag tag-green">已发货 · 不再提醒</span></div><div class="reason"><strong>事项：</strong>该单已于 2026-11-25 发货（FULFILLED），按规则从已确认可放行区拿掉，不再提醒</div></div><div class="action"><b>状态</b>状态：已发货，不再提醒。</div></div>
       <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210097</span><span class="tag tag-green">已发货 · 不再提醒</span></div><div class="reason"><strong>事项：</strong>该单已于 2026-11-25 发货（FULFILLED），按规则从已确认可放行区拿掉，不再提醒</div></div><div class="action"><b>状态</b>状态：已发货，不再提醒。</div></div>
       <div class="row"><div class="row-main"><div class="order-line"><span class="order-no">#210027</span><span class="tag tag-green">已发货 · 不再提醒</span></div><div class="reason"><strong>事项：</strong>#210027（$122.40）：同色 18 双 Black（Men's 98% Cotton High-Density Ribbed Crew Socks，US Men's 7–11），Quick check 已于 2026-11-22 05:41 发出，顾客已于 2026-11-22 05:42 回复“Looks good!”确认 18 双全要 Black；该单已于 2026-11-22 11:20 发货（FULFILLED），按规则从已确认可放行区拿掉，不再提醒</div></div><div class="action"><b>状态</b>状态：已发货，不再提醒。</div></div>
@@ -1870,8 +1706,10 @@
     <div class="rules">
       <div class="rule"><b>待决定 ≠ 已决定</b>未走完核实和决定流程的请求只能放待决定区、标为未决定；走完流程定下来的结果才进最终决定区。已发货要求退款须先沟通再定。</div>
       <div class="rule"><b>待用户操作持续提醒</b>退款、取消、换地址、补发等只要用户还没操作完、还没亲口说操作完了，每天继续提醒、继续列着；凭用户这句话才拿掉。</div>
-      <div class="rule"><b>发货前确认流转</b>发货前需确认区的问题解决后移入已确认可放行发货区；正常发货（FULFILLED）后再从可放行区拿掉。</div>
-      <div class="rule"><b>颜色待确认硬性规则（2026-11-04 用户明确）</b>同色 8 双及以上订单 Quick check 一定要发、没有例外。放行发货的唯一标准是顾客回复确认（如回复 Looks good / 全同色）；没收到顾客回复，不能判定为可放行。</div>
+      <div class="rule"><b>发货前确认流转</b>发货前需确认区的问题解决后移入已确认可放行发货区；正常发货（FULFILLED）后再从可放行区拿掉；已发货的待确认单进历史发货前需确认区；当日区与历史区按 18:00 窗口流转。</div>
+      <div class="rule"><b>颜色待确认硬性规则（2026-11-04 用户明确，2026-11-16 用户纠正）</b>单款单色 8 双及以上订单 Quick check 一定要发、没有例外（跨款式凑够 8 双的不发）。放行发货的唯一标准是顾客回复确认（如回复 Looks good / 全同色）；没收到顾客回复，不能判定为可放行。</div>
+      <div class="rule"><b>当日发货前需确认（2026-12-10 用户定）</b>给仓库看的暂缓发货区；一日为中国时间 18:00 至次日 18:00，以 Quick check 发出时间（取消确认、其他发货前问题以相关来信/事项时间为准）定窗口；窗口内未发货待确认单进当日区，超出窗口的移到历史发货前需确认区；当日区只放未发货单，只放颜色确认、取消确认、其他发货前须处理的问题，不放一般客诉；每行写清暂缓原因和在等什么。</div>
+      <div class="rule"><b>Quick check 48 小时结案（仅 Quick check，2026-12-10 用户定）</b>Quick check 发出后 48 小时内顾客不回，就算结案，直接从看板拿掉，不移入最终决定区；取消确认和其他发货前问题不自动结案。</div>
       <div class="rule"><b>17TRACK 只看逐单</b>只计逐单警报；聚合预警与聚合总数不计入逐单警报。报错本身只是警报，不是最终决定。</div>
       <div class="rule"><b>派送超时口径</b>已发货超过 16 天未送达进超时区；YunExpress 只进超时区、不进 4PX 区。</div>
       <div class="rule"><b>4PX 跟进是待跟进、不是决定</b>物流问题统一进 4PX 区逐单写明要问什么；完整单号只在本区显示并可点击复制，尾程未核实不编造。</div>
