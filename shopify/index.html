@@ -618,39 +618,43 @@
             <!-- 8 site audit -->
       <section id="site-audit">
         <div class="sec-head">
-          <span class="no">08</span><h2>站内审查 — 2026-12-16 08:00（北京时间）</h2>
-          <p>站内审查 · 2026-12-16 08:00（北京时间）· 无重大 Bug</p>
+          <span class="no">08</span><h2>站内审查 — 2026-12-17 08:00–08:30（北京时间）</h2>
+          <p>站内审查 · 2026-12-17 08:00–08:30（北京时间）· 无重大 Bug</p>
         </div>
         <div class="audit-ok" role="note">
           <div class="badge" aria-hidden="true">✓</div>
           <div>
             <h3>无重大 Bug</h3>
-            <p>结论：无重大 Bug。圣诞主题（Merino Traceability Copy 2026-12-03）上 9 项测试全部通过，购物车已核实清空。</p>
+            <p>结论：无重大 Bug。圣诞主题（Weavasocks - Merino Traceability Copy 2026-12-03，MAIN）上 9 项测试全部通过。审查日期时间：2026-12-17 08:00–08:30（北京时间），guest 未登录实测，未下单、未输支付信息。</p>
           </div>
         </div>
         <div class="card" style="margin-top:12px">
-          <h3>查了什么</h3>
+          <h3>查了哪几项及结果</h3>
           <ol style="margin:0;padding-left:20px;font-size:13.5px;line-height:1.65">
-            <li>首页、JL158 产品页（9 色逐一点选、bundle 8/18/30 双档）、集合页（382 products）。</li>
-            <li>档位切换 18→30→8 复测、混色 White 4+Black 4 加购、数量框键入 8 复测（含结账后等 10 秒重读购物车）、取消 bundle 两部分复测、EARLY15 核对。</li>
-            <li>结账可达付款步（未下单、未输支付信息）。</li>
-            <li>后台核对主推 4 款（JL158/JL157/JK128/JK129）价格库存全部可售、与前台一致，XMAS15/EARLY15 有效。</li>
-            <li>最近 100 单无 $182.22/$192.94 翻倍特征单。</li>
+            <li>首页正常打开，无空白/404，图片解码正常 0 不可用；公告栏 Christmas Sale 15% Off、横幅 BEST PRICE OF THE YEAR、倒计时至 Dec 31, 2026 12:59 PM CST、XMAS15 可见，无 Black Friday 残留；“Try Your Luck”弹窗可关闭。</li>
+            <li>JL158 产品页：默认 White $15.99，9 色逐一点选均可选（6 经典色 $15.99 + 3 Slightly Thinner $13.99），与 Shopify 后台价格库存一致（JL158 总库存 17,844；JL157 5,936 / JK128 5,968 / JK129 5,963 均 ACTIVE 全色可售）；bundle 8/18/30 Pairs $104.88/$195.66/$258.90 在位可选，$13.99 色自动重算。</li>
+            <li>集合页 /collections/all-products 正常，382 products，图片 31 张解码正常。</li>
+            <li>档位切换复测（18→30→8，只点一次加购）PASS，今日 1 次未复现翻倍：抽屉、/cart、结账三处一致 8 双、总计 $107.31（含运费险 $2.35），无 16 双 / $182.22。</li>
+            <li>EARLY15 结账核对 PASS：−$16.09，总计 $91.22，去掉后回 $107.31。</li>
+            <li>混色搭配（White 4 + Black 4）PASS，未复现翻倍：三处一致 8 双、$107.31。</li>
+            <li>Bundle 面板数量框键入 8 复测 PASS，未复现翻倍：三处一致 8 双、$107.31，结账后重读购物车等 10 秒仍 8 双，无延迟翻倍。</li>
+            <li>取消 bundle 复测 PASS 两部分：(a) 加购后取消已选档，购物车原样 8 双 $107.31；(b) 取消后原生 Black × 3 加购，购物车 3 双黑无 bundle 标记，小计 $48.95。</li>
+            <li>结账可达付款步 PASS：Pay now 可见，信用卡/PayPal/Venmo/Klarna/Afterpay/Affirm/Google Pay/Apple Pay 等可见，未输支付信息。</li>
           </ol>
         </div>
         <div class="card" style="margin-top:12px">
           <h3>关键数字</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">8 双档三处一致 $107.31（含运费险 $2.35，BUNDLE 18% OFF −$22.96），EARLY15 后 $91.22（−$16.09）；五条复测路径今日 1 次均未复现翻倍（圣诞主题上连续第十一日通过，12-06 至 12-16），但未复现不等于已根治，继续轮换复测。</p>
+          <p style="margin:0;font-size:13.5px;line-height:1.65">说明：“未复现”不等于“已根治”——翻倍间歇性，本次是圣诞主题上第十二次实测通过（12-06 至 12-17 连续十二日），继续轮换复测 + 盯真实订单。最近 100 单无 $182.22/$192.94 翻倍特征单。</p>
         </div>
         <div class="card" style="margin-top:12px">
-          <h3>漏斗</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">12-16 截至 08:00 913 会话、65 加购、54 到达结账、21 完成结账，转化率 2.30%，订单 22 单 $1,133.49，高于昨日同期（932 会话、转化率 2.15%、20 单 $882.61）；12-15 全日 2,385 会话、48 完成结账、转化率 2.01%、47 单 $2,671.77。无断崖式下跌，未发现站内导致转化下降的原因。</p>
+          <h3>漏斗对照（ShopifyQL，店铺时区）</h3>
+          <p style="margin:0;font-size:13.5px;line-height:1.65">12-17 截至 08:00 转化率 2.67%（749 会话、63 加购、68 到达结账、20 完成结账；订单 20 单 $950.76），会话低于昨日同期但转化率高于昨日同期 2.30%，无断崖下跌；12-16 全日转化率 2.37%（2,325 会话、55 完成结账、56 单 $3,132.55）。最近 100 单无 $182.22/$192.94 翻倍特征单。</p>
         </div>
         <div class="card" style="margin-top:12px">
           <h3>小问题（非重大 Bug）</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">8 双 bundle 实收 $104.96 比标价 $104.88 高 $0.08；抽屉运费险异步计入（刚加购时先显 $104.96/8 items）；XMAS15 结账未自动应用、自动应用不稳定；赠品默认不选；&quot;Try Your Luck&quot; 弹窗可关闭；免邮门槛文案多口径（$35/$33.55/$32.65/$34.02）。</p>
+          <p style="margin:0;font-size:13.5px;line-height:1.65">8 双 bundle 实收 $104.96 比标价 $104.88 高 $0.08；抽屉运费险异步计入；赠品默认不选；XMAS15 结账未自动应用（自动应用仍不稳定）；“Try Your Luck”弹窗；免邮门槛文案多口径（$35 / $32.65）。</p>
         </div>
-        <p class="foot" style="font-size:12px;color:var(--ink3);margin-top:10px;line-height:1.6">审查时间：2026-12-16 08:00（北京时间），未下单、未输支付信息，购物车已核实清空。</p>
+        <p class="foot" style="font-size:12px;color:var(--ink3);margin-top:10px;line-height:1.6">审查日期时间：2026-12-17 08:00–08:30（北京时间），guest 未登录实测，未下单、未输支付信息。</p>
       </section>
 
       <!-- 9 actions -->
