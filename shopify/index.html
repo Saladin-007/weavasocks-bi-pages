@@ -622,43 +622,44 @@
             <!-- 8 site audit -->
       <section id="site-audit">
         <div class="sec-head">
-          <span class="no">08</span><h2>站内审查 — 2026-12-19 08:00–08:26（北京时间）</h2>
-          <p>站内审查 · 2026-12-19 08:00–08:26（北京时间）· 无重大 Bug</p>
+          <span class="no">08</span><h2>站内审查 — 2026-12-20 07:57–08:06（北京时间）</h2>
+          <p>站内审查 · 2026-12-20 07:57–08:06（北京时间）· 无重大 Bug</p>
         </div>
         <div class="audit-ok" role="note">
           <div class="badge" aria-hidden="true">✓</div>
           <div>
             <h3>无重大 Bug</h3>
-            <p>结论：无重大 Bug。在售主题「12.17 - desc放大 2026-12-17」（MAIN，与昨日相同）上 10 项测试全部通过。审查日期时间：2026-12-19 08:00–08:26（北京时间），guest 未登录实测，未下单、未输支付信息。</p>
+            <p>结论：无重大 Bug，10 项测试全部通过。在售主题「12.17 - desc放大 2026-12-17」未更换。审查时间：2026-12-20 07:57–08:06（北京时间），未登录 guest、USD、结账国家 United States，未下单、未输支付信息。</p>
           </div>
         </div>
         <div class="card" style="margin-top:12px">
           <h3>查了哪几项及结果</h3>
           <ol style="margin:0;padding-left:20px;font-size:13.5px;line-height:1.65">
-            <li>首页正常打开，无空白/404，图片 8 张解码正常 0 不可用；公告栏 Christmas Sale 15% Off、横幅 BEST PRICE OF THE YEAR / Up to 54% Off；“Try Your Luck”弹窗在产品页延迟出现、可关闭。</li>
-            <li>JL158 产品页：默认 White $15.99，9 色逐一点选均可选（6 经典色 $15.99 + 3 Slightly Thinner $13.99），与 Shopify 后台价格库存一致（JL158 总库存 17,842；JL157 5,936 / JK128 5,968 / JK129 5,963 均 ACTIVE 全色可售）；图片 10 张解码正常；bundle 8/18/30 Pairs $104.88/$195.66/$258.90 在位可选。</li>
-            <li>集合页 /collections/all-products 正常，382 products，图片 31 张解码正常。</li>
-            <li>档位切换复测（18→30→8，只点一次加购）PASS，今日 1 次未复现翻倍：抽屉、/cart、结账三处一致 8 双、总计 $107.31（含运费险 $2.35），无 16 双 / $182.22。</li>
-            <li>EARLY15 结账核对 PASS：−$16.09，总计 $91.22，去掉后回 $107.31。</li>
-            <li>混色搭配（White 4 + Black 4）PASS，未复现翻倍：三处一致 8 双、$107.31。</li>
-            <li>Bundle 面板数量框键入 8 复测 PASS，未复现翻倍：三处一致 8 双、$107.31，结账后重读购物车等 10 秒仍 8 双，无延迟翻倍。</li>
-            <li>取消 bundle 复测 PASS 两部分：(a) 加购后取消已选档，购物车原样 8 双 $107.31；(b) 取消后原生 Black × 3 加购，购物车 3 双黑无 bundle 标记，小计 $48.95。</li>
-            <li>结账可达付款步 PASS：Pay now 可见，信用卡/PayPal/Venmo/Shop Pay/Klarna/Afterpay/Affirm/Google Pay/Apple Pay 等可见，未输支付信息。</li>
+            <li>首页正常加载，公告栏 Christmas Sale 15% Off、主按钮在位，图片 8 张正常。</li>
+            <li>JL158 产品页 9 色逐一点选均可选有库存（6 色 $15.99 + 3 款 Slightly Thinner $13.99），与后台价格库存一致；主推 4 款（JL158/JL157/JK128/JK129）全部 ACTIVE 有库存。</li>
+            <li>集合页 382 products 正常。</li>
+            <li>Bundle 8/18/30 双三档可选，White 标价 $104.88/$195.66/$258.90。</li>
+            <li>档位切换复测（18→30→8，只点一次加购）：抽屉、购物车、结账三处一致 8 双 $107.31，未复现 16 双/$182.22 翻倍。</li>
+            <li>EARLY15 结账生效 −$16.09、Total $91.22，去掉后回 $107.31；XMAS15 本轮仍未自动应用。</li>
+            <li>混色 White 4 + Black 4 加购：三处一致 8 双 $107.31，未复现翻倍。</li>
+            <li>数量框直接键入 8 加购：三处一致 8 双 $107.31，结账后重读购物车并等 10 秒再读，无延迟翻倍。</li>
+            <li>取消 bundle 两部分均通过：取消后购物车原样；取消后原生 Black 3 双加购无 bundle 标记，小计 $48.95。</li>
+            <li>结账可达付款步（Pay now 可见，未点击）。</li>
           </ol>
         </div>
         <div class="card" style="margin-top:12px">
           <h3>关键数字</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">说明：“未复现”不等于“已根治”——翻倍间歇性，本次是连续第十四日实测通过（12-06 至 12-19），继续轮换复测 + 盯真实订单。最近 100 单无 $182.22/$192.94 翻倍特征单。</p>
+          <p style="margin:0;font-size:13.5px;line-height:1.65">JL158 翻倍连续第十五日实测未复现（12-06 至 12-20），最近 100 单无 $182.22/$192.94 特征单；未复现不等于已根治，继续轮换复测。</p>
         </div>
         <div class="card" style="margin-top:12px">
-          <h3>漏斗对照（ShopifyQL，店铺时区）</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">12-19 截至 08:00 转化率 2.82%（709 会话、55 加购、117 到达结账、20 完成结账；订单 20 单 $1,352.14），金额与昨日同期基本持平（24 单 $1,361.92），无断崖下跌；12-18 全日转化率 1.74%（2,178 会话、114 加购、38 完成结账、39 单 $2,171.38），加购率偏低但今日凌晨已回升至 7.8%。最近 100 单无 $182.22/$192.94 翻倍特征单。</p>
+          <h3>漏斗对照</h3>
+          <p style="margin:0;font-size:13.5px;line-height:1.65">12-20 截至 08:00 转化率 2.14%（748 会话/48 加购/16 完成结账，16 单 $774.81），加购率 6.4%，无断崖式下跌；金额低于昨日同期（20 单 $1,352.14）主要在客单价，今日约 03:00 起 Meta 广告全停，站内未见下单阻断。12-19 全日转化率 1.84%（1,960 会话/36 完成结账，36 单 $2,166.01）。</p>
         </div>
         <div class="card" style="margin-top:12px">
           <h3>小问题（非重大 Bug）</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">8 双 bundle 实收 $104.96 比标价 $104.88 高 $0.08；抽屉运费险异步计入（结账钮先显 $104.96、后变 $107.31）；购物车件数把运费险算作一件（8 双显 9 items）；XMAS15 结账未自动应用（自动应用仍不稳定）；“Try Your Luck”弹窗延迟出现并曾挡住颜色点击，可关闭；White 主图显示为灰褐色袜子；公告栏免邮文案静态显示；3 款 Slightly Thinner 变体 SKU 为 W107 系列且两色共用同一 SKU。</p>
+          <p style="margin:0;font-size:13.5px;line-height:1.65">结账 Payment 区本轮仅见 PayPal（快捷结账另有 Venmo；昨日多支付方式可见，明日重点复测）；8 双 bundle 实收 $104.96 比标价高 $0.08；抽屉金额不含运费险、件数与整页不一致；XMAS15 未自动应用；Try Your Luck 弹窗曾挡一次点击（可关闭）；White 主图颜色偏灰褐；免邮文案多处不一致。</p>
         </div>
-        <p class="foot" style="font-size:12px;color:var(--ink3);margin-top:10px;line-height:1.6">审查日期时间：2026-12-19 08:00–08:26（北京时间），guest 未登录实测，未下单、未输支付信息。</p>
+        <p class="foot" style="font-size:12px;color:var(--ink3);margin-top:10px;line-height:1.6">审查时间：2026-12-20 07:57–08:06（北京时间），未登录 guest、USD、结账国家 United States，未下单、未输支付信息。在售主题「12.17 - desc放大 2026-12-17」未更换。</p>
       </section>
 
       <!-- 9 actions -->
