@@ -621,35 +621,40 @@
             <!-- 8 site audit -->
       <section id="site-audit">
         <div class="sec-head">
-          <span class="no">08</span><h2>站内审查（2026-12-22 08:00 北京时间）</h2>
-          <p>站内审查 · 2026-12-22 08:00（北京时间）· guest 未登录、USD、结账国家 United States，未下单 · 重大 Bug 持续中（第 3 天）：结账页无信用卡选项，只剩 PayPal / Venmo</p>
+          <span class="no">08</span><h2>站内审查 · 2026-12-23 08:00（北京时间）</h2>
+          <p>guest 未登录、USD、结账国家美国，未下单、未输支付信息 · 重大 Bug 持续第 4 天：结账页无信用卡选项</p>
         </div>
-        <div class="audit-ok" role="note">
-          <div class="badge" aria-hidden="true">✓</div>
+        <div class="audit-ok audit-alert" role="note">
+          <div class="badge" aria-hidden="true">!</div>
           <div>
-            <h3>重大 Bug 持续中（第 3 天）——结账页无信用卡选项</h3>
-            <p>结论：重大 Bug 持续中（第 3 天）——结账页无信用卡选项。结账 Payment 区只有 PayPal，快捷结账只有 PayPal/Venmo，无卡号/有效期/CVC 输入框，无 Klarna/Afterpay/Shop Pay/Apple Pay/Google Pay，只用信用卡的顾客无法下单。与真实订单一致：12-19 22:36 起至 12-22 07:22 共 40 单全部仅 PayPal，最后一单信用卡成功为 12-19 18:50（Payoneer）。其余检查全部通过。</p>
+            <h3>有重大 Bug（持续第 4 天）——结账页无信用卡选项</h3>
+            <p>结论：有重大 Bug（持续第 4 天）——结账页无信用卡选项。未登录实测结账 Payment 区只有 PayPal，快捷结账只有 PayPal/Venmo，无卡号/有效期/CVC 输入框，无 Klarna/Afterpay/Shop Pay/Apple Pay/Google Pay，只用信用卡的顾客无法下单。与真实订单一致：12-19 22:36 起至 12-23 03:36 共 47 单全部仅 PayPal，最后一单信用卡成功为 12-19 18:50。收单通道中断未恢复，广告保持停投、恢复由负责人通知，本审查只确认状态未变。其余检查全部通过。</p>
           </div>
         </div>
         <div class="card" style="margin-top:12px">
-          <h3>结果明细</h3>
-          <ul style="margin:0;padding-left:20px;font-size:13.5px;line-height:1.65">
-            <li>① 首页 / JL158 产品页（9 色逐一点选，6 色 $15.99 + 3 款 Slightly Thinner $13.99，均有库存，与后台一致）/ 集合页（381 products）均正常打开，图片 0 破损。</li>
-            <li>② Bundle 8/18/30 双三档在位可选（White $104.88/$195.66/$258.90）。</li>
-            <li>③ 档位切换复测 18→30→8 只点一次加购：抽屉/购物车/结账三处一致 8 双 $104.96（含运费险小计 $107.31），翻倍未复现（连续第十七日）。</li>
-            <li>④ 混色 White 4+Black 4、数量框直接键入 8 两条路径均三处一致 8 双 $107.31，结账后等 10 秒重读无延迟翻倍。</li>
-            <li>⑤ 取消 bundle 两部分均通过（取消后购物车原样；取消后原生 Black 3 双无 bundle 标记，小计 $48.95）。</li>
-            <li>⑥ EARLY15 结账生效 −$16.09（总计 $91.22），XMAS15 未自动应用。</li>
-            <li>⑦ 结账可进入付款步，但付款选项只有 PayPal/Venmo（见结论）。</li>
-          </ul>
+          <h3>漏斗对照</h3>
+          <p style="margin:0;font-size:13.5px;line-height:1.65">漏斗：12-23 截至 08:00（部分日）483 会话、加购率 6.2%、38 到达结账、1 完成结账、转化率 0.21%；12-22 全日转化率 0.80%、12-21 全日 0.86%、12-20 全日 1.13%，而 12-14 至 12-19 全日在 1.74%–2.52%。加购率未崩塌，断点在结账完成环节，与信用卡选项缺失吻合；Meta 全停、Google 预算十分之一亦压低会话量。</p>
         </div>
         <div class="card" style="margin-top:12px">
-          <h3>漏斗对照</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">漏斗：12-21 全日转化率 0.86%（1,403 会话/78 加购/98 到达结账/12 完成），12-22 凌晨部分日 0.92%（541/43/36/5）；12-13~19 全日区间 1.74%–2.52%。加购率未崩塌（今日 7.9%），断点在结账完成环节，与信用卡选项缺失吻合；广告停投亦压低会话量。站内原因：收单通道中断，非页面/bundle 问题。</p>
+          <h3>逐项结果</h3>
+          <p class="note">guest 未登录、USD、结账国家美国，未下单、未输支付信息。</p>
+          <ul style="margin:0;padding-left:20px;font-size:13.5px;line-height:1.65">
+            <li>① 首页正常，公告栏 Christmas Sale 15%、主横幅与 SHOP ALL 在位，图片 9 张正常。</li>
+            <li>② JL158 产品页默认 White $15.99 有库存，9 色逐一点选均可选（6 色 $15.99 + 3 款 Slightly Thinner $13.99），与后台一致（总库存 17,841），图片 11 张正常。</li>
+            <li>③ 集合页 /collections/all-products 正常，382 products，图片 32 张正常。</li>
+            <li>④ Bundle 8/18/30 双三档在位可选，标价 $104.88 / $195.66 / $258.90。</li>
+            <li>⑤ 档位切换复测（18→30→8，只点一次加购）抽屉、购物车、结账三处一致 8 双 $107.31（含运费险 $2.35），未复现 16 双翻倍。</li>
+            <li>⑥ EARLY15 结账生效 −$16.09、总计 $91.22，移除后回 $107.31；XMAS15 仍未自动应用。</li>
+            <li>⑦ 混色 White 4 + Black 4 三处一致 8 双 $107.31，未复现翻倍。</li>
+            <li>⑧ 数量框直接键入 8 加购三处一致 8 双，结账后等 10 秒重读无延迟翻倍。</li>
+            <li>⑨ 取消 bundle 两部分均通过（加购后取消购物车原样；清车取消后原生 Black×3 无 bundle 标记，小计 $48.95）。</li>
+            <li>⑩ 结账付款步 <b style="color:var(--red)">FAIL（重大，见结论）</b>。</li>
+          </ul>
+          <p style="margin:10px 0 0;font-size:13.5px;line-height:1.65">JL158 翻倍连续第十八日未复现（12-06 至 12-23），最近 100 单无 $182.22/$192.94 特征单，未证明根治、继续轮换复测。在售主题为「12.17 - sitemap 2026-12-22」，本轮首日通过审查（结账付款步除外）。</p>
         </div>
         <div class="card" style="margin-top:12px">
           <h3>小问题</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">小问题（非重大）：bundle 实收比标价高 $0.08；抽屉运费险延迟出现；免邮文案个别处与 $35 不一致；弹窗挡一次点击。</p>
+          <p style="margin:0;font-size:13.5px;line-height:1.65">小问题（非重大）：8 双实收 $104.96 比标价高 $0.08；运费险延迟出现致抽屉件数 8→9；免邮文案个别处 $32.65/$33.55/$34.02 与 $35 不一致；XMAS15 未自动应用；弹窗挡一次点击。</p>
         </div>
       </section>
 
