@@ -623,39 +623,34 @@
             <!-- 8 site audit -->
       <section id="site-audit">
         <div class="sec-head">
-          <span class="no">08</span><h2>站内审查 · 2026-12-24 08:00（北京时间）</h2>
-          <p>实测 07:57–08:08，普通美国顾客、无登录、USD、结账国家 United States，未下单未付款 · 无重大 Bug，昨日重大 Bug 已解除</p>
+          <span class="no">08</span><h2>站内审查 · 2026-12-25 08:00（北京时间）</h2>
+          <p>未登录访客、USD、结账国家 United States，未下单、未输入支付信息 · 无重大 Bug</p>
         </div>
         <div class="audit-ok" role="note">
           <div class="badge" aria-hidden="true">✓</div>
           <div>
-            <h3>无重大 Bug——昨日重大 Bug 已解除</h3>
-            <p>结论：无重大 Bug。昨日重大 Bug（结账无信用卡选项，持续 4 天）已解除：信用卡选项恢复并默认选中，卡号/有效期/CVC 输入框齐全，真实订单亦自 12-24 01:29 起卡单连续出现，转化率已回到断崖前区间（见下方漏斗对照）。</p>
+            <h3>无重大 Bug</h3>
+            <p>结论：无重大 Bug。结账信用卡选项在位且默认选中，今日订单中卡单持续出现；Bundle 四条路径复测全部通过，JL158 翻倍连续第二十日未复现。</p>
           </div>
         </div>
         <div class="card" style="margin-top:12px">
           <h3>漏斗对照</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">转化漏斗：12-24 截至约 08:00（部分日）703 会话、55 加购、53 到达结账、15 完成结账，转化率 2.13%，已回到 12-14 至 12-19 的 1.74%–2.52% 区间（12-23 全日 0.72%、12-22 全日 0.80%），断崖结束，与信用卡恢复吻合。今日 00:00–07:56 共 16 单 $777.75（昨日同期 2 单 $132.00）。</p>
+          <p style="margin:0;font-size:13.5px;line-height:1.65">漏斗（店铺时区）：今日截至约 08:00 602 会话、加购率 6.3%、36 到达结账、9 完成，转化率 1.50%，高于昨日全日 1.16%，无断崖；今日 9 单 $587.25，低于昨日同期 16 单 $777.75，与圣诞日及广告削减一致，未见站内原因。</p>
         </div>
         <div class="card" style="margin-top:12px">
           <h3>逐项结果</h3>
-          <p class="note">普通美国顾客、无登录、USD、结账国家 United States，未下单未付款。</p>
+          <p class="note">审查方式：未登录访客、USD、结账国家 United States，未下单、未输入支付信息。</p>
           <ul style="margin:0;padding-left:20px;font-size:13.5px;line-height:1.65">
-            <li>① 首页 <span class="pass">PASS</span>：正常打开，无空白/404，公告栏 Christmas Sale 15% Off、主横幅与 SHOP ALL 在位，图片 9 张正常。</li>
-            <li>② JL158 产品页 <span class="pass">PASS</span>：默认 White $15.99、In stock；9 色逐一点选均可选（6 经典色 $15.99 + 3 Slightly Thinner $13.99），与 Shopify 后台一致（ACTIVE，总库存 17,841）；图片 11 张正常。JL157/JK128/JK129 后台亦 ACTIVE、$15.99、全部可售。</li>
-            <li>③ 集合页 <span class="pass">PASS</span>：/collections/all-products，381 products，图片 32 张正常。</li>
-            <li>④ Bundle 面板 <span class="pass">PASS</span>：8/18/30 双三档在位可选，White 标价 $104.88 / $195.66 / $258.90。</li>
-            <li>⑤ 档位切换复测（18→30→8，只加购一次）<span class="pass">PASS</span>——未复现翻倍：抽屉、购物车、结账三处一致 8 双 $104.96，含运费险小计 $107.31，无 16 双/$182.22。JL158 翻倍连续第十九日未复现（12-06 至 12-24），最近 100 单扫描无 $182.22/$192.94 特征单。</li>
-            <li>⑥ 结账付款步 <span class="pass">PASS</span>（重大 Bug 已解除）：信用卡选项恢复并默认选中，卡号/有效期/CVC 输入框齐全；另有 PayPal、Klarna、Afterpay、Affirm、Google Pay/Apple Pay 等，快捷结账 PayPal/Venmo。EARLY15 输入生效 −$16.09，总计 $91.22，去掉后恢复 $107.31。真实订单亦自 12-24 01:29 起卡单连续出现。</li>
-            <li>⑦ 混色搭配（White 4 + Black 4）<span class="pass">PASS</span>——未复现：三处一致 8 双 $107.31。</li>
-            <li>⑧ 数量框输入复测（White 数量框键入 8）<span class="pass">PASS</span>——未复现：三处一致 8 双 $107.31，结账后重读购物车并等 10 秒再读，无延迟翻倍。</li>
-            <li>⑨ 取消 bundle 复测 <span class="pass">PASS</span>：(a) 加购后回产品页取消档位，购物车原样；(b) 取消后改原生 Black 数量 3 加购，购物车 3 双黑、无 bundle 标记，小计 $48.95。</li>
+            <li>① 结账付款步 <span class="pass">PASS</span>：信用卡选项在位且默认选中（卡号/有效期/CVC/持卡人姓名齐全），另有 PayPal、Klarna、Afterpay、Affirm、本地支付方式、Google Pay/Apple Pay、Shop Pay；快捷结账 PayPal/Venmo。信用卡中断（12-19 至 12-24）已解除第二日，今日订单中卡单持续出现。</li>
+            <li>② 首页、JL158 产品页与集合页 <span class="pass">PASS</span>：首页、JL158 产品页（9 色逐一点选，6 色 $15.99 + 3 款 Slightly Thinner $13.99，与后台一致）、集合页（381 件）均正常打开，无空白/404/图片破损。</li>
+            <li>③ Bundle 复测 <span class="pass">PASS</span>：Bundle 8/18/30 双三档在位可选；档位切换（18→30→8）、混色 White 4+Black 4、数量框直接键入 8、取消 bundle 两部分，四条路径复测全部通过，抽屉/购物车/结账三处一致 8 双 $107.31（含运费险 $2.35），JL158 翻倍未复现（连续第二十日，12-06 至 12-25；最近 100 单无 $182.22 特征单）。</li>
+            <li>④ 折扣码 <span class="pass">PASS</span>：EARLY15 结账输入生效 −$16.09（总计 $91.22）；XMAS15/BLKFDAY/EARLY15/BF20 后台均 ACTIVE 至 12-31 12:59（北京）。</li>
           </ul>
-          <p style="margin:10px 0 0;font-size:13.5px;line-height:1.65">在售主题：12.17 - sitemap 2026-12-22。折扣码 XMAS15/BLKFDAY/EARLY15/BF20 均 ACTIVE 至 12-31 12:59（北京）。</p>
+          <p style="margin:10px 0 0;font-size:13.5px;line-height:1.65">在售主题「12.17 - sitemap 2026-12-22」。</p>
         </div>
         <div class="card" style="margin-top:12px">
           <h3>小问题</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">小问题（非重大，不影响下单）：8 双 bundle 实收 $104.96 比标价 $104.88 高 $0.08；运费险预勾选且计入件数（8 双显示 9 items）；「Get 15% off」弹窗挡一次颜色点击；3 个 Slightly Thinner 变体 SKU 疑似重复（Light Taupe 与 Warm Butter Yellow 同为 FEM-CRE-W107-1），页面价格/库存不受影响。</p>
+          <p style="margin:0;font-size:13.5px;line-height:1.65">小问题（非重大）：8 双 bundle 实收 $104.96 比标价 $104.88 高 $0.08；运费险预勾选且计入件数；Light Taupe 与 Warm Butter Yellow SKU 疑似重复（FEM-CRE-W107-1），不影响价格库存。</p>
         </div>
       </section>
 
