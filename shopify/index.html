@@ -629,29 +629,42 @@
             <!-- 8 site audit -->
       <section id="site-audit">
         <div class="sec-head">
-          <span class="no">08</span><h2>站内审查 · 2026-12-30 08:00（北京时间）</h2>
-          <p>guest 未登录、USD、结账国家 United States，未下单、未输支付信息 · 无重大 Bug</p>
+          <span class="no">08</span><h2>站内审查 · 2026-12-31 08:00（北京时间）</h2>
+          <p>guest 未登录、USD、结账国家 United States，未下单、未付款、未输入支付或个人信息 · 无重大 Bug</p>
         </div>
         <div class="audit-ok" role="note">
           <div class="badge" aria-hidden="true">✓</div>
           <div>
             <h3>无重大 Bug</h3>
-            <p>结论：无重大 Bug（2026-12-30 08:00 北京时间审查，guest 未登录、USD、结账国家 United States，未下单、未输支付信息）。</p>
+            <p>审查方式：普通美国顾客、无登录（guest）、USD、结账国家 United States；浏览器实测 07:57–08:07，未下单、未付款、未输入支付或个人信息；开始购物车为空，结束清空并核实为空。后台数据为 Shopify GraphQL / ShopifyQL 实查（07:56）。</p>
           </div>
         </div>
         <div class="card" style="margin-top:12px">
-          <h3>检查明细</h3>
+          <h3>结论要点</h3>
           <ul style="margin:0;padding-left:20px;font-size:13.5px;line-height:1.65">
-            <li>结账信用卡选项连续第七日正常：Payment 区 Credit card 默认选中，卡号/有效期/CVC/持卡人姓名齐全；快捷结账 PayPal/Venmo，另有 PayPal、Klarna、Afterpay、Affirm、Google Pay/Apple Pay 及本地方式。真实订单一致：今日截至 07:56 共 7 单中卡类 5 单（Native Cards 3 + Payoneer Checkout 2）、PayPal 2 单。</li>
-            <li>JL158 翻倍未复现（连续第二十五日，12-06 至 12-30）：档位切换（18→30→8）、混色 White 4+Black 4、数量框键入 8 三条路径单次加购，抽屉/购物车/结账三处均一致 8 双 $104.96（含运费险小计 $107.31），数量框路径结账后等 10 秒重读无延迟翻倍；取消 bundle 两部分均通过（取消后购物车原样；取消后原生 Black×3 无 bundle 标记，小计 $48.95）。最近 100 单无 $182.22/$192.94 特征单。未复现不等于已根治，继续轮换复测。</li>
-            <li>首页、JL158 产品页（9 色逐一点选可选，6 经典色 $15.99、3 款 Slightly Thinner $13.99，与后台一致）、集合页（381 products）均正常打开，无空白/404/大面积破图；Bundle 8/18/30 双三档在位可选（White 标价 $104.88/$195.66/$258.90）；EARLY15 结账生效 −$16.09（总计 $91.22），去掉后恢复 $107.31。</li>
-            <li>漏斗无断崖：今日截至约 08:00（部分日）586 会话、34 加购（加购率 5.8%）、34 到达结账、7 完成结账，转化率 1.19%；昨日全日 1,445 会话/98 加购/89 到达/24 完成，转化率 1.66%。部分日晨间口径、会话数据可能滞后，不外推；未见加购或结账环节塌陷。今日单量 7 单/$455.39，低于昨日同期 13 单/$673.96，漏斗各环节比例正常，未见站内阻断迹象。</li>
-            <li>后台核对：在售主题 MAIN「12.17 - sitemap 2026-12-22」与昨日一致；JL158 ACTIVE 总库存 17,841、9 变体全部可售，JL157/JK128/JK129 均 ACTIVE 全部可售；XMAS15/BLKFDAY/EARLY15/BF20 均 ACTIVE 至 12-31 12:59（北京），CYBER15 已过期符合预期。</li>
+            <li>无重大 Bug。结账信用卡选项连续第八日正常（默认选中，卡号/有效期/CVC/持卡人姓名齐全），另有 PayPal、Klarna、Afterpay、Affirm、Google Pay/Apple Pay 及本地方式，快捷结账 PayPal/Venmo，未见 Shop Pay。真实订单一致：今日截至 07:56 共 17 单中卡类 13 单（Native Cards 8 + Payoneer Checkout 5）、PayPal 4 单。</li>
+            <li>JL158 翻倍未复现（连续第二十六日，12-06 至 12-31）；最近 100 单无 $182.22/$192.94 特征单。未复现不等于已根治，继续轮换复测。</li>
+            <li>漏斗无断崖：今日截至约 08:00（部分日）594 会话、47 加购（加购率 7.9%）、46 到达结账、17 完成结账，转化率 2.86%；昨日全日 1,466 会话/103 加购/94 到达/25 完成，转化率 1.71%。今日单量 17 单/$1,181.60 高于昨日同期 7 单/$455.39；昨日全日 25 单/$1,245.27。部分日晨间口径、会话数据可能滞后，不外推；未见加购或结账环节塌陷。</li>
           </ul>
         </div>
         <div class="card" style="margin-top:12px">
+          <h3>逐项结果</h3>
+          <ol style="margin:0;padding-left:20px;font-size:13.5px;line-height:1.65">
+            <li>首页 PASS：正常打开，无空白/404；公告栏 "Christmas Sale — 15% Off Everything, Price Protected."；主横幅 "The Gift They'll Actually Use" / "Christmas Sale · Up to 54% Off"；图片 8 张解码正常、0 不可用。</li>
+            <li>JL158 产品页 PASS：默认 White $15.99、In stock；9 色逐一点选均可选有库存（6 经典色 $15.99 + 3 款 Slightly Thinner $13.99），与后台一致（ACTIVE，总库存 17,840）。JL157/JK128/JK129 亦 ACTIVE、6 色 $15.99、全部可售。</li>
+            <li>集合页 PASS：/collections/all-products，379 products，图片 31 张正常、0 不可用。</li>
+            <li>Bundle 面板 PASS：8/18/30 双三档在位可选，White 标价 $104.88（$13.11/双）/ $195.66 / $258.90。</li>
+            <li>档位切换复测（18→30→8）PASS——未复现翻倍：只点一次加购，抽屉、/cart、结账三处一致 8 双 $104.96，含运费险 $2.35 小计 $107.31。无 16 双 / $182.22。</li>
+            <li>结账付款步 PASS：信用卡默认选中且输入框齐全（未填写）；EARLY15 输入生效 −$16.09，总计 $91.22；去掉后回 $107.31。折扣码 XMAS15/BLKFDAY/EARLY15/BF20 均 ACTIVE 至今日 12:59（北京时间），CYBER15 已过期，符合预期。</li>
+            <li>混色搭配 PASS——未复现：White 4 + Black 4，只点一次加购，三处一致 8 双 $107.31。</li>
+            <li>数量框输入复测 PASS——未复现：White 数量框直接键入 8，只点一次加购，三处 8 双 $107.31；结账后重读 /cart、等 10 秒再读，仍 8 双，无延迟翻倍。</li>
+            <li>取消 bundle 复测 PASS——两部分均通过：(a) 8 双加购后回产品页选中 8 双档再点一次取消，购物车原样（8 双 bundle 行仍在，$107.31）；(b) 清车后点 8 双档再取消，改原生 Black、数量输 3、加购一次，购物车 3 双黑、无 bundle 标记，小计 $48.95（含运费险 $0.98）。</li>
+          </ol>
+        </div>
+        <div class="card" style="margin-top:12px">
           <h3>小问题</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">小问题（非重大）：8 双 bundle 实收 $104.96 比标价 $104.88 高 $0.08；运费险预勾选且计入件数（8 双显示 Cart 9 items）；产品页 Try Your Luck 弹窗出现一次；Warm Butter Yellow 与 Light Taupe SKU 同为 FEM-CRE-W107-1，疑似 SKU 重复（价格/库存不受影响）。</p>
+          <p style="margin:0;font-size:13.5px;line-height:1.65">小问题（非重大）：8 双 bundle 实收 $104.96 比标价 $104.88 高 $0.08；运费险预勾选且计入件数（8 双显示 9 items）；Light Taupe 与 Warm Butter Yellow SKU 同为 FEM-CRE-W107-1，疑似 SKU 重复（页面价格/库存不受影响）。</p>
+          <p style="margin:8px 0 0;font-size:13.5px;line-height:1.65">在售主题 MAIN「12.17 - sitemap 2026-12-22」，与昨日一致。</p>
           <p class="note" style="margin-top:8px">本节每天早上 8:00 同步一次，每小时数据更新不覆盖本区。</p>
         </div>
       </section>
