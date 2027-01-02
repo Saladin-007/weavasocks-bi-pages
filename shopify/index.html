@@ -630,32 +630,25 @@
             <!-- 8 site audit -->
       <section id="site-audit">
         <div class="sec-head">
-          <span class="no">08</span><h2>站内审查 · 2027-01-01 08:00（北京时间）</h2>
-          <p>guest 未登录、USD、结账国家 United States，未下单未付款，结束购物车已清空 · 无重大 Bug</p>
+          <span class="no">08</span><h2>站内审查 · 2027-01-02 08:00（北京时间）</h2>
+          <p>2027-01-02 08:00 站内审查（北京时间） · 无重大 Bug</p>
         </div>
         <div class="audit-ok" role="note">
           <div class="badge" aria-hidden="true">✓</div>
           <div>
             <h3>无重大 Bug</h3>
-            <p>页面实测：guest 未登录、USD、结账国家 United States，未下单未付款，结束购物车已清空。</p>
+            <p>2027-01-02 08:00 站内审查（北京时间）</p>
           </div>
         </div>
         <div class="card" style="margin-top:12px">
           <h3>结论要点</h3>
-          <ul style="margin:0;padding-left:20px;font-size:13.5px;line-height:1.65">
-            <li>结账信用卡选项连续第九日正常：信用卡默认选中，卡号/有效期/CVC/持卡人姓名齐全；另有 PayPal、Venmo、Cash App Pay、Klarna、Cash on Delivery，快捷结账 PayPal/Venmo。真实订单一致：今日截至 07:57 共 16 单，卡类 9 单（Native Cards 5 + Payoneer Checkout 4）、PayPal 7 单。</li>
-            <li>JL158 翻倍未复现（连续第二十七日，12-06 至 01-01）：档位切换 18→30→8、混色 White 4+Black 4、数量框键入 8、取消 bundle 两部分全部通过，三处（抽屉/购物车/结账）一致 8 双 $107.31（含运费险 $2.35），无 16 双/$182.22；最近 100 单无 $182.22/$192.94 特征单。未复现不等于已根治，继续轮换复测。</li>
-            <li>漏斗无断崖：今日截至约 08:00（部分日）519 会话、25 加购（加购率 4.8%）、21 到达结账、16 完成结账，转化率 3.08%；昨日全日 1,456 会话/88 加购/77 到达/27 完成，转化率 1.85%。今日 16 单/$792.43，昨日同期 17 单/$1,181.60，昨日全日 27 单/$1,674.73。部分日晨间口径、会话数据可能滞后，不外推。</li>
-          </ul>
-        </div>
-        <div class="card" style="margin-top:12px">
-          <h3>页面实测</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">页面实测（guest 未登录、USD、结账国家 United States，未下单未付款，结束购物车已清空）：首页、JL158 产品页、集合页（382 products）均正常打开，图片 0 破损；JL158 9 色逐一点选均可选有库存（6 经典色 $15.99 + 3 Slightly Thinner $13.99），与后台一致（ACTIVE，总库存 17,840）；Bundle 8/18/30 双三档在位可选（White 标价 $104.88/$195.66/$258.90）；在售主题已切换为「12.31 - new year cleanup copy」，首页主横幅已是 New Year 主题。EARLY15 已于 12-31 过期，结账输入被拒（提示 Enter a valid discount code or gift card），符合预期，不算 Bug。</p>
-        </div>
-        <div class="card" style="margin-top:12px">
-          <h3>小问题</h3>
-          <p style="margin:0;font-size:13.5px;line-height:1.65">小问题（非重大）：公告栏与首页标题仍有 Christmas Sale 字样残留，与产品页「Christmas Sale has ended」文案不一致；8 双 bundle 面板标价 $104.88、实收 $104.96（+$0.08）；运费险预勾选且计入件数（8 双显示 9 items）；快捷结账按钮初载时短暂空白后正常显示。</p>
-          <p class="note" style="margin-top:8px">本节每天早上 8:00 同步一次，每小时数据更新不覆盖本区。</p>
+          <ol style="margin:0;padding-left:20px;font-size:13.5px;line-height:1.65">
+            <li>结账信用卡选项连续第十日正常：信用卡默认选中，卡号/有效期/CVC/持卡人姓名输入框齐全；Payment 区另有 PayPal、Klarna、Afterpay、Affirm、本地支付方式、Google Pay、Apple Pay；快捷结账 PayPal/Venmo。真实订单一致：今日截至 07:57 共 14 单，卡类 9 单、PayPal 4 单、Affirm 1 单。</li>
+            <li>JL158 翻倍未复现（连续第二十八日，12-06 至 01-02）：档位切换 18→30→8、混色 White 4 + Black 4、数量框键入 8 三条路径均只点一次加购，抽屉/购物车/结账三处一致 8 双、含运费险 $107.31，无 16 双/$182.22；数量框路径结账后等 10 秒重读购物车无延迟翻倍；取消 bundle 两部分均通过（取消后购物车原样；取消后原生 Black 3 双无 bundle 标记，小计 $48.95）。最近 100 单无 $182.22/$192.94 特征单。未复现不等于已根治，继续轮换复测。</li>
+            <li>页面与产品正常：首页、JL158 产品页、集合页（382 products）均正常打开，无空白/404，图片 0 不可用；JL158 9 色逐一点选均可选有库存（6 色 $15.99 + 3 款 Slightly Thinner $13.99），与后台一致（ACTIVE，总库存 17,832）；Bundle 8/18/30 双三档在位可选，White 标价 $104.88/$195.66/$258.90；EARLY15 已过期，结账输入被拒、总计不变，符合预期。</li>
+            <li>漏斗无断崖：今日截至约 08:00（部分日）552 会话、31 加购（加购率 5.6%）、18 到达结账、14 完成结账，转化率 2.54%；昨日全日 1,196 会话/51 加购/41 到达/28 完成，转化率 2.34%。今日 14 单/$715.30，昨日同期 16 单/$792.43，昨日全日 28 单/$1,551.40。部分日晨间口径，不外推。</li>
+            <li>小问题（非重大）：公告栏仍为 Christmas Sale 文案、产品页显示 CHRISTMAS SALE HAS ENDED 却仍有 Copy XMAS15 与 Try Your Luck 弹窗；8 双 bundle 实收 $104.96 比标价 $104.88 高 $0.08；运费险预勾选且计入件数（8 双显示 9 items）；清车后免邮门槛文案短暂显示异常数值，刷新恢复 $35；8 双面板默认展开但未选中；3 个 Slightly Thinner 色 SKU 为 W107 系列且两色共用同一 SKU，疑似重复录入。</li>
+          </ol>
         </div>
       </section>
 
